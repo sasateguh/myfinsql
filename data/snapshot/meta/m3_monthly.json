@@ -1,0 +1,124 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Monthly Broad Money (M3)",
+  "url": "https://data.bnm.gov.my/data-catalogue/m3_monthly",
+  "year": "2026"
+ },
+ "coverage": "BNM, commercial banks, Islamic banks and investment banks",
+ "definitions": [
+  {
+   "definition": "M2 + Deposits Placed with Other Banking Institutions.",
+   "term": "M3"
+  },
+  {
+   "definition": "Currency in Circulation + Demand Deposits.",
+   "term": "Transaction balances"
+  },
+  {
+   "definition": "Savings Deposits + Fixed Deposits + NIDs + Repos + Foreign Currency Deposits. Broad Quasi-Money refers to the amount of interest-bearing deposits/instruments (including SPI deposits and instruments) placed by the non-bank private sector with the banking institutions (excluding inter-placements among these institutions).",
+   "term": "Broad quasi-money"
+  },
+  {
+   "definition": "The sum of deposits/interest bearing instruments (including SPI deposits and instruments) placed by the non-bank private sector with investment banks (excluding inter-placements among banking institutions).",
+   "term": "Deposits placed with other banking institutions"
+  },
+  {
+   "definition": "The deposits of foreign currencies held by residents (non-bank) and foreign entities with the commercial banks, Islamic banks and investment banks.",
+   "term": "Foreign currency deposits"
+  },
+  {
+   "definition": "Tradable certificate of deposit issued by a banking institution.",
+   "term": "Negotiable instrument of deposit (NID)"
+  },
+  {
+   "definition": "Notes and coins issued by BNM less the amount held by banking institutions.",
+   "term": "Currency in circulation"
+  },
+  {
+   "definition": "The current accounts (includes SPI current accounts) of the non-bank private sector placed with the commercial banks and Islamic banks. Also includes call deposits placed with investment banks.",
+   "term": "Demand deposits"
+  },
+  {
+   "definition": "Deposits placed in savings accounts, withdrawable subject to the terms and conditions of the account.",
+   "term": "Savings deposits"
+  },
+  {
+   "definition": "Deposits placed for a specified period, withdrawable on maturity or subject to applicable conditions.",
+   "term": "Fixed deposits"
+  },
+  {
+   "definition": "Funds obtained or placed under repurchase agreements, involving the sale and subsequent repurchase of securities.",
+   "term": "Repos"
+  },
+  {
+   "definition": "Deposits not classified as demand, savings, fixed or foreign currency deposits.",
+   "term": "Other deposits"
+  }
+ ],
+ "description": "Monthly broad money (M3) in Malaysia, split into transaction balances and broad quasi-money by type of deposit, at the end of each month.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "component_level": 0,
+    "value": 2
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference month of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each month is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Component of M3; `total` is M3. `total_of_which_m2` and `total_of_which_interbank_deposits` are an alternative split of M3 (M2 plus deposits placed with other banking institutions), kept as memo items. Before January 2013, only `total` and these memo items are published. Codes are hierarchical: a child's code is usually its parent's code plus a suffix (e.g. `transaction_balances` > `transaction_balances_currency_in_circulation`); children of a single total have no prefix. Codes ending in `_others` (e.g. `broad_quasi_money_others`) are the remainder of their parent. Totals and subtotals are stored alongside their parts, so filter on `component_level` to avoid double counting: `component_level == 1` gives the parts that add up to `total`. Codes containing `_of_which_` (e.g. `total_of_which_m2`) are memo ('of which') items: a subset of their parent shown for information. They have no level (`component_level` is empty) and are not part of any sum.",
+   "name": "component",
+   "title": "Component",
+   "type": "String",
+   "values": {
+    "broad_quasi_money": "Broad Quasi-Money",
+    "broad_quasi_money_fixed_deposits": "Fixed Deposits",
+    "broad_quasi_money_foreign_currency_deposits": "Foreign Currency Deposits",
+    "broad_quasi_money_nids": "NIDs",
+    "broad_quasi_money_others": "Others",
+    "broad_quasi_money_repos": "Repos",
+    "broad_quasi_money_savings_deposits": "Savings Deposits",
+    "total": "M3",
+    "total_of_which_interbank_deposits": "Of which: Deposits Placed with Other Banking Institutions",
+    "total_of_which_m2": "Of which: M2",
+    "transaction_balances": "Transaction Balances",
+    "transaction_balances_currency_in_circulation": "Currency in Circulation",
+    "transaction_balances_demand_deposits": "Demand Deposits"
+   }
+  },
+  {
+   "description": "Depth of `component` in its hierarchy (levels 0–2 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `component` says which rows add up. Memo ('of which') items have no level: the value is empty.",
+   "name": "component_level",
+   "title": "Component Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Outstanding amount at the end of the month. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "value",
+   "precision": 2,
+   "title": "Value",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "Jan 1998",
+ "frequency": "MONTHLY",
+ "methodology": "This dataset contains M3 at the end of each month from January 1998, split into transaction balances and broad quasi-money by type of deposit from January 2013, together with its split into M2 and deposits placed with other banking institutions.",
+ "methodology_pending": false,
+ "notes": "1. In April 2007, M3 was revised to include \"other deposits\" from December 1999 onwards.\n2. During the period 2004-2005, there was an industry wide merger between finance companies and commercial banks affecting \"deposits placed with other banking institutions\" and \"narrow quasi-money\".\n3. From January 2013, the compilation uses data collected based on the new statistical taxonomy aligned with IFRS. Data prior to January 2013 were mapped from the previous taxonomy to the new taxonomy as an attempt to provide a longer data series to facilitate analysis of historical trends. Nevertheless, users should recognise that there is a break in the historical trend between December 2012 and January 2013, especially when studying components at a more granular level.\n4. In June 2019, the data was revised arising from the 'acquisition exercise' of Asian Finance Bank Berhad by Malaysia Building Society Berhad to form MBSB Bank Berhad. The revised data refers to data from April 2018 onwards.\n5. Currency in Circulation refers to notes and coins issued by BNM less the amount held by banking institutions. Demand Deposits refer to the current accounts (includes SPI current accounts) of the non-bank private sector placed with the commercial banks and Islamic banks. Also includes call deposits placed with investment banks.\n6. Figures for the latest two years are subject to revision.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Monthly Broad Money (M3)"
+}

@@ -1,0 +1,86 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Monthly Currency in Circulation by Denomination",
+  "url": "https://data.bnm.gov.my/data-catalogue/cic_denomination_monthly",
+  "year": "2026"
+ },
+ "coverage": null,
+ "definitions": [
+  {
+   "definition": "All notes and coins issued by BNM, including those held by banking institutions.",
+   "term": "Currency in circulation"
+  }
+ ],
+ "description": "Monthly value of currency in circulation in Malaysia, by banknote and coin denomination, at the end of each month.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "denomination_level": 0,
+    "value": 2
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference month of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each month is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Banknote (`note_`) or coin (`coin_`) denomination; `total` is all currency in circulation. Codes are hierarchical. Codes ending in `_others` (e.g. `coin_others`) are the remainder of their parent. Totals and subtotals are stored alongside their parts, so filter on `denomination_level` to avoid double counting: `denomination_level == 1` gives the parts that add up to `total`.",
+   "name": "denomination",
+   "title": "Denomination",
+   "type": "String",
+   "values": {
+    "coin_10sen": "Coins: 10 sen",
+    "coin_1sen": "Coins: 1 sen",
+    "coin_20sen": "Coins: 20 sen",
+    "coin_50sen": "Coins: 50 sen",
+    "coin_5sen": "Coins: 5 sen",
+    "coin_others": "Coins: Others",
+    "coin_rm1": "Coins: RM1",
+    "coin_rm5": "Coins: RM5",
+    "note_others": "Notes: Others",
+    "note_rm1": "Notes: RM1",
+    "note_rm10": "Notes: RM10",
+    "note_rm100": "Notes: RM100",
+    "note_rm1000": "Notes: RM1000",
+    "note_rm2": "Notes: RM2",
+    "note_rm20": "Notes: RM20",
+    "note_rm5": "Notes: RM5",
+    "note_rm50": "Notes: RM50",
+    "note_rm500": "Notes: RM500",
+    "total": "Currency in Circulation"
+   }
+  },
+  {
+   "description": "Depth of `denomination` in its hierarchy (levels 0–1 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `denomination` says which rows add up.",
+   "name": "denomination_level",
+   "title": "Denomination Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Value in circulation at the end of the period. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "value",
+   "precision": 2,
+   "title": "Value",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "Jan 2000",
+ "frequency": "MONTHLY",
+ "methodology": "This dataset holds the value of notes and coins in circulation by denomination, at face value, at the end of each month from January 2000.\n\nBNM is the sole issuer of currency in Malaysia and has issued the ringgit since 12 June 1967. Currency in circulation is compiled from records of the notes and coins issued.",
+ "methodology_pending": false,
+ "notes": "1. Currency in circulation here is all notes and coins issued by BNM, including those held by banking institutions, as in BNM's statement of capital and liabilities. It is therefore larger than currency in circulation in reserve money and the monetary aggregates, which exclude banking institutions' holdings.\n2. The RM500 and RM1,000 notes ceased to be legal tender on 1 July 1999, and the RM1 coin on 7 December 2005. Amounts not yet returned to BNM remain in the figures.\n3. Other notes are shown from December 2017.\n4. Other notes are denominations other than RM1, RM2, RM5, RM10, RM20, RM50, RM100, RM500 and RM1,000. The second banknote series (RM1, RM5, RM10, RM20, RM50, RM100, RM500 and RM1,000) was issued from 1982, the third (RM1, RM2, RM5, RM10, RM50 and RM100) from 1996, and the fourth from 2009 for RM50 and from 16 July 2012 for RM1, RM5, RM10, RM20 and RM100.\n5. Other coins are denominations other than 1 sen, 5 sen, 10 sen, 20 sen, 50 sen, RM1 and RM5. The second coin series (1 sen, 5 sen, 10 sen, 20 sen, 50 sen and RM1) was issued from 1989, and the third (1 sen, 5 sen, 10 sen, 20 sen and 50 sen) from 16 January 2012.\n6. Figures for the latest two years are subject to revision.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Monthly Currency in Circulation by Denomination"
+}

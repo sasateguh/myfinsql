@@ -1,0 +1,56 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Daily USDMYR Reference Rate (1530)",
+  "url": "https://data.bnm.gov.my/data-catalogue/usd_reference_rate_daily",
+  "year": "2026"
+ },
+ "coverage": null,
+ "definitions": [
+  {
+   "definition": "A currency traded and settled only onshore. Offshore trading of the ringgit is not permitted under Malaysia's foreign exchange policy.",
+   "term": "Non-internationalised currency"
+  },
+  {
+   "definition": "Offshore forward contract on the ringgit, cash-settled in another currency, usually the US dollar. Licensed onshore banks may not facilitate ringgit NDF transactions.",
+   "term": "Non-deliverable forward (NDF)"
+  }
+ ],
+ "description": "Daily Kuala Lumpur USDMYR reference rate at 1530, the volume-weighted average of interbank USDMYR spot rates.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "rate": 4
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference date of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd).",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "The USDMYR reference rate at 1530 for the day. In ringgit per US dollar; higher values indicate a weaker ringgit. It is a ratio or rate, so never sum it across rows.",
+   "name": "rate",
+   "precision": 4,
+   "title": "Reference Rate",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "20 Jun 2016",
+ "frequency": "DAILY",
+ "methodology": "The Kuala Lumpur USDMYR reference rate is the volume-weighted average of the interbank USDMYR spot rates transacted by domestic financial institutions, published daily at 1530. It is in ringgit per US dollar.\n\nThe ringgit is non-internationalised: it is traded and settled only in Malaysia, under the regulation of BNM, and offshore trading is not permitted. Offshore instruments such as non-deliverable forwards (NDFs) are indicative and settled in foreign currencies, so BNM has full oversight over trading of the ringgit.",
+ "methodology_pending": false,
+ "notes": "1. Rates are available from 20 June 2016.\n2. Rates are not available for some periods, so the series has gaps.\n3. Rates are recorded on business days only, with no observations on weekends or public holidays.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Daily USDMYR Reference Rate (1530)"
+}

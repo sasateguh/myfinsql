@@ -1,0 +1,82 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Annual Federal Government Finance",
+  "url": "https://data.bnm.gov.my/data-catalogue/federal_finance_annual",
+  "year": "2026"
+ },
+ "coverage": "Federal Government",
+ "definitions": [
+  {
+   "definition": "Established by the Government in 2020 to enable a structured monitoring and transparent reporting of the implementation of programmes and projects under the economic stimulus packages and recovery plan.",
+   "term": "COVID-19 Fund"
+  }
+ ],
+ "description": "Federal Government revenue, expenditure, overall surplus or deficit and its financing for each year.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "item_level": 0,
+    "value": 2
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference year of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each year is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Fiscal item. There are four top-level items: `overall_balance` (surplus, or deficit if negative) and its three financing items `net_domestic_borrowing`, `net_foreign_borrowing` and `use_of_assets` (the balancing item). Operating expenditure (`overall_balance_current_opex`), gross development expenditure (`overall_balance_net_devex_gross`), the COVID-19 Fund (`overall_balance_covid19_fund`) and repayments (`net_domestic_borrowing_repayment`, `net_foreign_borrowing_repayment`) are stored as negative values so that sums hold. The three financing items add up to minus `overall_balance`. Codes are hierarchical: a child's code is usually its parent's code plus a suffix (e.g. `overall_balance` > `overall_balance_current`); children of a single total have no prefix. Totals and subtotals are stored alongside their parts, so filter on `item_level` to avoid double counting: `item_level == 1` gives the parts that add up to their level-0 totals.",
+   "name": "item",
+   "title": "Item",
+   "type": "String",
+   "values": {
+    "net_domestic_borrowing": "Net domestic borrowing",
+    "net_domestic_borrowing_gross": "Gross borrowing",
+    "net_domestic_borrowing_repayment": "Repayments",
+    "net_foreign_borrowing": "Net foreign borrowing",
+    "net_foreign_borrowing_gross": "Gross borrowing",
+    "net_foreign_borrowing_repayment": "Repayments",
+    "overall_balance": "Overall surplus / deficit(-)",
+    "overall_balance_covid19_fund": "COVID-19 Fund",
+    "overall_balance_current": "Current balance",
+    "overall_balance_current_opex": "Operating expenditure",
+    "overall_balance_current_revenue": "Revenue",
+    "overall_balance_net_devex": "Net development expenditure",
+    "overall_balance_net_devex_gross": "Gross development expenditure",
+    "overall_balance_net_devex_loan_recoveries": "Loan recoveries",
+    "use_of_assets": "Use of assets"
+   }
+  },
+  {
+   "description": "Depth of `item` in its hierarchy (levels 0–2 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `item` says which rows add up.",
+   "name": "item_level",
+   "title": "Item Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Amount for the year; negative for spending, repayments and deficits. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "value",
+   "precision": 2,
+   "title": "Value",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "1970",
+ "frequency": "YEARLY",
+ "methodology": "This dataset holds, for each year from 1970, Federal Government revenue, operating and development expenditure, the COVID-19 Fund, the overall surplus or deficit, and financing through net domestic borrowing, net foreign borrowing and use of assets. All figures are reported as flows for the respective year. Expenditure, repayments and the COVID-19 Fund are recorded as negative values, so that the components aggregate consistently to the reported balance, and the financing items correspond to the overall balance with the opposite sign.\n\nFederal Government finance data are compiled on a modified cash basis using accounting records provided by the Accountant General's Department of Malaysia. The data covers all Federal Government budgetary units, including ministries, departments and judiciary, and exclude state governments, local governments and statutory bodies. Definitions and classification are in accordance with the Government Finance Statistics Manual (GFSM).",
+ "methodology_pending": false,
+ "notes": "1. Operating Expenditure excludes intra-account transfer such as Development Fund.\n2. Domestic borrowing excludes Treasury Bills.\n3. Use of assets include changes in Government Trust Fund balances. A minus sign indicates the accumulation of assets.\n4. Numbers may not add up to total due to rounding.\n5. An advance release calendar for this data category is published on the IMF's [Dissemination Standards Bulletin Board](https://dsbb.imf.org).",
+ "partial_note": null,
+ "status": "active",
+ "title": "Annual Federal Government Finance"
+}

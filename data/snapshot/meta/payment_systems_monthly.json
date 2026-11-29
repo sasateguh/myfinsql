@@ -1,0 +1,93 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Monthly Usage of Payment Systems",
+  "url": "https://data.bnm.gov.my/data-catalogue/payment_systems_monthly",
+  "year": "2026"
+ },
+ "coverage": "Reporting entities as per methodology section",
+ "definitions": [
+  {
+   "definition": "Real-time gross settlement system for high-value interbank funds transfers and scripless securities transactions, in operation since July 1999.",
+   "term": "RENTAS"
+  },
+  {
+   "definition": "Electronic funds transfer system that enables account-to-account credit transfers between participating banks.",
+   "term": "Interbank GIRO"
+  },
+  {
+   "definition": "Multi-bank online payment gateway that enables customers to make payments directly from their bank accounts through participating banks' internet banking services.",
+   "term": "FPX"
+  },
+  {
+   "definition": "Automated payment service that allows businesses to collect recurring payments directly from customers’ bank accounts after obtaining a one-time authorization (mandate).",
+   "term": "Direct Debit"
+  },
+  {
+   "definition": "National bill payment scheme, through which customers pay registered billers from participating banks.",
+   "term": "JomPAY"
+  },
+  {
+   "definition": "Infrastructure that supports payment services such as DuitNow Transfer and DuitNow QR.",
+   "term": "Real-time Retail Payments Platform (RPP)"
+  }
+ ],
+ "description": "Monthly volume and value of transactions processed through Malaysia's payment systems.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "value": 2,
+    "volume": 0
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference month of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each month is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Payment system that processed the transactions: RENTAS, Interbank GIRO, FPX, Direct Debit, JomPAY or the Real-time Retail Payments Platform (RPP).",
+   "name": "system",
+   "title": "Payment System",
+   "type": "String",
+   "values": {
+    "direct_debit": "Direct Debit",
+    "fpx": "FPX",
+    "interbank_giro": "Interbank GIRO",
+    "jompay": "JomPAY",
+    "rentas": "RENTAS",
+    "rpp": "Real-time Retail Payments Platform (RPP)"
+   }
+  },
+  {
+   "description": "Number of transactions in the month. A count, in whole numbers.",
+   "name": "volume",
+   "title": "Volume",
+   "type": "Integer"
+  },
+  {
+   "description": "Total value of the transactions in the month. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "value",
+   "precision": 2,
+   "title": "Value",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "Jan 2019",
+ "frequency": "MONTHLY",
+ "methodology": "BNM compiles statistics on payment system transactions based on data reported by Payments Network Malaysia Sdn Bhd (PayNet).\n\nThe dataset covers the value and volume of transactions processed via RENTAS, Interbank GIRO (IBG), FPX, Direct Debit, JomPAY and RPP.",
+ "methodology_pending": false,
+ "notes": "1. RENTAS figures cover both types of transaction it handles: interbank funds transfers through the Interbank Funds Transfer System (IFTS) and securities transfers through the Scripless Securities Depository System (SSDS).\n2. RPP figures include DuitNow services such as DuitNow Transfer and DuitNow QR.\n3. Figures for the latest two years are subject to revision.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Monthly Usage of Payment Systems"
+}

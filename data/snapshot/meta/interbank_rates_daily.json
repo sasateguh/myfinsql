@@ -1,0 +1,98 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Daily Interbank Money Market Rates",
+  "url": "https://data.bnm.gov.my/data-catalogue/interbank_rates_daily",
+  "year": "2026"
+ },
+ "coverage": null,
+ "definitions": [
+  {
+   "definition": "Market in which banking institutions lend and borrow short-term funds among themselves, from overnight to 12 months.",
+   "term": "Interbank money market"
+  },
+  {
+   "definition": "BNM's borrowing and lending in the money market to manage liquidity in the banking system.",
+   "term": "Money market operations"
+  }
+ ],
+ "description": "Daily conventional and Islamic money market rates, for BNM's money market operations and the interbank market, by tenure.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "product_level": 0,
+    "rate": 2
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference date of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd).",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Conventional or Islamic money market.",
+   "name": "market",
+   "title": "Market",
+   "type": "String",
+   "values": {
+    "conventional": "Conventional",
+    "islamic": "Islamic"
+   }
+  },
+  {
+   "description": "BNM's money market operations or the interbank market; `total` is the two together, the volume-weighted rate, and is published for the conventional market only. Totals are stored alongside their parts, so filter on `product_level` to avoid double counting: `product_level == 1` gives the parts.",
+   "name": "product",
+   "title": "Product",
+   "type": "String",
+   "values": {
+    "interbank": "Interbank",
+    "money_market_operations": "BNM Money Market Operations",
+    "total": "Total"
+   }
+  },
+  {
+   "description": "Depth of `product` in its hierarchy (levels 0–1 in this dataset): 0 is the total, 1 its parts. Summing across levels double counts.",
+   "name": "product_level",
+   "title": "Product Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Tenure of the deposit.",
+   "name": "tenure",
+   "title": "Tenure",
+   "type": "String",
+   "values": {
+    "12m": "12 Months",
+    "1m": "1 Month",
+    "1w": "1 Week",
+    "3m": "3 Months",
+    "6m": "6 Months",
+    "overnight": "Overnight"
+   }
+  },
+  {
+   "description": "Volume-weighted average rate dealt at the tenure on the day. In percent per annum, as published. It is a ratio or rate, so never sum it across rows.",
+   "name": "rate",
+   "precision": 2,
+   "title": "Rate",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "29 Sep 2006",
+ "frequency": "DAILY",
+ "methodology": "This dataset holds, for each business day from September 2006, the deposit rate at each tenure from overnight to 12 months, for BNM's money market operations and for the interbank market, in the conventional and Islamic money markets. The conventional total is the volume-weighted rate across the two. Monthly rates are in Monthly Interbank Money Market Rates.\n\nMoney market rates are compiled from deposit transactions in internal systems. The daily rate for each tenure is the average of the rates dealt that day, weighted by the volume of transactions at each rate.",
+ "methodology_pending": false,
+ "notes": "1. A rate is published only for days with trading at that tenure.\n2. Conventional rates are published as a total from September 2006, and for BNM's money market operations and the interbank market separately from June 2015.\n3. Islamic figures for BNM's money market operations begin in October 2021, and there is no Islamic total. Islamic interbank rates at 1 week and 1 month begin in October 2021.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Daily Interbank Money Market Rates"
+}

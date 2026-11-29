@@ -1,0 +1,88 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Monthly Benchmark Government Securities Yields",
+  "url": "https://data.bnm.gov.my/data-catalogue/benchmark_yields_monthly",
+  "year": "2026"
+ },
+ "coverage": null,
+ "definitions": null,
+ "description": "Monthly closing yields and volumes of the benchmark Malaysian Government Securities (MGS) and Government Investment Issues (GII), by tenure, with yields at the end of each month and as the month's average.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "average": 3,
+    "end_of_period": 2,
+    "volume": 0
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference month of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each month is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "MGS or GII.",
+   "name": "instrument",
+   "title": "Instrument",
+   "type": "String",
+   "values": {
+    "gii": "Government Investment Issues (GII)",
+    "mgs": "Malaysian Government Securities (MGS)"
+   }
+  },
+  {
+   "description": "Tenure of the benchmark issue.",
+   "name": "tenure",
+   "title": "Tenure",
+   "type": "String",
+   "values": {
+    "10y": "10 Years",
+    "15y": "15 Years",
+    "20y": "20 Years",
+    "30y": "30 Years",
+    "3y": "3 Years",
+    "5y": "5 Years",
+    "7y": "7 Years"
+   }
+  },
+  {
+   "description": "The mean of the month's daily closing yields. In percent per annum, as published. It is a ratio or rate, so never sum it across rows.",
+   "name": "average",
+   "precision": 3,
+   "title": "Yield, Average",
+   "type": "Float"
+  },
+  {
+   "description": "The last recorded closing yield of the month. In percent per annum, as published. It is a ratio or rate, so never sum it across rows.",
+   "name": "end_of_period",
+   "precision": 2,
+   "title": "Yield, End of Period",
+   "type": "Float"
+  },
+  {
+   "description": "Value of the benchmark issue traded in the month, the sum of the daily volumes. In ringgit (RM); values are not scaled to thousands or millions.",
+   "name": "volume",
+   "precision": 0,
+   "title": "Volume",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "Sep 2006",
+ "frequency": "MONTHLY",
+ "methodology": null,
+ "methodology_pending": true,
+ "notes": null,
+ "partial_note": null,
+ "status": "active",
+ "title": "Monthly Benchmark Government Securities Yields"
+}

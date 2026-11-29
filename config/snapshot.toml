@@ -1,0 +1,52 @@
+# MyFinSQL snapshot: which data.bnm.gov.my datasets are copied, from which archived vintage.
+# The files are copied byte for byte from the vintaj archive (first capture of each dataset),
+# so every file can be checked against its original SHA-256 in data/snapshot/manifest.json.
+
+vintage = "2026-11-28T21:50:16Z"        # end of the first vintaj capture run of data.bnm.gov.my
+archive = "~/vintaj/data/bnm"            # read-only source; override with env MYFINSQL_ARCHIVE
+max_total_mb = 30                        # refuse to build a snapshot bigger than this
+source_url = "https://data.bnm.gov.my/data-catalogue/{id}"
+terms_url = "https://data.bnm.gov.my/terms-of-use"
+
+# id -> theme. Order here is the order used in docs.
+[datasets]
+opr_decisions = "interest_rates"
+srr_decisions = "interest_rates"
+interbank_rates_daily = "interest_rates"
+klibor_daily = "interest_rates"
+myor_daily = "interest_rates"
+mgs_yields_monthly = "interest_rates"
+benchmark_yields_monthly = "interest_rates"
+interest_rates_monthly = "interest_rates"
+islamic_rates_monthly = "interest_rates"
+exchangerates_daily_0900 = "exchange_rates"
+exchangerates_daily_1130 = "exchange_rates"
+exchangerates_daily_1200 = "exchange_rates"
+exchangerates_daily_1700 = "exchange_rates"
+usd_reference_rate_daily = "exchange_rates"
+exchangerates_annual = "exchange_rates"
+kijang_emas_daily = "gold"
+kijang_emas_monthly = "gold"
+monetary_aggregates_monthly = "money"
+m3_monthly = "money"
+cic_denomination_monthly = "money"
+loans_sector_monthly = "credit_deposits"
+loans_purpose_monthly = "credit_deposits"
+household_loans_purpose_monthly = "credit_deposits"
+banking_deposits_monthly = "credit_deposits"
+payment_systems_monthly = "payments"
+payment_instruments_monthly = "payments"
+payment_channels_monthly = "payments"
+credit_card_transactions_monthly = "payments"
+emoney_liabilities_monthly = "payments"
+online_banking_subscribers_monthly = "payments"
+insurance_indicators_annual = "insurance_takaful"
+takaful_indicators_annual = "insurance_takaful"
+general_insurance_premiums_quarterly = "insurance_takaful"
+federal_finance_annual = "public_finance"
+federal_revenue_annual = "public_finance"
+external_debt_quarterly = "external"
+international_reserves_biweekly = "external"
+external_reserves_monthly = "external"
+debt_service_ratio_annual = "external"
+financial_employment_monthly = "labour"

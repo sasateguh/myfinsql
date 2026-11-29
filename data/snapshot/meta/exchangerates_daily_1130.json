@@ -1,0 +1,82 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Daily Exchange Rates (1130)",
+  "url": "https://data.bnm.gov.my/data-catalogue/exchangerates_daily_1130",
+  "year": "2026"
+ },
+ "coverage": null,
+ "definitions": [
+  {
+   "definition": "Rate quoted by a bank to its customers, inclusive of the bank's margin. The 1130 rates are the best counter rates of selected commercial banks.",
+   "term": "Counter rate"
+  },
+  {
+   "definition": "Rate at which banks buy foreign currency against ringgit.",
+   "term": "Buying Rate"
+  },
+  {
+   "definition": "Rate at which banks sell foreign currency against ringgit.",
+   "term": "Selling Rate"
+  },
+  {
+   "definition": "A currency traded and settled only onshore. Offshore trading of the ringgit is not permitted under Malaysia's foreign exchange policy.",
+   "term": "Non-internationalised currency"
+  },
+  {
+   "definition": "Regime in which the exchange rate is market-determined, with central bank intervention to contain excessive volatility. In place for the ringgit since 22 July 2005.",
+   "term": "Managed float"
+  }
+ ],
+ "description": "Daily rates of exchange of the Malaysian ringgit vis-à-vis selected currencies at 1130, which are the best counter rates offered by selected commercial banks.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "<currency_code>": 4,
+    "JPY": 6
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference date of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd).",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Rate for buying the ringgit using foreign currency ('buying'), or selling the ringgit for foreign currency ('selling'). In general, the selling rate is higher than the buying rate, as the opposite would imply that you could profit from arbitrage. Middle rates are not provided for rates at 1130.",
+   "name": "rate_type",
+   "title": "Rate Type",
+   "type": "String",
+   "values": {
+    "buying": "Buying Rate",
+    "selling": "Selling Rate"
+   }
+  },
+  {
+   "description": "One of 27 columns indicating the rate of exchange of MYR to that currency (3-letter code), for that day and rate type. The currency name can be derived from the [currency code lookup table](https://data.gov.my/data-catalogue/currency_codes). It should be noted that the ringgit is the numerator, so higher values indicate a depreciation while lower values indicate an appreciation.",
+   "name": "<currency_code>",
+   "precision": 4,
+   "precision_override": {
+    "JPY": 6
+   },
+   "title": "Currency",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "2 May 2003",
+ "frequency": "DAILY",
+ "methodology": "This dataset holds the rates at 1130: for each day, a buying and a selling rate for each of seven currencies. No middle rate is published at 1130. All rates are in ringgit per 1 unit of foreign currency, including currencies conventionally quoted per 100 units, such as the Japanese yen and Indonesian rupiah.\n\nThe ringgit is non-internationalised: it is traded and settled only in Malaysia, under the regulation of BNM, and offshore trading is not permitted. Offshore instruments such as non-deliverable forwards (NDFs) are indicative and settled in foreign currencies, so BNM has full oversight over trading of the ringgit.\n\nThe exchange rates of the ringgit are recorded at set times on every business day:\n- 0900, 1200 and 1700: rates in the Kuala Lumpur Interbank Foreign Exchange Market, the reference rates for the start, middle and end of the day\n- 1130: the best counter rates offered by selected commercial banks",
+ "methodology_pending": false,
+ "notes": "1. The 1130 rates are the best counter rates of selected commercial banks and include the banks' margins, so they are not comparable with the interbank rates at 0900, 1200 and 1700. Spreads between the buying and selling rates for the US dollar are typically RM0.02 to RM0.07, against RM0.002 to RM0.004 in the interbank market.\n2. From 2 September 1998 to 21 July 2005, the ringgit was pegged at RM3.8000 per US dollar. Rates against the US dollar over this period were administered rather than market-determined, and rates against other currencies moved only with those currencies' movements against the US dollar. The ringgit has been under a managed float since 22 July 2005.\n3. Coverage varies by currency: USD, JPY, GBP and SGD from 2 May 2003; EUR from 13 October 2004; and AUD and CAD from 26 March 2007.\n4. Rates are recorded on business days only, with no observations on weekends or public holidays.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Daily Exchange Rates (1130)"
+}

@@ -1,0 +1,339 @@
+# Display names for codes that appear as parameters in questions, in English and Malay.
+# Malay follows the terms used in Bank Negara Malaysia's Malay publications where one exists.
+# Used as {param:lab.<section>} in config/templates/*.toml.
+
+[currency]
+USD = { en = "US dollar", ms = "dolar AS" }
+EUR = { en = "euro", ms = "euro" }
+GBP = { en = "pound sterling", ms = "paun sterling" }
+JPY = { en = "Japanese yen", ms = "yen Jepun" }
+SGD = { en = "Singapore dollar", ms = "dolar Singapura" }
+AUD = { en = "Australian dollar", ms = "dolar Australia" }
+CAD = { en = "Canadian dollar", ms = "dolar Kanada" }
+CNY = { en = "Chinese renminbi", ms = "renminbi China" }
+CHF = { en = "Swiss franc", ms = "franc Swiss" }
+THB = { en = "Thai baht", ms = "baht Thailand" }
+IDR = { en = "Indonesian rupiah", ms = "rupiah Indonesia" }
+HKD = { en = "Hong Kong dollar", ms = "dolar Hong Kong" }
+KRW = { en = "South Korean won", ms = "won Korea Selatan" }
+PHP = { en = "Philippine peso", ms = "peso Filipina" }
+INR = { en = "Indian rupee", ms = "rupee India" }
+SAR = { en = "Saudi riyal", ms = "riyal Arab Saudi" }
+NZD = { en = "New Zealand dollar", ms = "dolar New Zealand" }
+TWD = { en = "New Taiwan dollar", ms = "dolar baharu Taiwan" }
+BND = { en = "Brunei dollar", ms = "dolar Brunei" }
+AED = { en = "UAE dirham", ms = "dirham UAE" }
+VND = { en = "Vietnamese dong", ms = "dong Vietnam" }
+usd = { en = "US dollar", ms = "dolar AS" }
+eur = { en = "euro", ms = "euro" }
+gbp = { en = "pound sterling", ms = "paun sterling" }
+jpy = { en = "Japanese yen", ms = "yen Jepun" }
+sgd = { en = "Singapore dollar", ms = "dolar Singapura" }
+cny = { en = "Chinese renminbi", ms = "renminbi China" }
+chf = { en = "Swiss franc", ms = "franc Swiss" }
+thb = { en = "Thai baht", ms = "baht Thailand" }
+idr = { en = "Indonesian rupiah", ms = "rupiah Indonesia" }
+hkd = { en = "Hong Kong dollar", ms = "dolar Hong Kong" }
+xdr = { en = "Special Drawing Right (SDR)", ms = "Hak Pengeluaran Khas (SDR)" }
+
+[rate_type]
+buying = { en = "buying rate", ms = "kadar beli" }
+selling = { en = "selling rate", ms = "kadar jual" }
+middle = { en = "middle rate", ms = "kadar tengah" }
+
+[tenure]
+overnight = { en = "overnight", ms = "semalaman" }
+1w = { en = "1-week", ms = "1 minggu" }
+1m = { en = "1-month", ms = "1 bulan" }
+2m = { en = "2-month", ms = "2 bulan" }
+3m = { en = "3-month", ms = "3 bulan" }
+6m = { en = "6-month", ms = "6 bulan" }
+9m = { en = "9-month", ms = "9 bulan" }
+12m = { en = "12-month", ms = "12 bulan" }
+1y = { en = "1-year", ms = "1 tahun" }
+2y = { en = "2-year", ms = "2 tahun" }
+3y = { en = "3-year", ms = "3 tahun" }
+4y = { en = "4-year", ms = "4 tahun" }
+5y = { en = "5-year", ms = "5 tahun" }
+7y = { en = "7-year", ms = "7 tahun" }
+10y = { en = "10-year", ms = "10 tahun" }
+15y = { en = "15-year", ms = "15 tahun" }
+20y = { en = "20-year", ms = "20 tahun" }
+30y = { en = "30-year", ms = "30 tahun" }
+
+[instrument_bond]
+mgs = { en = "Malaysian Government Securities (MGS)", ms = "Sekuriti Kerajaan Malaysia (MGS)" }
+gii = { en = "Government Investment Issues (GII)", ms = "Terbitan Pelaburan Kerajaan (GII)" }
+
+[weight]
+one_oz = { en = "1 oz", ms = "1 auns" }
+half_oz = { en = "½ oz", ms = "½ auns" }
+quarter_oz = { en = "¼ oz", ms = "¼ auns" }
+
+[aggregate]
+m1 = { en = "M1", ms = "M1" }
+m2 = { en = "M2", ms = "M2" }
+m3 = { en = "M3", ms = "M3" }
+
+[institution]
+banking_system = { en = "the banking system", ms = "sistem perbankan" }
+commercial_banks = { en = "commercial banks", ms = "bank perdagangan" }
+islamic_banks = { en = "Islamic banks", ms = "bank Islam" }
+investment_banks = { en = "investment banks", ms = "bank pelaburan" }
+finance_companies = { en = "finance companies", ms = "syarikat kewangan" }
+merchant_banks = { en = "merchant banks", ms = "bank saudagar" }
+
+[irate]
+base_lending_rate = { en = "base lending rate (BLR)", ms = "Kadar Pinjaman Asas (BLR)" }
+average_lending_rate = { en = "average lending rate (ALR)", ms = "kadar pinjaman purata (ALR)" }
+base_rate = { en = "base rate (BR)", ms = "Kadar Asas (BR)" }
+savings_deposit = { en = "savings deposit rate", ms = "kadar deposit simpanan" }
+fixed_deposit_1m = { en = "1-month fixed deposit rate", ms = "kadar deposit tetap 1 bulan" }
+fixed_deposit_3m = { en = "3-month fixed deposit rate", ms = "kadar deposit tetap 3 bulan" }
+fixed_deposit_6m = { en = "6-month fixed deposit rate", ms = "kadar deposit tetap 6 bulan" }
+fixed_deposit_9m = { en = "9-month fixed deposit rate", ms = "kadar deposit tetap 9 bulan" }
+fixed_deposit_12m = { en = "12-month fixed deposit rate", ms = "kadar deposit tetap 12 bulan" }
+average_financing_rate = { en = "average financing rate", ms = "kadar pembiayaan purata" }
+base_financing_rate = { en = "base financing rate (BFR)", ms = "Kadar Pembiayaan Asas (BFR)" }
+weighted_average_lending_rate = { en = "weighted average lending rate", ms = "kadar pinjaman purata berwajaran" }
+
+[sector]
+agriculture = { en = "the agriculture, forestry and fishing sector", ms = "sektor pertanian, perhutanan dan perikanan" }
+mining = { en = "the mining and quarrying sector", ms = "sektor perlombongan dan pengkuarian" }
+manufacturing = { en = "the manufacturing sector", ms = "sektor pembuatan" }
+electricity_gas = { en = "the electricity, gas, steam and air conditioning supply sector", ms = "sektor bekalan elektrik, gas, wap dan penyaman udara" }
+water_waste = { en = "the water supply, sewerage and waste management sector", ms = "sektor bekalan air, pembetungan dan pengurusan sisa" }
+construction = { en = "the construction sector", ms = "sektor pembinaan" }
+wholesale_retail = { en = "the wholesale and retail trade sector (including repair of motor vehicles)", ms = "sektor perdagangan borong dan runcit (termasuk pembaikan kenderaan bermotor)" }
+accommodation_food = { en = "the accommodation and food services sector", ms = "sektor penginapan dan perkhidmatan makanan" }
+transport_storage = { en = "the transportation and storage sector", ms = "sektor pengangkutan dan penyimpanan" }
+information_communication = { en = "the information and communication sector", ms = "sektor maklumat dan komunikasi" }
+finance_insurance = { en = "the financial and insurance/takaful activities sector", ms = "sektor aktiviti kewangan dan insurans/takaful" }
+real_estate = { en = "the real estate sector", ms = "sektor hartanah" }
+professional_technical = { en = "the professional, scientific and technical activities sector", ms = "sektor aktiviti profesional, saintifik dan teknikal" }
+administrative_support = { en = "the administrative and support services sector", ms = "sektor perkhidmatan pentadbiran dan sokongan" }
+education_health_others = { en = "the education, health and others sector", ms = "sektor pendidikan, kesihatan dan lain-lain" }
+household = { en = "the household sector", ms = "sektor isi rumah" }
+other_sectors = { en = "other sectors", ms = "sektor-sektor lain" }
+total = { en = "all sectors together", ms = "semua sektor secara keseluruhan" }
+
+[ib_seg]
+conventional_interbank = { en = "the conventional interbank market", ms = "pasaran antara bank konvensional" }
+conventional_total = { en = "the conventional money market as a whole (BNM money market operations and the interbank market together)", ms = "keseluruhan pasaran wang konvensional (operasi pasaran wang BNM dan pasaran antara bank digabungkan)" }
+islamic_interbank = { en = "the Islamic interbank market", ms = "pasaran antara bank Islam" }
+
+[side]
+selling = { en = "selling", ms = "jualan" }
+buying = { en = "buying", ms = "belian" }
+
+[session]
+"0900" = { en = "0900", ms = "0900" }
+"1200" = { en = "1200", ms = "1200" }
+"1700" = { en = "1700", ms = "1700" }
+
+[purpose]
+residential_property = { en = "the purchase of residential property", ms = "pembelian harta kediaman" }
+non_residential_property = { en = "the purchase of non-residential property", ms = "pembelian harta bukan kediaman" }
+fixed_assets_vehicles_cars = { en = "the purchase of passenger cars", ms = "pembelian kereta penumpang" }
+fixed_assets_vehicles = { en = "the purchase of transport vehicles", ms = "pembelian kenderaan pengangkutan" }
+personal_uses = { en = "personal uses", ms = "kegunaan peribadi" }
+credit_card = { en = "credit cards", ms = "kad kredit" }
+securities = { en = "the purchase of securities", ms = "pembelian sekuriti" }
+working_capital = { en = "working capital", ms = "modal kerja" }
+construction = { en = "construction", ms = "pembinaan" }
+total = { en = "all purposes together", ms = "semua tujuan secara keseluruhan" }
+residential_property_up_to_300k = { en = "residential property costing RM300,000 or less", ms = "harta kediaman berharga RM300,000 dan ke bawah" }
+residential_property_300k_to_500k = { en = "residential property costing above RM300,000 up to RM500,000", ms = "harta kediaman berharga melebihi RM300,000 hingga RM500,000" }
+residential_property_500k_to_1m = { en = "residential property costing above RM500,000 up to RM1 million", ms = "harta kediaman berharga melebihi RM500,000 hingga RM1 juta" }
+residential_property_above_1m = { en = "residential property costing above RM1 million", ms = "harta kediaman berharga melebihi RM1 juta" }
+
+[flow]
+applied = { en = "applied for", ms = "dipohon" }
+approved = { en = "approved", ms = "diluluskan" }
+disbursed = { en = "disbursed", ms = "dikeluarkan" }
+repaid = { en = "repaid", ms = "dibayar balik" }
+
+[dep_type]
+deposits_demand = { en = "demand deposits", ms = "deposit permintaan" }
+deposits_savings = { en = "savings deposits", ms = "deposit simpanan" }
+deposits_fixed_investment = { en = "fixed, tawarruq fixed and investment deposits", ms = "deposit tetap, deposit tetap tawarruq dan deposit pelaburan" }
+deposits_foreign_currency = { en = "foreign currency deposits", ms = "deposit mata wang asing" }
+deposits = { en = "total deposits (excluding repos)", ms = "jumlah deposit (tidak termasuk repo)" }
+
+[holder]
+individuals = { en = "individuals", ms = "individu" }
+business_enterprises = { en = "business enterprises", ms = "perusahaan perniagaan" }
+federal_government = { en = "the Federal Government", ms = "Kerajaan Persekutuan" }
+state_government = { en = "state governments", ms = "kerajaan negeri" }
+statutory_agencies = { en = "statutory agencies", ms = "badan berkanun" }
+financial_institutions = { en = "financial institutions", ms = "institusi kewangan" }
+
+[system]
+rentas = { en = "RENTAS", ms = "RENTAS" }
+interbank_giro = { en = "Interbank GIRO", ms = "Interbank GIRO" }
+fpx = { en = "FPX", ms = "FPX" }
+direct_debit = { en = "Direct Debit", ms = "Debit Langsung" }
+jompay = { en = "JomPAY", ms = "JomPAY" }
+rpp = { en = "the Real-time Retail Payments Platform (RPP)", ms = "Platform Pembayaran Runcit Masa Nyata (RPP)" }
+
+[pay_instrument]
+credit_card = { en = "credit card", ms = "kad kredit" }
+charge_card = { en = "charge card", ms = "kad caj" }
+debit_card = { en = "debit card", ms = "kad debit" }
+emoney = { en = "e-money", ms = "e-wang" }
+cheques = { en = "cheque", ms = "cek" }
+
+[channel]
+atm_cash_withdrawals = { en = "ATM cash withdrawals", ms = "pengeluaran tunai ATM" }
+atm_financial_transactions = { en = "ATM financial transactions", ms = "transaksi kewangan ATM" }
+mobile_banking = { en = "mobile banking", ms = "perbankan mudah alih" }
+internet_banking = { en = "internet banking", ms = "perbankan internet" }
+internet_banking_individual = { en = "internet banking by individual users", ms = "perbankan internet oleh pengguna individu" }
+internet_banking_corporate = { en = "internet banking by corporate users", ms = "perbankan internet oleh pengguna korporat" }
+
+[channel_txn]
+atm_cash_withdrawals = { en = "ATM cash withdrawals", ms = "pengeluaran tunai ATM" }
+atm_financial_transactions = { en = "ATM financial transactions", ms = "transaksi kewangan ATM" }
+mobile_banking = { en = "mobile banking transactions", ms = "transaksi perbankan mudah alih" }
+internet_banking = { en = "internet banking transactions", ms = "transaksi perbankan internet" }
+internet_banking_individual = { en = "internet banking transactions by individual users", ms = "transaksi perbankan internet oleh pengguna individu" }
+internet_banking_corporate = { en = "internet banking transactions by corporate users", ms = "transaksi perbankan internet oleh pengguna korporat" }
+
+[sub_channel]
+mobile_banking = { en = "mobile banking subscribers", ms = "pelanggan perbankan mudah alih" }
+internet_banking = { en = "internet banking subscribers", ms = "pelanggan perbankan internet" }
+internet_banking_individual = { en = "individual internet banking subscribers", ms = "pelanggan perbankan internet individu" }
+internet_banking_corporate = { en = "corporate internet banking subscribers", ms = "pelanggan perbankan internet korporat" }
+
+[denomination]
+note_rm1 = { en = "RM1 notes", ms = "wang kertas RM1" }
+note_rm5 = { en = "RM5 notes", ms = "wang kertas RM5" }
+note_rm10 = { en = "RM10 notes", ms = "wang kertas RM10" }
+note_rm20 = { en = "RM20 notes", ms = "wang kertas RM20" }
+note_rm50 = { en = "RM50 notes", ms = "wang kertas RM50" }
+note_rm100 = { en = "RM100 notes", ms = "wang kertas RM100" }
+coin_10sen = { en = "10 sen coins", ms = "syiling 10 sen" }
+coin_20sen = { en = "20 sen coins", ms = "syiling 20 sen" }
+coin_50sen = { en = "50 sen coins", ms = "syiling 50 sen" }
+
+[m3_component]
+transaction_balances_currency_in_circulation = { en = "currency in circulation", ms = "mata wang dalam edaran" }
+transaction_balances_demand_deposits = { en = "demand deposits", ms = "deposit permintaan" }
+broad_quasi_money_fixed_deposits = { en = "fixed deposits", ms = "deposit tetap" }
+broad_quasi_money_savings_deposits = { en = "savings deposits", ms = "deposit simpanan" }
+broad_quasi_money_foreign_currency_deposits = { en = "foreign currency deposits", ms = "deposit mata wang asing" }
+
+[gi_class]
+motor = { en = "motor insurance", ms = "insurans motor" }
+fire = { en = "fire insurance", ms = "insurans kebakaran" }
+medical_personal_accident = { en = "medical and health, and personal accident insurance", ms = "insurans perubatan dan kesihatan, serta kemalangan diri" }
+marine_aviation_transit = { en = "marine, aviation and transit insurance", ms = "insurans marin, penerbangan dan transit" }
+liability = { en = "liability insurance", ms = "insurans liabiliti" }
+engineering = { en = "contractor's all risk and engineering insurance", ms = "insurans semua risiko kontraktor dan kejuruteraan" }
+total = { en = "all classes of general insurance combined", ms = "semua kelas insurans am digabungkan" }
+
+[ins_count]
+agents_life = { en = "registered life insurance agents", ms = "ejen insurans hayat berdaftar" }
+agents_general = { en = "registered general insurance agents", ms = "ejen insurans am berdaftar" }
+licensees = { en = "insurance licensees (all types)", ms = "pemegang lesen insurans (semua jenis)" }
+life_new_policies = { en = "new life insurance policies", ms = "polisi insurans hayat baharu" }
+life_in_force_policies = { en = "life insurance policies in force", ms = "polisi insurans hayat yang berkuat kuasa" }
+
+[ins_rm]
+premium_income = { en = "total premium income", ms = "jumlah pendapatan premium" }
+life_premium_income = { en = "life insurance premium income", ms = "pendapatan premium insurans hayat" }
+general_gross_direct_premiums = { en = "general insurance gross direct premiums", ms = "premium langsung kasar insurans am" }
+fund_assets = { en = "total insurance fund assets", ms = "jumlah aset dana insurans" }
+benefit_payments = { en = "total benefit payments", ms = "jumlah bayaran manfaat" }
+general_claims_net = { en = "general insurance net claims paid", ms = "tuntutan bersih insurans am yang dibayar" }
+
+[ins_pct]
+general_claims_ratio = { en = "general insurance claims ratio (all classes)", ms = "nisbah tuntutan insurans am (semua kelas)" }
+general_claims_ratio_motor = { en = "general insurance claims ratio for motor", ms = "nisbah tuntutan insurans am bagi motor" }
+general_claims_ratio_fire = { en = "general insurance claims ratio for fire", ms = "nisbah tuntutan insurans am bagi kebakaran" }
+life_surrender_rate = { en = "life insurance surrender rate", ms = "kadar penyerahan polisi insurans hayat" }
+share_of_gni_premium_income = { en = "total premium income as a share of GNI", ms = "jumlah pendapatan premium sebagai peratusan PNK" }
+
+[tak_count]
+operators = { en = "registered takaful operators", ms = "pengendali takaful berdaftar" }
+agents = { en = "takaful agents in total", ms = "ejen takaful secara keseluruhan" }
+agents_family = { en = "family takaful agents", ms = "ejen takaful keluarga" }
+employees = { en = "employees of takaful operators", ms = "pekerja pengendali takaful" }
+
+[tak_rm]
+net_contributions = { en = "total net takaful contributions", ms = "jumlah sumbangan bersih takaful" }
+fund_assets = { en = "total takaful fund assets", ms = "jumlah aset dana takaful" }
+fund_assets_family = { en = "family takaful fund assets", ms = "aset dana takaful keluarga" }
+benefits = { en = "total net takaful benefits and claims paid", ms = "jumlah bayaran manfaat dan tuntutan bersih takaful" }
+
+[cc_col]
+purchases = { en = "purchases", ms = "pembelian" }
+cash_advances = { en = "cash advances", ms = "pendahuluan tunai" }
+
+[ff_item]
+overall_balance = { en = "overall balance (surplus, or deficit if negative)", ms = "imbangan keseluruhan (lebihan, atau defisit jika negatif)" }
+overall_balance_current = { en = "current balance", ms = "imbangan semasa" }
+overall_balance_current_revenue = { en = "revenue", ms = "hasil" }
+net_domestic_borrowing = { en = "net domestic borrowing", ms = "pinjaman dalam negeri bersih" }
+
+[ff_spend]
+overall_balance_current_opex = { en = "operating expenditure", ms = "perbelanjaan mengurus" }
+overall_balance_net_devex_gross = { en = "gross development expenditure", ms = "perbelanjaan pembangunan kasar" }
+
+[revenue]
+total = { en = "total revenue", ms = "jumlah hasil" }
+direct_taxes = { en = "direct taxes", ms = "cukai langsung" }
+indirect_taxes = { en = "indirect taxes", ms = "cukai tidak langsung" }
+non_tax_revenue = { en = "non-tax revenue", ms = "hasil bukan cukai" }
+direct_taxes_companies_income = { en = "companies income tax", ms = "cukai pendapatan syarikat" }
+direct_taxes_individuals_income = { en = "individual income tax", ms = "cukai pendapatan individu" }
+direct_taxes_petroleum_income = { en = "petroleum income tax", ms = "cukai pendapatan petroleum" }
+direct_taxes_stamp_duties = { en = "stamp duties", ms = "duti setem" }
+indirect_taxes_sales = { en = "sales tax", ms = "cukai jualan" }
+indirect_taxes_service = { en = "service tax", ms = "cukai perkhidmatan" }
+indirect_taxes_excise_duties = { en = "excise duties", ms = "duti eksais" }
+indirect_taxes_import_duties = { en = "import duties", ms = "duti import" }
+non_tax_revenue_petroleum_royalty = { en = "petroleum royalty", ms = "royalti petroleum" }
+
+[ed_sector]
+total = { en = "all sectors", ms = "semua sektor" }
+public_sector = { en = "the public sector", ms = "sektor awam" }
+private_sector = { en = "the private sector", ms = "sektor swasta" }
+
+[reserve_item]
+gold = { en = "gold", ms = "emas" }
+foreign_currency_reserves = { en = "foreign currency reserves", ms = "rizab mata wang asing" }
+sdrs = { en = "Special Drawing Rights", ms = "Hak Pengeluaran Khas" }
+imf_reserve_position = { en = "the IMF reserve position", ms = "kedudukan rizab IMF" }
+
+[myor]
+myor = { en = "MYOR", ms = "MYOR" }
+myor_i = { en = "MYOR-i", ms = "MYOR-i" }
+
+[fe_col]
+hires = { en = "hires", ms = "pengambilan pekerja" }
+separations = { en = "separations", ms = "pemisahan pekerja" }
+quits = { en = "quits", ms = "pekerja yang berhenti sendiri" }
+layoffs = { en = "layoffs", ms = "pemberhentian pekerja" }
+
+# English plurals for amounts ("2,500 US dollars"); Malay has no plural marking.
+[currency_pl]
+USD = { en = "US dollars", ms = "dolar AS" }
+EUR = { en = "euros", ms = "euro" }
+GBP = { en = "pounds sterling", ms = "paun sterling" }
+JPY = { en = "Japanese yen", ms = "yen Jepun" }
+SGD = { en = "Singapore dollars", ms = "dolar Singapura" }
+AUD = { en = "Australian dollars", ms = "dolar Australia" }
+CNY = { en = "Chinese renminbi", ms = "renminbi China" }
+THB = { en = "Thai baht", ms = "baht Thailand" }
+IDR = { en = "Indonesian rupiah", ms = "rupiah Indonesia" }
+KRW = { en = "South Korean won", ms = "won Korea Selatan" }
+
+[reserve_rm]
+net_international_reserves = { en = "net international reserves", ms = "rizab antarabangsa bersih" }
+net_official_reserves = { en = "net official reserves", ms = "rizab rasmi bersih" }
+net_international_reserves_gross = { en = "gross international reserves", ms = "rizab antarabangsa kasar" }
+
+[dsr_def]
+total = { en = "total external debt definition used from 2009", ms = "takrif jumlah hutang luar negeri yang digunakan mulai 2009" }
+offshore_borrowing = { en = "offshore borrowing definition used up to 2008", ms = "takrif pinjaman luar pesisir yang digunakan sehingga 2008" }

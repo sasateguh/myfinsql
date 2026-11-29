@@ -1,0 +1,128 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Monthly Interest Rates",
+  "url": "https://data.bnm.gov.my/data-catalogue/interest_rates_monthly",
+  "year": "2026"
+ },
+ "coverage": "Commercial banks and investment banks",
+ "definitions": [
+  {
+   "definition": "Average fixed deposit rates for maturities of 1, 3, 6, 9 and 12 months, computed as simple averages.",
+   "term": "Fixed deposit rates"
+  },
+  {
+   "definition": "Fixed deposit rates averaged across institutions, weighted by the amount of each institution's fixed deposits.",
+   "term": "Weighted average fixed deposit rates"
+  },
+  {
+   "definition": "Average savings deposit rate, computed as a simple average.",
+   "term": "Savings deposit rate"
+  },
+  {
+   "definition": "Savings deposit rates averaged across institutions, weighted by the amount of each institution's savings deposits.",
+   "term": "Weighted average savings deposit rate"
+  },
+  {
+   "definition": "The BR was used as the reference rate for new retail floating-rate loans and financing from 2 January 2015 to 31 July 2022. It comprises each financial institution's benchmark cost of funds and the Statutory Reserve Requirement (SRR) cost. Other components of loan pricing, such as borrower credit risk, liquidity risk premium, operating costs and profit margins, are reflected in the spread above the BR.",
+   "term": "Base Rate (BR)"
+  },
+  {
+   "definition": "BR averaged across institutions, weighted by each institution's outstanding loans and financing priced on the BR.",
+   "term": "Weighted average BR"
+  },
+  {
+   "definition": "Average of the base lending rates that commercial banks quote to their customers, computed as a simple average. The BLR was the main reference rate for floating-rate loans from 1983 to 2014 and included cost of funds, SRR cost, liquidity risk premium, operating costs and profit margins. The Reference Rate Framework (RRF), introduced in 2015, established the BR as the reference rate for pricing retail floating-rate loans and financing.",
+   "term": "Base Lending Rate (BLR)"
+  },
+  {
+   "definition": "BLR averaged across institutions, weighted by each institution's outstanding loans priced on the BLR.",
+   "term": "Weighted average BLR"
+  },
+  {
+   "definition": "Average lending rate on outstanding loans extended by commercial banks and investment banks, computed as a simple average.",
+   "term": "Average lending rate (ALR)"
+  },
+  {
+   "definition": "Lending rates on outstanding loans averaged across institutions, weighted by the amount of each institution's outstanding loans.",
+   "term": "Weighted average lending rate"
+  },
+  {
+   "definition": "The SBR replaced the BR as the reference rate for new retail floating-rate loans and financing from 1 August 2022. Unlike the BR, the SBR is the same for all financial institutions and is linked solely to the Overnight Policy Rate (OPR), which is determined by the Monetary Policy Committee (MPC) of BNM. Other components of loan pricing, such as borrower credit risk, liquidity risk premium, operating costs, profit margins and SRR cost, are reflected in the spread above the SBR.",
+   "term": "Standardised Base Rate (SBR)"
+  }
+ ],
+ "description": "Monthly deposit and lending rates of commercial banks and investment banks.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "value": 2
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference month of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each month is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Type of banking institution quoting the rate.",
+   "name": "institution",
+   "title": "Institution",
+   "type": "String",
+   "values": {
+    "commercial_banks": "Commercial Banks",
+    "investment_banks": "Investment Banks"
+   }
+  },
+  {
+   "description": "Type of deposit or lending rate. Codes beginning with `weighted_` are the weighted-average versions of the corresponding rates. Investment banks report only fixed deposit and average lending rates.",
+   "name": "rate",
+   "title": "Rate",
+   "type": "String",
+   "values": {
+    "average_lending_rate": "Average Lending Rate (ALR)",
+    "base_lending_rate": "Base Lending Rate (BLR)",
+    "base_rate": "Base Rate (BR)",
+    "fixed_deposit_12m": "Fixed Deposit: 12 Months",
+    "fixed_deposit_1m": "Fixed Deposit: 1 Month",
+    "fixed_deposit_3m": "Fixed Deposit: 3 Months",
+    "fixed_deposit_6m": "Fixed Deposit: 6 Months",
+    "fixed_deposit_9m": "Fixed Deposit: 9 Months",
+    "savings_deposit": "Savings Deposit",
+    "weighted_average_lending_rate": "Weighted Average Lending Rate",
+    "weighted_base_lending_rate": "Weighted Average Base Lending Rate",
+    "weighted_base_rate": "Weighted Average Base Rate",
+    "weighted_fixed_deposit_12m": "Weighted Average Fixed Deposit: 12 Months",
+    "weighted_fixed_deposit_1m": "Weighted Average Fixed Deposit: 1 Month",
+    "weighted_fixed_deposit_3m": "Weighted Average Fixed Deposit: 3 Months",
+    "weighted_fixed_deposit_6m": "Weighted Average Fixed Deposit: 6 Months",
+    "weighted_fixed_deposit_9m": "Weighted Average Fixed Deposit: 9 Months",
+    "weighted_savings_deposit": "Weighted Average Savings Deposit"
+   }
+  },
+  {
+   "description": "Rate for the institution type, as published. In percent per annum, as published. It is a ratio or rate, so never sum it across rows.",
+   "name": "value",
+   "precision": 2,
+   "title": "Value",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "Jan 1997",
+ "frequency": "MONTHLY",
+ "methodology": "This dataset contains the monthly average rates of commercial banks and investment banks: fixed deposit rates at tenures of 1 to 12 months, the savings deposit rate, the reference rates for floating-rate loans (the Base Lending Rate (BLR) and the Base Rate (BR)) and the average lending rate (ALR) on outstanding loans. Rates for fixed deposits with maturities exceeding 12 months are negotiable and are therefore not included.",
+ "methodology_pending": false,
+ "notes": "1. From August 2000, the fixed deposit rate series of commercial banks and investment banks were revised: the rate for each tenure is the rate quoted for that maturity alone. Data before August 2000 reflect the average maturity.\n2. From 1 August 2022, the Standardised Base Rate (SBR) replaced the BR as the reference rate for new retail floating-rate loans. Existing BR- and BLR-based loans applied for before that date continue to be referenced against the BR and BLR respectively. After that date, however, the BR and BLR move exactly in tandem with the SBR, as any adjustment to the SBR is reflected at the same time in the BR and BLR.\n3. In March 2012, the following banks were added to the computation of the ALR: Industrial and Commercial Bank of China from November 2010, Sumitomo Mitsui Banking Corporation from May 2011, and Mizuho Corporate Bank (Malaysia) Berhad and BNP Paribas Malaysia Berhad from December 2011.\n4. In June 2019, data from April 2018 onwards were revised due to the acquisition of Asian Finance Bank Berhad by Malaysia Building Society Berhad to form MBSB Bank Berhad.\n5. Figures for the latest two years are subject to revision.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Monthly Interest Rates"
+}

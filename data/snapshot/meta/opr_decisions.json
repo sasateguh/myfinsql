@@ -1,0 +1,76 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Overnight Policy Rate (OPR) Decisions",
+  "url": "https://data.bnm.gov.my/data-catalogue/opr_decisions",
+  "year": "2026"
+ },
+ "coverage": null,
+ "definitions": [
+  {
+   "definition": "Policy interest rate decided by the Monetary Policy Committee of BNM to signal the stance of monetary policy.",
+   "term": "Overnight Policy Rate (OPR)"
+  },
+  {
+   "definition": "Committee of Bank Negara Malaysia responsible for formulating monetary policy and the policies for the conduct of monetary policy operations.",
+   "term": "Monetary Policy Committee (MPC)"
+  },
+  {
+   "definition": "Range around the OPR, between a ceiling rate and a floor rate, within which the overnight interbank rate fluctuates.",
+   "term": "Interest rate corridor"
+  }
+ ],
+ "description": "Every decision of the Monetary Policy Committee of Bank Negara Malaysia on the Overnight Policy Rate (OPR) since May 2004, including the ceiling and floor rates of the interest rate corridor.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "corridor_ceiling": 2,
+    "corridor_floor": 2,
+    "opr": 2
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The date the decision was announced, in YYYY-MM-DD format",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "New OPR level announced following the decision, in percent per annum. The level prevails until superseded by a subsequent decision.",
+   "name": "opr",
+   "precision": 2,
+   "title": "Overnight Policy Rate",
+   "type": "Float"
+  },
+  {
+   "description": "Ceiling rate of the interest rate corridor, in percent per annum.",
+   "name": "corridor_ceiling",
+   "precision": 2,
+   "title": "Corridor Ceiling",
+   "type": "Float"
+  },
+  {
+   "description": "Floor rate of the interest rate corridor, in percent per annum.",
+   "name": "corridor_floor",
+   "precision": 2,
+   "title": "Corridor Floor",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "26 May 2004",
+ "frequency": "EVENT",
+ "methodology": "This dataset records every OPR decision by the Monetary Policy Committee (MPC) from 26 May 2004, including decisions where the OPR was maintained. Each decision is recorded on the date it was announced, together with the resulting OPR level. The ceiling and floor rates of the interest rate corridor are also provided.\n\nThe OPR is the policy interest rate decided by the MPC to signal the stance of monetary policy. The dataset is updated when a new monetary policy decision is announced.\n\nThe ceiling and floor rates of the interest rate corridor are set at 25 basis points above and below the OPR, respectively.",
+ "methodology_pending": false,
+ "notes": null,
+ "partial_note": null,
+ "status": "active",
+ "title": "Overnight Policy Rate (OPR) Decisions"
+}

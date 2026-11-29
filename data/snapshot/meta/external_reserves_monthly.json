@@ -1,0 +1,70 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Monthly External Reserves",
+  "url": "https://data.bnm.gov.my/data-catalogue/external_reserves_monthly",
+  "year": "2026"
+ },
+ "coverage": null,
+ "definitions": null,
+ "description": "Monthly external reserves of Malaysia in ringgit, from net official reserves down to gross reserves and external liabilities, at the end of each month.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "item_level": 0,
+    "value": 2
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference month of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each month is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Reserve item; `net_official_reserves` is the total. `net_international_reserves_liabilities` (external liabilities, a \"Less:\" item in the source) is stored as a negative value so that the parts add up. Codes are hierarchical: a child's code is usually its parent's code plus a suffix (e.g. `net_international_reserves` > `net_international_reserves_gross`); children of a single total have no prefix. Totals and subtotals are stored alongside their parts, so filter on `item_level` to avoid double counting: `item_level == 1` gives the parts that add up to `net_official_reserves`.",
+   "name": "item",
+   "title": "Item",
+   "type": "String",
+   "values": {
+    "net_international_reserves": "Net International Reserves",
+    "net_international_reserves_gross": "Gross International Reserves",
+    "net_international_reserves_gross_gold_fx": "Gold and Foreign Exchange",
+    "net_international_reserves_gross_imf_position": "IMF Reserve Position",
+    "net_international_reserves_gross_sdr": "Special Drawing Rights",
+    "net_international_reserves_liabilities": "Less: External Liabilities",
+    "net_official_reserves": "Net Official Reserves",
+    "other_official_reserves": "Other Official Reserves"
+   }
+  },
+  {
+   "description": "Depth of `item` in its hierarchy (levels 0–3 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `item` says which rows add up.",
+   "name": "item_level",
+   "title": "Item Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Amount at the end of the period. Negative for external liabilities. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "value",
+   "precision": 2,
+   "title": "Value",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "Jan 1998",
+ "frequency": "MONTHLY",
+ "methodology": null,
+ "methodology_pending": true,
+ "notes": null,
+ "partial_note": null,
+ "status": "active",
+ "title": "Monthly External Reserves"
+}

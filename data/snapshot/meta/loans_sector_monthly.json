@@ -1,0 +1,427 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Monthly Loans/Financing by Sector",
+  "url": "https://data.bnm.gov.my/data-catalogue/loans_sector_monthly",
+  "year": "2026"
+ },
+ "coverage": "Commercial banks, Islamic banks and investment banks",
+ "definitions": [
+  {
+   "definition": "Loans/financing to customers in the industry for the provision of short-stay accommodation for visitors and other travellers and the provision of complete meals and drinks fit for immediate consumption.",
+   "term": "Accommodation and Food Service Activities"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for activities that support general business operations, including rental and leasing, employment activities, travel agency, tour operator and other reservation service activities, security and investigation activities, services to buildings and landscape activities, and office administrative, office support and other business support activities.",
+   "term": "Administrative and Support Service Activities"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the cultivation of crops, livestock farming, timber extraction, forest management, poultry, farming, fishing and agricultural services.",
+   "term": "Agriculture, Forestry and Fishing"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for animal production, excluding the operation of racing and riding stables, sheep shearing on a fee or contract basis, the production of pulled wool, the processing of milk and the production of feathers or down.",
+   "term": "Animal Production"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the general construction of civil engineering objects. It includes new work, repair, additions and alterations, the erection of prefabricated structures on site and construction of a temporary nature. Included is heavy construction such as motorways, streets, bridges, tunnels, railways, airfields, harbours and other water projects, irrigation systems, sewerage systems, industrial facilities, pipelines and electric lines, and outdoor sports facilities.",
+   "term": "Civil Engineering"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for general construction and specialised construction activities for buildings and civil engineering works. This sector also includes the development of building projects for buildings or civil engineering works by bringing together financial, technical and physical means to realise the construction projects for later sale. If these activities are carried out not for later sale of the construction projects but for their operation (e.g. renting of space in these buildings, manufacturing activities in these plants), the unit is classified not here but according to its operational activity, i.e. real estate, manufacturing, etc.",
+   "term": "Construction"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the general construction of buildings of all kinds. It includes new work, repair, additions and alterations, the erection of prefabricated buildings or structures on site and construction of a temporary nature. Included is the construction of entire dwellings, office buildings, stores and other public and utility buildings, farm buildings, etc.",
+   "term": "Construction of Buildings"
+  },
+  {
+   "definition": "Loans/financing granted to customers in the industry sector of Construction of Buildings that are not classified elsewhere.",
+   "term": "Construction of Buildings - Others"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the construction of all types of non-residential buildings (e.g. buildings for industrial production; hospitals, schools and office buildings; hotels, stores, shopping malls and restaurants; airport buildings; indoor sports facilities; parking garages; warehouses; religious buildings).",
+   "term": "Construction of Non-Residential"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the construction of all types of residential buildings: single-family houses (e.g. bungalows) and multi-family buildings (e.g. terraces, apartments and condominiums), including high-rise buildings.",
+   "term": "Construction of Residential"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the production of crop and animal products, including organic agriculture, the growing of genetically modified crops and the raising of genetically modified animals. This sub-sector also includes service activities incidental to agriculture, as well as hunting, trapping and related activities. It covers the growing of oil palm, cocoa and rubber trees, animal production and others.",
+   "term": "Crops and Animal Production, Hunting and Related Service Activities"
+  },
+  {
+   "definition": "Loans/financing granted to customers in the industry sector of Crops and Animal Production, Hunting and Related Service Activities that are not classified elsewhere.",
+   "term": "Crops and Animal Production, Hunting and Related Service Activities - Others"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for public administration and defence; compulsory social security; education; human health and social work activities; arts, entertainment and recreation; other service activities; activities of households as employers of domestic personnel and undifferentiated goods- and services-producing activities of private households for own use; and activities of extraterritorial organisations and bodies.",
+   "term": "Education, Health and Others"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the operation of electric and gas utilities, which generate, control and distribute electric power or gas. Also included is the provision of steam and air-conditioning supply; excluded are the operation of water and sewerage utilities and the (typically long-distance) transport of gas through pipelines.",
+   "term": "Electricity, Gas, Steam and Air Conditioning Supply"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the production of crude petroleum, the mining and extraction of oil from oil shale and oil sands, and the production of natural gas and recovery of hydrocarbon liquids. This includes the overall activities of operating and/or developing oil and gas field properties, such as drilling, completing and equipping wells, operating separators, emulsion breakers, desilting equipment and field gathering lines for crude petroleum, and all other activities in the preparation of oil and gas up to the point of shipment from the producing property. This sub-sector excludes support activities for petroleum and gas extraction, such as oil and gas field services performed on a fee or contract basis, oil and gas well exploration, and test drilling and boring. It also excludes the refining of petroleum products and geophysical, geologic and seismic surveying.",
+   "term": "Extraction of Crude Petroleum and Natural Gas"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for financial service activities, including insurance, reinsurance, takaful, retakaful and pension funding activities, and activities to support financial services. Also included are activities of holding assets, such as those of holding companies, trusts, funds and similar financial entities.",
+   "term": "Financial and Insurance/Takaful Activities"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for fishery and aquaculture, covering the use of fishery resources from marine, brackish or freshwater environments to capture or gather fish, crustaceans, molluscs and other marine organisms and products (e.g. aquatic plants, pearls, sponges). Also included are activities that are normally integrated in the process of production for own account (e.g. seeding oysters for pearl production). This sub-sector excludes the building and repairing of ships and boats, sport or recreational fishing, and the processing of fish, crustaceans or molluscs, whether at land-based plants or on factory ships.",
+   "term": "Fishing and Aquaculture"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the production of round wood for the forest-based manufacturing industries, as well as the extraction and gathering of wild-growing non-wood forest products. Besides timber, forestry activities result in products that undergo little processing, such as firewood, charcoal, wood chips and round wood used in an unprocessed form (e.g. pit-props, pulpwood). These activities can be carried out in natural or planted forests.",
+   "term": "Forestry and Logging"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the growing of cocoa.",
+   "term": "Growing of Cocoa"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the growing of oil palm on estates and smallholdings, excluding the growing of soya beans, groundnuts and other oil seeds.",
+   "term": "Growing of Oil Palm"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the growing of rubber trees on estates and smallholdings.",
+   "term": "Growing of Rubber Trees"
+  },
+  {
+   "definition": "Loans/financing to households for all purposes, including housing loans sold to Cagamas.",
+   "term": "Household sector"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the production and distribution of information and cultural products, the provision of the means to transmit or distribute these products, as well as data or communications, information technology activities, and data processing and other information service activities.",
+   "term": "Information and Communication"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the manufacturing of a multitude of goods, including the processing of food, rubber, palm oil, etc., the manufacture of wearing apparel, leather goods, wood and wood products, paper and paper products, printing, publishing, the manufacture of chemicals and chemical products, petroleum, coal, rubber and plastic products, the manufacture of iron and steel products, and the manufacture of fabricated metal products, machinery and equipment, etc.",
+   "term": "Manufacturing"
+  },
+  {
+   "definition": "Loans/financing granted to customers in the industry sector of Manufacturing that are not classified elsewhere.",
+   "term": "Manufacturing - Others"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for smelting and/or refining ferrous and non-ferrous metals from ore, pig or scrap, using electrometallurgical and other process metallurgical techniques. This sub-sector also includes the manufacture of metal alloys and super-alloys by introducing other chemical elements to pure metals. The output of smelting and refining, usually in ingot form, is used in rolling, drawing and extruding operations to make products such as plate, sheet, strip, bars, rods, wire, tubes, pipes and hollow profiles, and in molten form to make castings and other basic metal products.",
+   "term": "Manufacturing of Basic Metals"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for operations of conversion by reduction of iron ore in blast furnaces and oxygen converters, or of ferrous waste and scrap in electric arc furnaces, or by direct reduction of iron ore without fusion, to obtain crude steel, which is smelted and refined in a ladle furnace and then poured and solidified in a continuous caster to produce semi-finished flat or long products. These are used, after reheating, in rolling, drawing and extruding operations to manufacture finished products such as plate, sheet, strip, bars, rods, wire, tubes, pipes and hollow profiles.",
+   "term": "Manufacturing of Basic Metals - Basic Iron and Steel"
+  },
+  {
+   "definition": "Loans/financing granted to customers in the industry sector of Basic Metals that are not classified elsewhere.",
+   "term": "Manufacturing of Basic Metals - Others"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for tin smelting.",
+   "term": "Manufacturing of Basic Metals - Tin Smelting"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the manufacture of beverages, such as non-alcoholic beverages and mineral water, alcoholic beverages made mainly through fermentation, such as beer and wine, and distilled alcoholic beverages. This sub-sector excludes the production of fruit and vegetable juices, the manufacture of milk-based drinks and the manufacture of coffee, tea and maté products.",
+   "term": "Manufacturing of Beverages"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the transformation of organic and inorganic raw materials by a chemical process and the formation of products, from the production of basic chemicals to the production of intermediate and end products made by further processing of basic chemicals.",
+   "term": "Manufacturing of Chemicals and Chemical Products"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the manufacture of computer, electronic and optical products and electrical equipment.",
+   "term": "Manufacturing of Electrical Machinery and Apparatus n.e.c."
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the manufacture of \"pure\" metal products (such as parts, containers and structures), usually with a static, immovable function, including the manufacture of combinations or assemblies of such metal products (sometimes with other materials) into more complex units that, unless they are purely electrical, electronic or optical, work with moving parts.",
+   "term": "Manufacturing of Fabricated Metal Products"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for processing the products of agriculture, forestry and fishing into food for humans or animals, including the production of various intermediate products that are not directly food products. The activity often generates associated products of greater or lesser value (e.g. hides from slaughtering or oilcake from oil production).",
+   "term": "Manufacturing of Food Products"
+  },
+  {
+   "definition": "Loans/financing granted to customers in the industry sector of Food Products that are not classified elsewhere.",
+   "term": "Manufacturing of Food Products - Others"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the manufacture of machinery and equipment that act independently on materials, either mechanically or thermally, or perform operations on materials (such as handling, spraying, weighing or packing), including their mechanical components that produce and apply force, and any specially manufactured primary parts. This includes the manufacture of fixed, mobile and hand-held devices, whether designed for industrial, building and civil engineering, agricultural or home use.",
+   "term": "Manufacturing of Machinery and Equipment n.e.c."
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for manufacturing activities related to a single substance of mineral origin. This sub-sector includes the manufacture of glass and glass products (e.g. flat glass, hollow glass, fibres, technical glassware), ceramic products, tiles and baked clay products, and cement and plaster, from raw materials to finished articles.",
+   "term": "Manufacturing of Non-Metallic Mineral Products"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for palm oil processing.",
+   "term": "Manufacturing of Palm Oil Processing"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the manufacture of pulp, paper and converted paper products. These products are grouped together because they constitute a series of vertically connected processes, and more than one activity is often carried out in a single unit. There are essentially three activities: the manufacture of pulp involves separating the cellulose fibres from other impurities in wood or used paper; the manufacture of paper involves matting these fibres into a sheet; and converted paper products are made from paper and other materials by various cutting and shaping techniques, including coating and laminating. The paper articles may be printed (e.g. wallpaper, gift wrap), as long as the printing of information is not the main purpose.",
+   "term": "Manufacturing of Paper and Paper Products"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for printing products such as newspapers, books, periodicals, business forms, greeting cards and other materials, and associated support activities, such as bookbinding, plate-making services and data imaging. These support activities are an integral part of the printing industry, and a product that is an integral part of the printing industry (a printing plate, a bound book, or a computer disk or file) is almost always provided by these operations.",
+   "term": "Manufacturing of Printing and Reproduction of Recorded Media"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the manufacture of rubber and plastic products.",
+   "term": "Manufacturing of Rubber and Plastic Products"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the preparation and spinning of textile fibres, textile weaving, the finishing of textiles and wearing apparel, and the manufacture of made-up textile articles other than apparel (e.g. household linen, blankets, rugs, cordage).",
+   "term": "Manufacturing of Textiles, Wearing Apparel and Leather"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for processing tobacco, an agricultural product, into a form suitable for final consumption.",
+   "term": "Manufacturing of Tobacco Products"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the manufacture of transport equipment, such as shipbuilding and boat manufacturing, railway rolling stock and locomotives, and aircraft and spacecraft, and the manufacture of their parts.",
+   "term": "Manufacturing of Transport Equipment"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the manufacture of wood products, such as lumber, plywood, veneers, wood containers, wood flooring, wood trusses and prefabricated wood buildings. The production processes include sawing, planing, shaping, laminating and assembling wood products, starting from logs that are cut into bolts, or lumber that may then be cut further or shaped by lathes or other shaping tools. The lumber or other transformed wood shapes may also be planed or smoothed and assembled into finished products, such as wood containers.",
+   "term": "Manufacturing of Wood and Wood Products, incl. Furniture"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for coal mining, crude petroleum and natural gas production, metal ore mining and quarrying.",
+   "term": "Mining and Quarrying"
+  },
+  {
+   "definition": "Loans/financing granted to customers in the industry sector of Mining and Quarrying that are not classified elsewhere.",
+   "term": "Mining and Quarrying - Others"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the mining of metallic minerals (ores), performed through underground or open-cast extraction, seabed mining and similar methods. Also included are ore dressing and beneficiating operations, such as crushing, grinding, washing, drying, sintering, calcining or leaching ore, and gravity separation or flotation operations. This sub-sector excludes manufacturing activities such as the roasting of iron pyrites, the production of aluminium oxide and the operation of blast furnaces.",
+   "term": "Mining of Metal Ores"
+  },
+  {
+   "definition": "Loans/financing granted to customers in the industry sector of Mining of Metal Ores that are not classified elsewhere.",
+   "term": "Mining of Metal Ores - Others"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the mining of tin ores, excluding the mining and preparation of uranium and thorium ores, and the production of aluminium oxide and of mattes of nickel or copper.",
+   "term": "Mining of Tin Ores"
+  },
+  {
+   "definition": "Sector which is not classified elsewhere in class or sub-classes under sector. Also includes loans to individual businesses.",
+   "term": "Other Sector"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for specialised professional, scientific and technical activities. These activities require a high degree of training and make specialised knowledge and skills available to users, including legal and accounting activities, activities of head offices, management consultancy, architectural and engineering activities, technical testing and analysis, scientific research and development, advertising and market research, other professional, scientific and technical activities, and veterinary activities.",
+   "term": "Professional, Scientific and Technical Activities"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for selling or buying real estate, renting real estate, and providing other real estate services by acting as lessors, agents, brokers or property managers. These activities may be carried out on own or leased property and may be done on a fee or contract basis. Also included is the building of structures, combined with maintaining ownership or leasing of such structures.",
+   "term": "Real Estate Activities"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the resale (sale without transformation) of new and used goods mainly to the general public for personal or household consumption or use, by shops, department stores, stalls, mail-order houses, hawkers and peddlers, consumer cooperatives, etc. Excludes the sale of farmers' products by farmers; the manufacture and sale of goods; the sale of motor vehicles, motorcycles and their parts; trade in cereal grains, ores, crude petroleum, industrial chemicals, iron and steel, and industrial machinery and equipment; the sale of food and drinks for consumption on the premises and of takeaway food; and the renting of personal and household goods to the general public.",
+   "term": "Retail Trade, Except of Motor Vehicles and Motorcycles"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for specialised construction activities (special trades), i.e. the construction of parts of buildings and civil engineering works without responsibility for the entire project. These activities are usually specialised in one aspect common to different structures, requiring specialised skills or equipment, such as pile-driving, foundation work, carcass work, concrete work, bricklaying, stone setting, scaffolding and roof covering. The erection of steel structures is included, provided that the parts are not produced by the same unit. Specialised construction activities are mostly carried out under subcontract, but especially in repair construction they are done directly for the owner of the property.",
+   "term": "Specialised Construction Activities"
+  },
+  {
+   "definition": "Gross loans/financing outstanding, including housing loans/financing sold to Cagamas.",
+   "term": "Total Loans/financing"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the provision of passenger or freight transport by rail, pipeline, road, water or air and associated activities such as terminal and parking facilities, cargo handling and storage, including the renting of transport equipment with a driver or operator. Also included are postal and courier activities.",
+   "term": "Transportation and Storage"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for activities related to the management (including collection, treatment and disposal) of various forms of waste. The output of the waste or sewage treatment process can either be disposed of or become an input into other production processes. Water supply activities are also included in this sector.",
+   "term": "Water Supply, Sewerage, Waste Management and Remediation Activities"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for the wholesale and retail sale (i.e. sale without transformation) of any type of goods, and the rendering of services incidental to the sale of merchandise. Wholesaling and retailing are the final steps in the distribution of merchandise. The repair of motor vehicles and motorcycles is also included in this sector.",
+   "term": "Wholesale and Retail Trade; Repair of Motor Vehicles and Motorcycles"
+  },
+  {
+   "definition": "Loans/financing granted to customers in the industry sector of Wholesale and Retail Trade; Repair of Motor Vehicles and Motorcycles that are not classified elsewhere.",
+   "term": "Wholesale and Retail Trade; Repair of Motor Vehicles and Motorcycles - Others"
+  },
+  {
+   "definition": "Loans/financing to customers in the industry for wholesale trade on own account or on a fee or contract basis (commission trade), both domestic and international (import/export), excluding the wholesale of motor vehicles, caravans and motorcycles and of motor vehicle accessories.",
+   "term": "Wholesale Trade, Except of Motor Vehicles and Motorcycles"
+  }
+ ],
+ "description": "Monthly statistics on loans/financing applied, approved, disbursed, repaid, outstanding and impaired in the banking system, by economic sector of the borrower.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "applied": 2,
+    "approved": 2,
+    "disbursed": 2,
+    "impaired": 2,
+    "institution_level": 0,
+    "outstanding": 2,
+    "repaid": 2,
+    "sector_level": 0
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference month of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each month is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Type of banking institution: the banking system as a whole (`banking_system`) and its parts, commercial banks, Islamic banks and investment banks. Codes are hierarchical. Totals and subtotals are stored alongside their parts, so filter on `institution_level` to avoid double counting: `institution_level == 1` gives the parts that add up to `banking_system`.",
+   "name": "institution",
+   "title": "Institution",
+   "type": "String",
+   "values": {
+    "banking_system": "Banking System",
+    "commercial_banks": "Commercial Banks",
+    "investment_banks": "Investment Banks",
+    "islamic_banks": "Islamic Banks"
+   }
+  },
+  {
+   "description": "Depth of `institution` in its hierarchy (levels 0–1 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `institution` says which rows add up.",
+   "name": "institution_level",
+   "title": "Institution Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Economic sector of the borrower, from broad sectors down to detailed industries. `household` is the household sector. Detailed sub-sectors other than the wholesale and retail split have outstanding amounts only. Codes are hierarchical: a child's code is usually its parent's code plus a suffix (e.g. `agriculture` > `agriculture_crops_livestock`); children of a single total have no prefix. Codes ending in `_others` (e.g. `agriculture_crops_livestock_others`) are the remainder of their parent. Totals and subtotals are stored alongside their parts, so filter on `sector_level` to avoid double counting: `sector_level == 1` gives the parts that add up to `total`.",
+   "name": "sector",
+   "title": "Sector",
+   "type": "String",
+   "values": {
+    "accommodation_food": "Accommodation and Food Service Activities",
+    "administrative_support": "Administrative and Support Service Activities",
+    "agriculture": "Agriculture, Forestry and Fishing",
+    "agriculture_crops_livestock": "Crops and Animal Production, Hunting and Related Service Activities",
+    "agriculture_crops_livestock_animal_production": "Animal Production",
+    "agriculture_crops_livestock_cocoa": "Growing of Cocoa",
+    "agriculture_crops_livestock_oil_palm": "Growing of Oil Palm",
+    "agriculture_crops_livestock_others": "Others (Crops and Animal Production)",
+    "agriculture_crops_livestock_rubber": "Growing of Rubber Trees",
+    "agriculture_fishing": "Fishing and Aquaculture",
+    "agriculture_forestry": "Forestry and Logging",
+    "construction": "Construction",
+    "construction_buildings": "Construction of Buildings",
+    "construction_buildings_non_residential": "Non-Residential",
+    "construction_buildings_others": "Others (Construction of Buildings)",
+    "construction_buildings_residential": "Residential",
+    "construction_civil_engineering": "Civil Engineering",
+    "construction_specialised": "Specialised Construction Activities",
+    "education_health_others": "Education, Health and Others",
+    "electricity_gas": "Electricity, Gas, Steam and Air Conditioning Supply",
+    "finance_insurance": "Financial and Insurance/Takaful Activities",
+    "household": "Household Sector",
+    "information_communication": "Information and Communication",
+    "manufacturing": "Manufacturing",
+    "manufacturing_basic_metals": "Basic Metals",
+    "manufacturing_basic_metals_iron_steel": "Basic Iron and Steel",
+    "manufacturing_basic_metals_others": "Others (Basic Metals)",
+    "manufacturing_basic_metals_tin_smelting": "Tin Smelting",
+    "manufacturing_beverages": "Beverages",
+    "manufacturing_chemicals": "Chemicals and Chemical Products",
+    "manufacturing_electrical_machinery": "Electrical Machinery and Apparatus n.e.c.",
+    "manufacturing_fabricated_metals": "Fabricated Metal Products",
+    "manufacturing_food": "Food Products",
+    "manufacturing_food_others": "Others (Food Products)",
+    "manufacturing_food_palm_oil": "Palm Oil Processing",
+    "manufacturing_machinery_and_equipment": "Machinery and Equipment n.e.c.",
+    "manufacturing_non_metallic_minerals": "Non-Metallic Mineral Products",
+    "manufacturing_others": "Others (Manufacturing)",
+    "manufacturing_paper": "Paper and Paper Products",
+    "manufacturing_printing": "Printing and Reproduction of Recorded Media",
+    "manufacturing_rubber_plastic": "Rubber and Plastic Products",
+    "manufacturing_textiles": "Textiles, Wearing Apparel and Leather",
+    "manufacturing_tobacco": "Tobacco Products",
+    "manufacturing_transport_equipment": "Transport Equipment",
+    "manufacturing_wood": "Wood and Wood Products, incl. Furniture",
+    "mining": "Mining and Quarrying",
+    "mining_metal_ores": "Mining of Metal Ores",
+    "mining_metal_ores_others": "Others (Metal Ores)",
+    "mining_metal_ores_tin": "Mining of Tin Ores",
+    "mining_others": "Others (Mining and Quarrying)",
+    "mining_petroleum_gas": "Extraction of Crude Petroleum and Natural Gas",
+    "other_sectors": "Other Sector",
+    "professional_technical": "Professional, Scientific and Technical Activities",
+    "real_estate": "Real Estate Activities",
+    "total": "Total",
+    "transport_storage": "Transportation and Storage",
+    "water_waste": "Water Supply, Sewerage, Waste Management and Remediation Activities",
+    "wholesale_retail": "Wholesale and Retail Trade; Repair of Motor Vehicles and Motorcycles",
+    "wholesale_retail_others": "Others (Wholesale and Retail Trade)",
+    "wholesale_retail_retail": "Retail Trade, Except of Motor Vehicles and Motorcycles",
+    "wholesale_retail_wholesale": "Wholesale Trade, Except of Motor Vehicles and Motorcycles"
+   }
+  },
+  {
+   "description": "Depth of `sector` in its hierarchy (levels 0–3 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `sector` says which rows add up.",
+   "name": "sector_level",
+   "title": "Sector Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Value of loan/financing applications received during the month (a flow). Empty for detailed sub-sectors published only as outstanding amounts. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "applied",
+   "precision": 2,
+   "title": "Loans Applied",
+   "type": "Float"
+  },
+  {
+   "description": "Value of loans/financing approved during the month (a flow). Empty for detailed sub-sectors published only as outstanding amounts. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "approved",
+   "precision": 2,
+   "title": "Loans Approved",
+   "type": "Float"
+  },
+  {
+   "description": "Value of loans/financing disbursed to borrowers during the month (a flow). Empty for detailed sub-sectors published only as outstanding amounts. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "disbursed",
+   "precision": 2,
+   "title": "Loans Disbursed",
+   "type": "Float"
+  },
+  {
+   "description": "Value of loans/financing repaid by borrowers during the month (a flow). Empty for detailed sub-sectors published only as outstanding amounts. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "repaid",
+   "precision": 2,
+   "title": "Loans Repaid",
+   "type": "Float"
+  },
+  {
+   "description": "Loans/financing outstanding at the end of the month (a stock, not a flow). In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "outstanding",
+   "precision": 2,
+   "title": "Loans Outstanding",
+   "type": "Float"
+  },
+  {
+   "description": "Impaired loans/financing outstanding at the end of the month (a stock, not a flow). Empty for detailed sub-sectors published only as outstanding amounts. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "impaired",
+   "precision": 2,
+   "title": "Impaired Loans",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "Jul 2021",
+ "frequency": "MONTHLY",
+ "methodology": "This dataset covers the banking system, consisting of commercial banks, Islamic banks and investment banks. It provides monthly statistics on loans/financing applied for, approved, disbursed and repaid during the month, and on loans/financing outstanding and impaired at the end of the month, by economic sector of the borrower. The compilation and interpretation of impaired loans/financing are aligned with the classification of exposures under Malaysian Financial Reporting Standard 9 (MFRS 9).\n\nThe statistics are compiled in accordance with the reporting requirements introduced in August 2022, which has been revised and expanded the coverage of loans/financing statistics to better reflect developments in the financial sector. The requirements set out more accurate data definitions and reporting methodologies, which enhance data quality, granularity and comparability to support data analysis and informed decision-making. The revised series has been extended back to July 2021 to provide a reasonable time series for the analysis of historical trends.",
+ "methodology_pending": false,
+ "notes": "1. Series begin in July 2021, the earliest month compiled under the reporting requirements introduced in August 2022. Most loans/financing series show a level shift against data before July 2021 owing to changes in data definitions and reporting methodology, although underlying growth trends remain largely consistent.\n2. Subtotals may not add up to the grand total due to rounding.\n3. Data in Ringgit Malaysia (RM) as reported by reporting institutions.\n4. From January 2026 issue, credit impaired loans/financing (Stage 3) includes purchased or originated credit impaired financial asset (POCI). This refers to the financial asset that was purchased or originated with evidence of credit deterioration prior to acquisition or origination, and was credit impaired upon initial recognition.\n5. Disbursements and repayments are standardised on a gross basis instead of net basis adopted by a few banks previously, contributing to a sizable level shift, so any direct comparisons of monthly or annual growth rates between data before July 2021 and data from July 2021 onwards may not provide useful inference.\n6. From July 2021, application and approval data are based on real-time applications received and approvals granted during the month, irrespective of processing time lags or applications withdrawn by customers in the same month. Data from July 2021 may therefore show higher levels than data before July 2021, although underlying growth trends remain broadly similar.\n7. Industry sector data are standardised based on the Malaysia Standard Industrial Classification (MSIC) 2008. The MSIC 2008 conforms closely to the International Standard Industrial Classification of All Economic Activities (ISIC) Revision 4, published by the United Nations Statistics Division, with some modifications to suit national requirements. While there is a level shift in the data from July 2021 onwards as compared against data before July 2021 arising from some reclassification of exposures between the industry sectors, the underlying trends remain largely consistent.\n8. Latest 6-month data are refreshed monthly, and 12-month data are refreshed on an annual basis in January publication (December data) in order to take into account any historical resubmission performed by reporting institutions.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Monthly Loans/Financing by Sector"
+}

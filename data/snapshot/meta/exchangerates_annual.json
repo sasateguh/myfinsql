@@ -1,0 +1,91 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Annual Exchange Rates",
+  "url": "https://data.bnm.gov.my/data-catalogue/exchangerates_annual",
+  "year": "2026"
+ },
+ "coverage": null,
+ "definitions": [
+  {
+   "definition": "Mean of the year's twelve monthly averages of the 1200 middle rate.",
+   "term": "Average for period"
+  },
+  {
+   "definition": "Mean of the buying and selling rates. Basis of the monthly and annual rates.",
+   "term": "Middle rate"
+  },
+  {
+   "definition": "IMF reserve asset valued daily against a basket of the US dollar, euro, renminbi, yen and pound sterling. ISO 4217 code XDR.",
+   "term": "Special Drawing Right (SDR)"
+  },
+  {
+   "definition": "Regime in which the exchange rate is market-determined, with central bank intervention to contain excessive volatility. In place for the ringgit since 22 July 2005.",
+   "term": "Managed float"
+  }
+ ],
+ "description": "Annual average and end-of-year rates of exchange of the Malaysian ringgit vis-à-vis selected currencies and the SDR.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "average": 6,
+    "end_of_period": 6
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference year of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each year is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Foreign currency (lowercase ISO 4217 code), or `xdr` for the IMF's Special Drawing Right.",
+   "name": "currency",
+   "title": "Currency",
+   "type": "String",
+   "values": {
+    "chf": "Swiss Franc",
+    "cny": "Chinese Renminbi",
+    "eur": "Euro",
+    "gbp": "Pound Sterling",
+    "hkd": "Hong Kong Dollar",
+    "idr": "Indonesian Rupiah",
+    "jpy": "Japanese Yen",
+    "sgd": "Singapore Dollar",
+    "thb": "Thai Baht",
+    "usd": "US Dollar",
+    "xdr": "Special Drawing Right (SDR)"
+   }
+  },
+  {
+   "description": "The last 1200 middle rate of the year. The ringgit is the numerator, so higher values indicate a depreciation of the ringgit and lower values an appreciation. In ringgit per 1 unit of the foreign currency. It is a ratio or rate, so never sum it across rows.",
+   "name": "end_of_period",
+   "precision": 6,
+   "title": "End of Period",
+   "type": "Float"
+  },
+  {
+   "description": "The mean of the monthly averages of the daily 1200 middle rate over the year. Empty where only the end-of-period rate is published. In ringgit per 1 unit of the foreign currency. It is a ratio or rate, so never sum it across rows.",
+   "name": "average",
+   "precision": 6,
+   "title": "Average",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "1970",
+ "frequency": "YEARLY",
+ "methodology": "Annual rates of exchange of the Malaysian ringgit (MYR) against selected foreign currencies and the IMF's Special Drawing Right (SDR), based on the 1200 middle rate, the mid-day reference rate:\n- Average: the mean of the monthly averages of the daily 1200 middle rate\n- End of period: the last 1200 middle rate of the year\n\nUp to 2025, the figures are the published annual rates; later years are computed from the daily 1200 middle rates by the same method. All rates are in ringgit per 1 unit of foreign currency, including currencies conventionally quoted per 100 units, such as the Japanese yen and Indonesian rupiah.",
+ "methodology_pending": false,
+ "notes": "1. Coverage begins in 1970 for most currencies, in 1981 for the Chinese renminbi and Thai baht, in 1988 for the Indonesian rupiah and in 1999 for the euro. Only end-of-period rates are published for the Hong Kong dollar from 1970 to 1972 and the Indonesian rupiah from 1988 to 1990, so `average` is empty for those years.\n2. The dataset covers eleven currencies, fewer than the 27 in the daily and monthly rates.\n3. From 2 September 1998 to 21 July 2005, the ringgit was pegged at RM3.8000 per US dollar. Rates against the US dollar over this period were administered rather than market-determined, and rates against other currencies moved only with those currencies' movements against the US dollar. The ringgit has been under a managed float since 22 July 2005. The annual averages for 1998 and 2005 therefore span both regimes.\n4. The US dollar middle rate is the average of the interbank buying and selling rates at 1200. Rates for other foreign currencies are cross rates, derived from those currencies' rates against the US dollar and the ringgit's rate against the US dollar.\n5. The daily SDR rates from which these rates are derived are based on the latest available US dollar SDR rate and the prevailing USD/MYR middle rate. The US dollar SDR rate is at a one-day lag due to time-zone differences.\n6. For some currencies, data before 1999 are sourced from Bloomberg.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Annual Exchange Rates"
+}

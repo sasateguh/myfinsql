@@ -1,0 +1,404 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Annual Insurance Key Indicators",
+  "url": "https://data.bnm.gov.my/data-catalogue/insurance_indicators_annual",
+  "year": "2025"
+ },
+ "coverage": "Insurers, professional reinsurers, insurance brokers, adjusters and financial advisers",
+ "definitions": [
+  {
+   "definition": "Licensed insurers that underwrite life or general insurance policies and assume risks directly from policy owners.",
+   "term": "Direct insurers"
+  },
+  {
+   "definition": "Licensed insurers that carry on reinsurance business by accepting insurance risks ceded by other insurers.",
+   "term": "Professional reinsurers"
+  },
+  {
+   "definition": "Intermediaries approved by BNM under the FSA to carry on insurance broking business in arranging insurance on behalf of clients.",
+   "term": "Insurance brokers"
+  },
+  {
+   "definition": "Intermediaries approved by BNM under the FSA to carry on adjusting business, including investigating the causes and circumstances of a loss and ascertaining the quantum of the loss in relation to insurance or takaful claims.",
+   "term": "Adjusters"
+  },
+  {
+   "definition": "Intermediaries approved by BNM under the FSA to carry on financial advisory business on the following: i. Analysing a person's financial planning needs relating to an insurance product; ii. Recommending an appropriate insurance product; iii. Sourcing an insurance product from a licensed insurer; iv. Arranging a contract in respect of an insurance product; and v. Other prescribed financial-service activities.",
+   "term": "Financial Advisers"
+  },
+  {
+   "definition": "Key market structure of the insurance industry, comprising number of registered insurers, intermediaries, offices and employees.",
+   "term": "Market Structure"
+  },
+  {
+   "definition": "Includes net premiums/consideration for annuities granted/creation of units and gross direct premiums under life and general insurance business respectively.",
+   "term": "Premium Income"
+  },
+  {
+   "definition": "Includes net policy benefits and net claims paid under life and general insurance policies respectively.",
+   "term": "Benefit Payments"
+  },
+  {
+   "definition": "Total assets held in the insurance funds of insurers at the end of the year.",
+   "term": "Insurance Fund Assets"
+  },
+  {
+   "definition": "New business transacted during the year concerned.",
+   "term": "New Business"
+  },
+  {
+   "definition": "Policies that remain in force at the reporting date.",
+   "term": "Business in Force"
+  },
+  {
+   "definition": "Number of policy contracts falling within the specified item of classification. In the case of group life insurance, it refers to the number of group life contracts.",
+   "term": "No. of policies"
+  },
+  {
+   "definition": "Refers to the policy sum insured.",
+   "term": "Sums insured"
+  },
+  {
+   "definition": "Insurance products which cover the life assured for the whole of life or up to the age of 80 years or more regardless of the period over which premium is payable and regardless of any benefit payments at different terms or ages during the currency of the policy.",
+   "term": "Whole Life"
+  },
+  {
+   "definition": "Insurance products which cover the life assured for a specified term and provide for payment of a maturity benefit on survival up to the end of the term regardless of how the benefits are named. An \"endowment\" policy providing for maturity at age 80 or higher age should be classified as \"whole life\".",
+   "term": "Endowment"
+  },
+  {
+   "definition": "Term life insurance contracts covering the risk of death only and includes Mortgage and Others (term life contracts not related to mortgage loans)",
+   "term": "Temporary"
+  },
+  {
+   "definition": "Contract of insurance on human life or annuity where the benefits are, wholly or partly, to be determined by reference to the value of, or the income from, property of any description or by reference to fluctuations in, or in an index of, the value of property of any description.",
+   "term": "Investment-linked"
+  },
+  {
+   "definition": "Contract that provides periodical payments at intervals of one year or less and includes deferred annuities.",
+   "term": "Annuity"
+  },
+  {
+   "definition": "Other categories not included in the classifications specified.",
+   "term": "Others"
+  },
+  {
+   "definition": "Net policy benefits (including bonus) should be split into different types of policy benefits net of reinsurance recoveries.",
+   "term": "Net Policy Benefits"
+  },
+  {
+   "definition": "Benefits paid in respect of death, including accidental death, and payments made on the occurrence of any disability insured under the policy or rider.",
+   "term": "Death and disability"
+  },
+  {
+   "definition": "Amount payable on maturity/vesting of the policy, inclusive of all bonuses.",
+   "term": "Maturity/Vesting"
+  },
+  {
+   "definition": "Payments on premature termination of an insurance policy by surrender, including surrender of the bonus component where applicable.",
+   "term": "Surrender"
+  },
+  {
+   "definition": "Payments of bonus/dividend in cash or cash dividend paid in lieu of reversionary bonus as provided in the policy contract.",
+   "term": "Cash bonuses"
+  },
+  {
+   "definition": "Payments of medical benefits provided by the life policy or riders on the policy.",
+   "term": "Medical"
+  },
+  {
+   "definition": "Benefits payable under the policy or rider other than the specified benefit categories, including benefits for dread disease or living insurance.",
+   "term": "Others (Benefits)"
+  },
+  {
+   "definition": "The amount of interest, dividends, rents and other net investment income earned after deduction of investment expenses.",
+   "term": "Net Investment Income"
+  },
+  {
+   "definition": "Aggregate of the forfeiture rates during the first, second and third policy years.",
+   "term": "3 Policy Years Forfeiture Rate (%)"
+  },
+  {
+   "definition": "Sum insured surrendered as a percentage of the sum insured in force in the previous corresponding year (x -1).",
+   "term": "Surrender Rate (%)"
+  },
+  {
+   "definition": "Agency remuneration, staff remuneration and other expenses as a percentage of annual premium income.",
+   "term": "Expense Rate (%)"
+  },
+  {
+   "definition": "Net investment income, excluding capital gains, as a percentage of the average policyowners’ fund, reinsurance reserve fund and investment-linked fund, adjusted for net investment income.",
+   "term": "Rate of Interest Earned (%) (excluding capital gains)"
+  },
+  {
+   "definition": "The full premium for single-premium contracts, including 12-month contracts, or the annualised premium for other contracts.",
+   "term": "Premium"
+  },
+  {
+   "definition": "Premiums on original gross rate charged to clients in respect of direct insurance business without any deduction for commission or brokerage.",
+   "term": "Gross Direct Premiums"
+  },
+  {
+   "definition": "Net premium less increase/plus decrease in premium liabilities during the year/period.",
+   "term": "Earned Premiums"
+  },
+  {
+   "definition": "Reinsurance premiums ceded and retroceded to reinsurers outside Malaysia.",
+   "term": "Reinsurance Premiums placed outside Malaysia"
+  },
+  {
+   "definition": "Net premiums as a percentage of gross direct and reinsurance accepted premiums. For professional reinsurers, net premiums as a percentage of reinsurance premiums accepted.",
+   "term": "Retention Ratio (%)"
+  },
+  {
+   "definition": "Premiums receivable plus reinsurance premiums accepted, less reinsurance premiums ceded.",
+   "term": "Net Premiums"
+  },
+  {
+   "definition": "Class of business comprising Aviation, Cargo, Marine Hull and Onshore & Offshore Oil-related insurance business.",
+   "term": "Marine, aviation and transit"
+  },
+  {
+   "definition": "All business underwritten in the Fire Insurance Department including Industrial All Risks, Fire and Allied Perils Material Damage and Loss of Profits, and Houseowners/Householders insurance.",
+   "term": "Fire"
+  },
+  {
+   "definition": "A policy insuring a motor vehicle, including liabilities arising and other specified benefits against risks from the use of the motor vehicle.",
+   "term": "Motor"
+  },
+  {
+   "definition": "All business underwritten in the Engineering Insurance Department including Contractor’s All Risks, Erection All Risks, Advance Loss of Profits, Machinery Breakdown, Boiler Explosion, Related Loss of Profits, Computer All Risks and Storage Vessels but excluding contract bonds.",
+   "term": "Contractors' all risks and engineering"
+  },
+  {
+   "definition": "A policy that provides specified benefits against risks of a person becoming totally or partially incapacitated as a result of sickness or infirmity. Medical and health insurance packaged with personal accident policies where the medical and health portion constitutes the major proportion of the insurance shall be included here.",
+   "term": "Medical expenses and personal accident"
+  },
+  {
+   "definition": "All insurances of liabilities such as Public Liability or General Third Party Liability, Products Liability, Professional Indemnity, Errors and Omissions Cover, Directors’ and Officers’ Liability and other forms of liability insurance.",
+   "term": "Liability"
+  },
+  {
+   "definition": "All insurances indemnifying employers in respect of their liabilities to workmen either under the Workmen’s Compensation Act or under common law.",
+   "term": "Workmen's compensation and employers' liability"
+  },
+  {
+   "definition": "All other types of miscellaneous insurances not falling within any of the specified classifications.",
+   "term": "Miscellaneous"
+  },
+  {
+   "definition": "Comprises gross claims paid less local claims recoveries and net claims paid.",
+   "term": "Claims"
+  },
+  {
+   "definition": "Gross claims paid less claims recoveries from RI ceded/retrocession (licensed + offshore)",
+   "term": "Gross less local recoveries"
+  },
+  {
+   "definition": "Claims paid on direct business and reinsurance accepted business after deducting recoveries on reinsurance ceded.",
+   "term": "Net claims paid"
+  },
+  {
+   "definition": "Comprises claims ratio, management expenses ratio, commissions ratio and underwriting margin.",
+   "term": "Underwriting Result (%)"
+  },
+  {
+   "definition": "Net claims incurred as a percentage of earned premium income.",
+   "term": "Claims ratio"
+  },
+  {
+   "definition": "Management expenses as a percentage of earned premium income.",
+   "term": "Management expenses ratio"
+  },
+  {
+   "definition": "Commissions as a percentage of earned premium income.",
+   "term": "Commissions ratio"
+  },
+  {
+   "definition": "Underwriting profit as a percentage of earned premium income.",
+   "term": "Underwriting margin"
+  },
+  {
+   "definition": "Comprises underwriting gain/loss, investment income and operating profit/loss.",
+   "term": "Operating Results"
+  },
+  {
+   "definition": "Earned premiums less net claims incurred, commissions and management expenses.",
+   "term": "Underwriting gain/loss"
+  },
+  {
+   "definition": "Amount of interest, dividends, rents and other net investment income earned after deduction of investment expenses.",
+   "term": "Investment income"
+  },
+  {
+   "definition": "Includes underwriting profit/loss, investment income, capital gains and other income, less capital losses and other outgo.",
+   "term": "Operating profit/loss"
+  }
+ ],
+ "description": "Annual key indicators of Malaysia's conventional insurance industry: licensees, agents and staff, premiums, claims and benefits, fund assets, new business and business in force, sums insured, investment income, policy forfeiture and surrender rates, and underwriting and operating results.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "indicator_level": 0,
+    "number": 0,
+    "percent": 1,
+    "value": 2
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference year of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each year is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Key indicator; the label states its unit, e.g. '(RM)' or '(%)'. Indicators with a breakdown (licensees, benefit payments, fund assets, premium income as a share of GNI, net policy benefits, general insurance net premiums by class) form hierarchies. Ratios such as claims ratios by class are also coded under their total but do not add up to it. Codes are hierarchical: a child's code is usually its parent's code plus a suffix (e.g. `licensees` > `licensees_direct`); children of a single total have no prefix. Codes ending in `_others` (e.g. `life_sums_insured_others`) are the remainder of their parent. Totals and subtotals are stored alongside their parts, so filter on `indicator_level` to avoid double counting: `indicator_level == 1` gives the parts that add up to their level-0 totals.",
+   "name": "indicator",
+   "title": "Indicator",
+   "type": "String",
+   "values": {
+    "agents_general": "Number of registered agents: general",
+    "agents_life": "Number of registered agents: life",
+    "benefit_payments": "Benefit payments: total (RM)",
+    "benefit_payments_general": "Benefit payments: general (RM)",
+    "benefit_payments_life": "Benefit payments: life (RM)",
+    "employees_adjusters": "Number of resources employed: adjusters",
+    "employees_brokers": "Number of resources employed: insurance brokers",
+    "employees_financial_advisers": "Number of resources employed: financial advisers",
+    "employees_insurers": "Number of resources employed: insurers",
+    "fund_assets": "Insurance fund assets: total (RM)",
+    "fund_assets_general": "Insurance fund assets: general (RM)",
+    "fund_assets_life": "Insurance fund assets: life (RM)",
+    "general_claims_gross": "General insurance claims: gross less local recoveries (RM)",
+    "general_claims_net": "General insurance claims: net claims paid (RM)",
+    "general_claims_ratio": "General insurance claims ratio: total (%)",
+    "general_claims_ratio_engineering": "General insurance claims ratio: contractors' all risks and engineering (%)",
+    "general_claims_ratio_fire": "General insurance claims ratio: fire (%)",
+    "general_claims_ratio_liability": "General insurance claims ratio: liability (%)",
+    "general_claims_ratio_marine": "General insurance claims ratio: marine, aviation and transit (%)",
+    "general_claims_ratio_medical": "General insurance claims ratio: medical expenses and personal accident (%)",
+    "general_claims_ratio_miscellaneous": "General insurance claims ratio: miscellaneous (%)",
+    "general_claims_ratio_motor": "General insurance claims ratio: motor: total (%)",
+    "general_claims_ratio_motor_act": "General insurance claims ratio: motor: 'Act' cover (%)",
+    "general_claims_ratio_motor_others": "General insurance claims ratio: motor: others (%)",
+    "general_claims_ratio_workmen": "General insurance claims ratio: workmen's compensation and employers' liability (%)",
+    "general_earned_premiums": "General insurance earned premiums (RM)",
+    "general_gross_direct_premiums": "General insurance gross direct premiums (RM)",
+    "general_investment_income": "General insurance operating results: investment income (RM)",
+    "general_net_premiums": "General insurance net premiums: total (RM)",
+    "general_net_premiums_engineering": "General insurance net premiums: contractors' all risks and engineering (RM)",
+    "general_net_premiums_fire": "General insurance net premiums: fire (RM)",
+    "general_net_premiums_liability": "General insurance net premiums: liability (RM)",
+    "general_net_premiums_marine": "General insurance net premiums: marine, aviation and transit (RM)",
+    "general_net_premiums_medical": "General insurance net premiums: medical expenses and personal accident (RM)",
+    "general_net_premiums_miscellaneous": "General insurance net premiums: miscellaneous (RM)",
+    "general_net_premiums_motor": "General insurance net premiums: motor: total (RM)",
+    "general_net_premiums_motor_act": "General insurance net premiums: motor: 'Act' cover (RM)",
+    "general_net_premiums_motor_others": "General insurance net premiums: motor: others (RM)",
+    "general_net_premiums_workmen": "General insurance net premiums: workmen's compensation and employers' liability (RM)",
+    "general_operating_profit": "General insurance operating results: operating profit/loss (RM)",
+    "general_overseas_reinsurance": "Oversea reinsurance business (RM)",
+    "general_reinsurance_abroad": "General insurance reinsurance premiums placed outside Malaysia (RM)",
+    "general_retention_ratio": "General insurance retention ratio (%)",
+    "general_underwriting_gain": "General insurance operating results: underwriting gain/loss (RM)",
+    "general_uw_claims_ratio": "General insurance underwriting result: claims ratio (%)",
+    "general_uw_commissions_ratio": "General insurance underwriting result: commissions ratio (%)",
+    "general_uw_management_expenses_ratio": "General insurance underwriting result: management expenses ratio (%)",
+    "general_uw_margin": "General insurance underwriting result: underwriting margin (%)",
+    "licensees": "Number of licensees",
+    "licensees_adjusters": "Number of licensees: adjusters",
+    "licensees_brokers": "Number of licensees: insurance brokers",
+    "licensees_direct": "Number of licensees: direct insurers",
+    "licensees_direct_composite": "Number of licensees: direct insurers: life and general",
+    "licensees_direct_general": "Number of licensees: direct insurers: general",
+    "licensees_direct_life": "Number of licensees: direct insurers: life",
+    "licensees_financial_advisers": "Number of licensees: financial advisers",
+    "licensees_reinsurers": "Number of licensees: professional reinsurers",
+    "licensees_reinsurers_composite": "Number of licensees: professional reinsurers: life and general",
+    "licensees_reinsurers_general": "Number of licensees: professional reinsurers: general",
+    "licensees_reinsurers_life": "Number of licensees: professional reinsurers: life",
+    "life_expense_rate": "Life insurance expense rate (%)",
+    "life_forfeiture_rate": "Life insurance 3 policy years forfeiture rate (%)",
+    "life_in_force_policies": "Life insurance business in force: number of policies",
+    "life_in_force_premiums": "Life insurance business in force: annual premiums (RM)",
+    "life_in_force_sums_insured": "Life insurance business in force: sums insured (RM)",
+    "life_interest_rate": "Life insurance rate of interest earned, excluding capital gains (%)",
+    "life_net_investment_income": "Life insurance net investment income (RM)",
+    "life_net_policy_benefits": "Life insurance net policy benefits: total (RM)",
+    "life_net_policy_benefits_cash_bonuses": "Life insurance net policy benefits: cash bonuses (RM)",
+    "life_net_policy_benefits_death_disability": "Life insurance net policy benefits: death and disability (RM)",
+    "life_net_policy_benefits_maturity": "Life insurance net policy benefits: maturity/vesting (RM)",
+    "life_net_policy_benefits_medical": "Life insurance net policy benefits: medical (RM)",
+    "life_net_policy_benefits_others": "Life insurance net policy benefits: others (RM)",
+    "life_net_policy_benefits_surrender": "Life insurance net policy benefits: surrender (RM)",
+    "life_new_policies": "Life insurance new business: number of policies",
+    "life_new_premiums": "Life insurance new business: total premiums (RM)",
+    "life_new_sums_insured": "Life insurance new business: sums insured (RM)",
+    "life_premium_income": "Life insurance premium income (RM)",
+    "life_sums_insured_endowment": "Distribution of life insurance sums insured in force: endowment (%)",
+    "life_sums_insured_investment_linked": "Distribution of life insurance sums insured in force: investment-linked (%)",
+    "life_sums_insured_others": "Distribution of life insurance sums insured in force: others (%)",
+    "life_sums_insured_temporary": "Distribution of life insurance sums insured in force: temporary (%)",
+    "life_sums_insured_whole_life": "Distribution of life insurance sums insured in force: whole life (%)",
+    "life_surrender_rate": "Life insurance surrender rate (%)",
+    "offices_adjusters": "Number of offices: adjusters",
+    "offices_brokers": "Number of offices: insurance brokers",
+    "offices_financial_advisers": "Number of offices: financial advisers",
+    "offices_insurers": "Number of offices: insurers",
+    "premium_income": "Premium income: total (RM)",
+    "premium_per_capita_general": "Per capita insurance premium expenditure: general insurance (RM)",
+    "premium_per_capita_life": "Per capita insurance premium expenditure: life insurance (RM)",
+    "qualifications": "Number of qualifications held by insurance personnel",
+    "share_of_financial_system_fund_assets": "Insurance fund assets (% of total assets of the financial system)",
+    "share_of_gni_fund_assets": "Insurance fund assets (% of GNI)",
+    "share_of_gni_life_in_force_sums_insured": "Life insurance business in force: sums insured (% of GNI)",
+    "share_of_gni_premium_income": "Premium income: total (% of GNI)",
+    "share_of_gni_premium_income_general": "Premium income: general (% of GNI)",
+    "share_of_gni_premium_income_life": "Premium income: life (% of GNI)"
+   }
+  },
+  {
+   "description": "Depth of `indicator` in its hierarchy (levels 0–2 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `indicator` says which rows add up.",
+   "name": "indicator_level",
+   "title": "Indicator Level",
+   "type": "Integer"
+  },
+  {
+   "description": "The indicator's value when it is a count (e.g. licensees, agents, offices, employees, policies); empty otherwise. A count, in whole numbers.",
+   "name": "number",
+   "title": "Number",
+   "type": "Integer"
+  },
+  {
+   "description": "The indicator's value when it is an amount in ringgit, for the year (flows) or at the end of the year (stocks such as fund assets); empty otherwise. Per capita indicators are ringgit per person and must not be added to anything. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "value",
+   "precision": 2,
+   "title": "Value",
+   "type": "Float"
+  },
+  {
+   "description": "The indicator's value when it is a ratio or share (e.g. claims ratios, premium income as a share of GNI); empty otherwise. In percent, as published (12.5 means 12.5%). It is a ratio or rate, so never sum it across rows.",
+   "name": "percent",
+   "precision": 1,
+   "title": "Percent",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "1990",
+ "frequency": "YEARLY",
+ "methodology": "This dataset includes the key indicators of the insurance industry: encompassing licensees, agents, offices and staff; premium income, benefit payments and insurance fund assets; life insurance business; and general insurance premiums, claims and underwriting results.\n\nBNM compiles insurance statistics from statistical returns submitted by licensed insurers.",
+ "methodology_pending": false,
+ "notes": "1. Figures for the last two preceding years are subject to revision.\n2. Insurance Key Indicators: As at calendar year end, unless indicated otherwise.\n3. No. of qualifications held by insurance personnel: Academic and professional qualifications of employees of insurers only.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Annual Insurance Key Indicators"
+}

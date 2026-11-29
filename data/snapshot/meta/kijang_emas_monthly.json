@@ -1,0 +1,91 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Monthly Kijang Emas Prices",
+  "url": "https://data.bnm.gov.my/data-catalogue/kijang_emas_monthly",
+  "year": "2026"
+ },
+ "coverage": null,
+ "definitions": [
+  {
+   "definition": "Price a buyer pays Maybank for a coin.",
+   "term": "Selling price"
+  },
+  {
+   "definition": "Price Maybank pays to buy a coin back.",
+   "term": "Buying price"
+  }
+ ],
+ "description": "Monthly selling and buying prices of the Kijang Emas gold bullion coin, at the end of each month and as the month's average, in ringgit per coin, for the 1 oz, ½ oz and ¼ oz coins.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "buying_average": 2,
+    "buying_end_of_period": 0,
+    "selling_average": 2,
+    "selling_end_of_period": 0
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference month of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each month is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "The coin's weight of gold: 1 oz (`one_oz`), ½ oz (`half_oz`) or ¼ oz (`quarter_oz`).",
+   "name": "weight",
+   "title": "Weight",
+   "type": "String",
+   "values": {
+    "half_oz": "½ oz",
+    "one_oz": "1 oz",
+    "quarter_oz": "¼ oz"
+   }
+  },
+  {
+   "description": "The last recorded selling price of the month. In ringgit per coin. It is a price, so never sum it across rows.",
+   "name": "selling_end_of_period",
+   "precision": 0,
+   "title": "Selling Price, End of Period",
+   "type": "Float"
+  },
+  {
+   "description": "The mean of the month's daily selling prices. In ringgit per coin. It is a price, so never sum it across rows.",
+   "name": "selling_average",
+   "precision": 2,
+   "title": "Selling Price, Average",
+   "type": "Float"
+  },
+  {
+   "description": "The last recorded buying price of the month. In ringgit per coin. It is a price, so never sum it across rows.",
+   "name": "buying_end_of_period",
+   "precision": 0,
+   "title": "Buying Price, End of Period",
+   "type": "Float"
+  },
+  {
+   "description": "The mean of the month's daily buying prices. In ringgit per coin. It is a price, so never sum it across rows.",
+   "name": "buying_average",
+   "precision": 2,
+   "title": "Buying Price, Average",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "Jul 2001",
+ "frequency": "MONTHLY",
+ "methodology": "These monthly prices are derived from the daily Kijang Emas prices. For each month and weight, the end-of-period price is the month's last recorded price, and the average is the mean of the month's daily prices.\n\nKijang Emas is Malaysia's gold bullion coin, with 999.9 gold purity, issued by BNM since 18 July 2001 in one ounce, half ounce and quarter ounce sizes. Maybank sets the selling and buying prices for each trading day from the international gold spot price, and sells the coin and buys it back at selected branches.\n\nThis monthly dataset is provided for analytical purposes.",
+ "methodology_pending": false,
+ "notes": null,
+ "partial_note": null,
+ "status": "active",
+ "title": "Monthly Kijang Emas Prices"
+}

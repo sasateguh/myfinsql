@@ -1,0 +1,52 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Monthly Outstanding E-Money Liabilities",
+  "url": "https://data.bnm.gov.my/data-catalogue/emoney_liabilities_monthly",
+  "year": "2026"
+ },
+ "coverage": "Reporting entities as per methodology section",
+ "definitions": [
+  {
+   "definition": "Payment instrument that stores funds electronically in exchange for funds paid to the issuer, and can be used as a means of making payment to any person other than the issuer.",
+   "term": "E-money"
+  }
+ ],
+ "description": "Outstanding e-money liabilities, as at the end of reporting month.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "value": 2
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference month of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each month is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Outstanding e-money liabilities as at end of month. It is a stock, so summing months gives a meaningless number. In ringgit (RM), to the sen; values are not scaled to thousands or millions. It is a level at a point in time (a stock), so do not sum it across dates.",
+   "name": "value",
+   "precision": 2,
+   "title": "Outstanding E-Money Liabilities",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "Jan 2020",
+ "frequency": "MONTHLY",
+ "methodology": "BNM compiles statistics on outstanding e-money liabilities (OEML) based on data reported by e-money issuers, comprising commercial banks and non-bank issuers.\n\nOEML refers to the unutilised amount of e-money that has been issued and the utilised amount of e-money that is pending payment to merchants as at end of the reporting month.",
+ "methodology_pending": false,
+ "notes": "1. Figures for the latest two years are subject to revision.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Monthly Outstanding E-Money Liabilities"
+}

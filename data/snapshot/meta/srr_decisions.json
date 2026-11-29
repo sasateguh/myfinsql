@@ -1,0 +1,91 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Statutory Reserve Requirement (SRR) and Liquidity Ratio",
+  "url": "https://data.bnm.gov.my/data-catalogue/srr_decisions",
+  "year": "2026"
+ },
+ "coverage": "Commercial banks, finance companies and merchant banks",
+ "definitions": [
+  {
+   "definition": "Monetary policy instrument requiring banking institutions to hold cash reserves with BNM equal to a set percentage of their eligible liabilities.",
+   "term": "Statutory Reserve Requirement (SRR)"
+  },
+  {
+   "definition": "Minimum share of liabilities that an institution must hold in designated liquid assets.",
+   "term": "Liquidity ratio"
+  }
+ ],
+ "description": "Changes to the statutory reserve requirement (SRR) and liquidity ratios set by Bank Negara Malaysia for commercial banks, finance companies and merchant banks, since 1959.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "liquidity_ratio": 1,
+    "liquidity_ratio_upper": 1,
+    "primary_liquidity_ratio": 1,
+    "srr": 1
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The date the change took effect, in YYYY-MM-DD format",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Type of institution to which the rates apply. From 2007, `merchant_banks` refers to investment banks.",
+   "name": "institution",
+   "title": "Institution Type",
+   "type": "String",
+   "values": {
+    "commercial_banks": "Commercial Banks",
+    "finance_companies": "Finance Companies",
+    "merchant_banks": "Merchant Banks"
+   }
+  },
+  {
+   "description": "Statutory reserve requirement in effect from this date: the share of eligible liabilities to be held as reserves with BNM. In percent, as published (12.5 means 12.5%). It is a ratio or rate, so never sum it across rows.",
+   "name": "srr",
+   "precision": 1,
+   "title": "Statutory Reserve Requirement",
+   "type": "Float"
+  },
+  {
+   "description": "Minimum liquidity ratio in effect from this date; where the source gives two rates, the first of them. Null where not applicable. In percent, as published (12.5 means 12.5%). It is a ratio or rate, so never sum it across rows.",
+   "name": "liquidity_ratio",
+   "precision": 1,
+   "title": "Liquidity Ratio",
+   "type": "Float"
+  },
+  {
+   "description": "Second liquidity ratio, where the source gives two rates (finance companies and merchant banks, 1989 to 1998). Null otherwise. In percent, as published (12.5 means 12.5%). It is a ratio or rate, so never sum it across rows.",
+   "name": "liquidity_ratio_upper",
+   "precision": 1,
+   "title": "Liquidity Ratio (Second Rate)",
+   "type": "Float"
+  },
+  {
+   "description": "Minimum to be held in primary liquid assets, shown in brackets under the liquidity ratio in the source. Null where not applicable. In percent, as published (12.5 means 12.5%). It is a ratio or rate, so never sum it across rows.",
+   "name": "primary_liquidity_ratio",
+   "precision": 1,
+   "title": "Primary Liquidity Ratio",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "1 Jan 1959",
+ "frequency": "EVENT",
+ "methodology": "This dataset records each change in the SRR and liquidity ratios since 1959, by type of institution, dated on the day it took effect; each rate applies until the next change for the same institution.\n\nThe Statutory Reserve Requirement (SRR) is a monetary policy instrument of BNM: banking institutions must hold cash reserves with BNM equal to a set percentage of their eligible liabilities. BNM has also set minimum liquidity ratios, the share of liabilities to be held in liquid assets.",
+ "methodology_pending": false,
+ "notes": "1. The SRR was first introduced for commercial banks in 1959.\n2. The SRR was first introduced for finance companies in 1972.\n3. The SRR was first introduced for merchant banks in 1975.\n4. With effect from 1 February 1987, averaging of the minimum liquidity requirement was allowed: the daily liquidity ratio could fall by as much as 2 percentage points below the required minimum.\n5. With effect from 1 February 1987, the minimum liquidity ratio for merchant banks that issued negotiable instruments of deposit (NIDs) was higher, at 12.5%.\n6. With effect from 1 January 1989, averaging of the SRR was allowed: the daily SRR ratio could fall by as much as 0.5 percentage points below the required minimum.\n7. The two-tier liquidity ratios were removed for finance companies with effect from 1 January 1989 and for commercial banks with effect from 1 June 1990.\n8. With effect from 1 March 1990, the minimum liquidity ratio for finance companies that issued NIDs was higher, at 12.5%.\n9. By 2006, finance companies had been absorbed by commercial banks.\n10. The liquidity ratio was superseded by the New Liquidity Framework (NLF) in 1998. The NLF made liquidity management more efficient and continuous by requiring banking institutions to match the liquid asset requirement arising from maturing obligations with maturing assets.\n11. Data for commercial banks include Islamic banks and digital banks.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Statutory Reserve Requirement (SRR) and Liquidity Ratio"
+}

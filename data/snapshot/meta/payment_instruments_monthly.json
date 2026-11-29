@@ -1,0 +1,98 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Monthly Usage of Payment Instruments",
+  "url": "https://data.bnm.gov.my/data-catalogue/payment_instruments_monthly",
+  "year": "2026"
+ },
+ "coverage": "Reporting entities as per methodology section",
+ "definitions": [
+  {
+   "definition": "Payment card issued with a line of credit or financing, including financing based on Shariah principles, that enables the cardholder to make purchases or other transactions. Any amount utilised but not fully settled by the specified payment date may be subject to interest, profit or other charges.",
+   "term": "Credit card"
+  },
+  {
+   "definition": "Payment card linked to the cardholder’s account at a financial institution that enables funds to be debited directly from the account to pay for goods and services, withdraw cash or transfer funds.",
+   "term": "Debit card"
+  },
+  {
+   "definition": "Payment card whose outstanding balance must be settled in full by the due date, with no revolving credit.",
+   "term": "Charge card"
+  },
+  {
+   "definition": "Payment instrument that stores funds electronically in exchange for funds paid to the issuer, and can be used as a means of making payment to any person other than the issuer.",
+   "term": "E-money"
+  },
+  {
+   "definition": "A paper-based payment instrument that instructs a financial institution to transfer funds from the payer's account to a specified payee upon presentment of the cheque.",
+   "term": "Cheque"
+  }
+ ],
+ "description": "Monthly volume and value transactions by payment instruments.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "instrument_level": 0,
+    "value": 2,
+    "volume": 0
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference month of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each month is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Payment instrument: credit card, charge card, debit card, e-money or cheques. The five level-0 instruments are separate totals, not parts of one total, and the `_of_which_not_present` codes are card-not-present memo items. Codes are hierarchical. Level-0 codes are separate items with no parts stored below them. Codes containing `_of_which_` (e.g. `credit_card_of_which_not_present`) are memo ('of which') items: a subset of their parent shown for information. They have no level (`instrument_level` is empty) and are not part of any sum.",
+   "name": "instrument",
+   "title": "Instrument",
+   "type": "String",
+   "values": {
+    "charge_card": "Charge Card",
+    "charge_card_of_which_not_present": "Charge Card (Card-not-present)",
+    "cheques": "Cheques",
+    "credit_card": "Credit Card",
+    "credit_card_of_which_not_present": "Credit Card (Card-not-present)",
+    "debit_card": "Debit Card",
+    "debit_card_of_which_not_present": "Debit Card (Card-not-present)",
+    "emoney": "E-Money"
+   }
+  },
+  {
+   "description": "Depth of `instrument` in its hierarchy (only level 0 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `instrument` says which rows add up. Memo ('of which') items have no level: the value is empty.",
+   "name": "instrument_level",
+   "title": "Instrument Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Number of transactions in the month. A count, in whole numbers.",
+   "name": "volume",
+   "title": "Volume",
+   "type": "Integer"
+  },
+  {
+   "description": "Total value of the transactions in the month. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "value",
+   "precision": 2,
+   "title": "Value",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "Jan 2019",
+ "frequency": "MONTHLY",
+ "methodology": "BNM compiles statistics on payment instrument transactions based on data reported by payment card and e-money issuers, comprising commercial banks, Islamic banks, development financial institutions, non-bank issuers and Payments Network Malaysia Sdn Bhd (PayNet).\n\nThe dataset covers the value and volume of payments made with credit cards, charge cards, debit cards, e-money and cheques, including card-not-present transactions.",
+ "methodology_pending": false,
+ "notes": "1. Credit card and charge card transactions include cash advances and overseas transactions, and exclude transactions made using foreign cards.\n2. Debit card transactions include overseas purchases.\n3. E-money transactions include fund transfers and mobile remittances.\n4. Cheques are those cleared through eSPICK.\n5. Card-not-present refers to non-face-to-face transactions, e.g. online card transactions for e-commerce.\n6. Figures for the latest two years are subject to revision.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Monthly Usage of Payment Instruments"
+}

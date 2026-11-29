@@ -1,0 +1,122 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Annual Takaful Key Indicators",
+  "url": "https://data.bnm.gov.my/data-catalogue/takaful_indicators_annual",
+  "year": "2026"
+ },
+ "coverage": "Direct takaful operators",
+ "definitions": [
+  {
+   "definition": "Takaful operator that writes takaful business directly with participants, as distinct from a retakaful operator.",
+   "term": "Direct takaful operator"
+  },
+  {
+   "definition": "Key structural indicators of the takaful industry, comprising the number of registered takaful operators, agents, offices and employees.",
+   "term": "Market Structure"
+  },
+  {
+   "definition": "Contributions received less any retakaful contributions ceded.",
+   "term": "Net Contribution Income"
+  },
+  {
+   "definition": "All benefits paid and payable under gross direct business plus retakaful accepted less benefit recoverable from retakaful ceded.",
+   "term": "Net Benefits and Claims Payments"
+  },
+  {
+   "definition": "Total assets held in the takaful funds of the takaful operators at the end of the year.",
+   "term": "Takaful Fund Assets"
+  },
+  {
+   "definition": "Fund established and maintained for participants, into which their contributions are paid and from which benefits are met. Kept separate from the operator's shareholders' fund.",
+   "term": "Takaful fund"
+  }
+ ],
+ "description": "Annual key indicators of Malaysia's takaful industry: operators, agents and employees, contributions, benefits and claims, and takaful fund assets.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "indicator_level": 0,
+    "number": 0,
+    "percent": 1,
+    "value": 2
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference year of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each year is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Key indicator; the label states its unit, e.g. '(RM)' or '(%)'. Agents, benefits and claims, fund assets and contributions as a share of GNI are broken down into family and general. Codes are hierarchical: a child's code is usually its parent's code plus a suffix (e.g. `agents` > `agents_family`); children of a single total have no prefix. Totals and subtotals are stored alongside their parts, so filter on `indicator_level` to avoid double counting: `indicator_level == 1` gives the parts that add up to their level-0 totals.",
+   "name": "indicator",
+   "title": "Indicator",
+   "type": "String",
+   "values": {
+    "agents": "Number of agents: total",
+    "agents_family": "Number of agents: family",
+    "agents_general": "Number of agents: general",
+    "assets_gni": "Takaful fund assets (% of GNI)",
+    "assets_industry_share": "Takaful fund assets: share of industry (%)",
+    "benefits": "Net benefits and claims payments: total (RM)",
+    "benefits_family": "Net benefits and claims payments: family (RM)",
+    "benefits_general": "Net benefits and claims payments: general (RM)",
+    "contributions_gni": "Combined contributions (% of GNI)",
+    "contributions_gni_family": "Family contributions (% of GNI)",
+    "contributions_gni_general": "General contributions (% of GNI)",
+    "contributions_per_capita_family": "Per capita contributions: family (RM)",
+    "contributions_per_capita_general": "Per capita contributions: general (RM)",
+    "employees": "Number of employees",
+    "fund_assets": "Takaful fund assets: total (RM)",
+    "fund_assets_family": "Takaful fund assets: family (RM)",
+    "fund_assets_general": "Takaful fund assets: general (RM)",
+    "net_contributions": "Net contributions income: total (RM)",
+    "offices": "Number of offices",
+    "operators": "Number of registered takaful operators"
+   }
+  },
+  {
+   "description": "Depth of `indicator` in its hierarchy (levels 0–1 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `indicator` says which rows add up.",
+   "name": "indicator_level",
+   "title": "Indicator Level",
+   "type": "Integer"
+  },
+  {
+   "description": "The indicator's value when it is a count (e.g. licensees, agents, offices, employees); empty otherwise. A count, in whole numbers.",
+   "name": "number",
+   "title": "Number",
+   "type": "Integer"
+  },
+  {
+   "description": "The indicator's value when it is an amount in ringgit, for the year (flows) or at the end of the year (stocks such as fund assets); empty otherwise. Per capita indicators are ringgit per person and must not be added to anything. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "value",
+   "precision": 2,
+   "title": "Value",
+   "type": "Float"
+  },
+  {
+   "description": "The indicator's value when it is a ratio or share (e.g. contributions or fund assets as a share of GNI); empty otherwise. In percent, as published (12.5 means 12.5%). It is a ratio or rate, so never sum it across rows.",
+   "name": "percent",
+   "precision": 1,
+   "title": "Percent",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "2011",
+ "frequency": "YEARLY",
+ "methodology": "This dataset contains key indicators of the takaful industry: the number of registered takaful operators, agents, offices and employees; net contributions income, per capita contributions and contributions as a share of gross national income (GNI); net benefits and claims payments; and takaful fund assets, also as a share of GNI and of the total assets of the insurance and takaful industry. Market structure figures are as at 31 December. GNI is compiled by the Department of Statistics Malaysia (DOSM).\n\nTakaful statistics are compiled from statistical returns submitted by licensed takaful operators. The data are compiled and valued in line with the approved accounting standards issued by the Malaysian Accounting Standards Board (MASB) and other standards specified by BNM.",
+ "methodology_pending": false,
+ "notes": "1. Registered takaful operators are direct takaful operators. Under the Islamic Financial Services Act 2013 (IFSA), composite takaful operators were required to separate their family and general takaful businesses into separate licensed entities within five years of the Act coming into force on 30 June 2013.\n2. Per capita family contributions are based on net contributions as per the revenue account; per capita general contributions are based on contributions at the gross rate charged to participants, without deduction for commission and brokerage.\n3. Figures for the last two preceding years are subject to revision.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Annual Takaful Key Indicators"
+}

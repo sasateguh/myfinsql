@@ -1,0 +1,83 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Annual Federal Government Revenue",
+  "url": "https://data.bnm.gov.my/data-catalogue/federal_revenue_annual",
+  "year": "2026"
+ },
+ "coverage": "Federal Government",
+ "definitions": null,
+ "description": "Federal Government revenue for each year, by category: direct taxes, indirect taxes, non-tax revenue and non-revenue receipts.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "category_level": 0,
+    "value": 2
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference year of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each year is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Type of revenue. `total` is all revenue. `indirect_taxes_goods_services` (GST) exists only from 2015. Codes are hierarchical: a child's code is usually its parent's code plus a suffix (e.g. `direct_taxes` > `direct_taxes_companies_income`); children of a single total have no prefix. Codes ending in `_others` (e.g. `direct_taxes_others`) are the remainder of their parent. Totals and subtotals are stored alongside their parts, so filter on `category_level` to avoid double counting: `category_level == 1` gives the parts that add up to `total`.",
+   "name": "category",
+   "title": "Category",
+   "type": "String",
+   "values": {
+    "direct_taxes": "Direct taxes",
+    "direct_taxes_companies_income": "Companies income tax",
+    "direct_taxes_individuals_income": "Individual income tax",
+    "direct_taxes_others": "Others",
+    "direct_taxes_petroleum_income": "Petroleum income tax",
+    "direct_taxes_stamp_duties": "Stamp duties",
+    "indirect_taxes": "Indirect taxes",
+    "indirect_taxes_excise_duties": "Excise duties",
+    "indirect_taxes_export_duties": "Export duties",
+    "indirect_taxes_goods_services": "Goods and services tax",
+    "indirect_taxes_import_duties": "Import duties",
+    "indirect_taxes_others": "Others",
+    "indirect_taxes_sales": "Sales tax",
+    "indirect_taxes_service": "Service tax",
+    "non_revenue_receipts": "Non-revenue receipts",
+    "non_tax_revenue": "Non-tax revenue",
+    "non_tax_revenue_interest_investment_returns": "Interest and returns on investment",
+    "non_tax_revenue_licences_permits": "Licences and permits",
+    "non_tax_revenue_others": "Others",
+    "non_tax_revenue_petroleum_royalty": "Petroleum royalty",
+    "total": "Total"
+   }
+  },
+  {
+   "description": "Depth of `category` in its hierarchy (levels 0–2 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `category` says which rows add up.",
+   "name": "category_level",
+   "title": "Category Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Revenue collected in the year. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "value",
+   "precision": 2,
+   "title": "Revenue",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "1970",
+ "frequency": "YEARLY",
+ "methodology": "This dataset holds annual Federal Government revenue from 1970. Revenue comprises tax revenue, non-tax revenue and non-revenue receipts. Tax revenue is further classified into direct taxes and indirect taxes. All figures are reported as flows for the respective year.\n\nFederal Government finance data are compiled on a modified cash basis using accounting records provided by the Accountant General's Department of Malaysia. The data covers all Federal Government budgetary units, including ministries, departments and judiciary, and exclude state governments, local governments and statutory bodies. Definitions and classification are in accordance with the Government Finance Statistics Manual (GFSM).",
+ "methodology_pending": false,
+ "notes": "1. Individuals income tax includes collection of income taxes without codes which will be eventually classified to respective categories.\n2. Prior to 2007, \"Others\" under direct taxes include real property gains tax.\n3. Effective 1 April 2015, Goods and services tax was introduced.\n4. With effect from 1 January 2000, Sales tax includes sales tax on petroleum and petroleum products to replace import and excise duties on these products.\n5. \"Others\" under indirect taxes include betting and sweepstakes and gaming tax and collection of revenue without codes which will eventually be reclassified to respective duties.\n6. Interest and returns on investment include dividends from PETRONAS and Bank Negara Malaysia.\n7. \"Others\" under non-tax revenue include services fees and fines and penalty.\n8. Numbers may not add up to total due to rounding.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Annual Federal Government Revenue"
+}

@@ -1,0 +1,92 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Monthly Usage of Payment Channels",
+  "url": "https://data.bnm.gov.my/data-catalogue/payment_channels_monthly",
+  "year": "2026"
+ },
+ "coverage": "Reporting entities as per methodology section",
+ "definitions": [
+  {
+   "definition": "Financial transactions conducted through ATMs that directly affect an account balance or move money, rather than non-financial inquiries, such as cash deposits, fund transfers, bill and loan payments, prepaid top-ups, etc.",
+   "term": "ATM financial transactions"
+  },
+  {
+   "definition": "Cash withdrawal conducted through ATMs.",
+   "term": "ATM cash withdrawals"
+  },
+  {
+   "definition": "Banking services that enable customers to access their bank accounts and perform financial transactions using mobile devices.",
+   "term": "Mobile banking"
+  },
+  {
+   "definition": "Banking services that enable customers to access their bank accounts and perform financial transactions through the internet.",
+   "term": "Internet banking"
+  }
+ ],
+ "description": "Monthly volume and value of transactions by payment channels.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "channel_level": 0,
+    "value": 2,
+    "volume": 0
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference month of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each month is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Payment channel: ATM financial transactions, ATM cash withdrawals, mobile banking, or internet banking split into individual and corporate users. The four level-0 channels are separate totals, not parts of one total. Codes are hierarchical: a child's code is usually its parent's code plus a suffix (e.g. `internet_banking` > `internet_banking_individual`); children of a single total have no prefix. Totals and subtotals are stored alongside their parts, so filter on `channel_level` to avoid double counting: `channel_level == 1` gives the parts that add up to their level-0 totals.",
+   "name": "channel",
+   "title": "Channel",
+   "type": "String",
+   "values": {
+    "atm_cash_withdrawals": "ATM Cash Withdrawals",
+    "atm_financial_transactions": "ATM Financial Transactions",
+    "internet_banking": "Internet Banking",
+    "internet_banking_corporate": "Internet Banking (Corporate)",
+    "internet_banking_individual": "Internet Banking (Individual)",
+    "mobile_banking": "Mobile Banking"
+   }
+  },
+  {
+   "description": "Depth of `channel` in its hierarchy (levels 0–1 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `channel` says which rows add up.",
+   "name": "channel_level",
+   "title": "Channel Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Number of transactions in the month. A count, in whole numbers.",
+   "name": "volume",
+   "title": "Volume",
+   "type": "Integer"
+  },
+  {
+   "description": "Total value of the transactions in the month. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "value",
+   "precision": 2,
+   "title": "Value",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "Jan 2019",
+ "frequency": "MONTHLY",
+ "methodology": "BNM compiles statistics on payment channel transactions based on data reported by financial institutions, comprising commercial banks, Islamic banks and development financial institutions.\n\nThe dataset covers the value and volume of transactions conducted through ATMs, mobile banking and internet banking. ATM data are segregated into financial transactions and cash withdrawals, while internet banking data are segregated into individual and corporate transactions.",
+ "methodology_pending": false,
+ "notes": "1. ATM financial transactions include own-account and third-party funds transfers.\n2. ATM cash withdrawals include interbank cash withdrawal transactions.\n3. Mobile and internet banking exclude non-financial transactions, such as account enquiries, service requests, cheque management and other online applications.\n4. Figures for the latest two years are subject to revision.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Monthly Usage of Payment Channels"
+}

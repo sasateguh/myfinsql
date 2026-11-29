@@ -1,0 +1,77 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Annual Debt Service Ratio",
+  "url": "https://data.bnm.gov.my/data-catalogue/debt_service_ratio_annual",
+  "year": "2026"
+ },
+ "coverage": "Financial institutions, identified non-bank enterprises, custodians, government agencies and Labuan offshore entities",
+ "definitions": [
+  {
+   "definition": "Measures the principal repayment (excluding prepayment and early redemption of NR holdings of long-term domestic debt securities) and interest payment of the total external debt as a proportion of gross export of goods and services.",
+   "term": "Debt service ratio"
+  },
+  {
+   "definition": "External debt, at any given time, is the outstanding amount of those actual current, and not contingent, liabilities that require payment(s) of principal and/or interest by the debtor at some point(s) in the future and that are owed to nonresidents by residents of an economy.",
+   "term": "External debt"
+  },
+  {
+   "definition": "Equivalent to the external debt as previously defined, comprise mainly foreign currency loan obtained from a non-resident, and bonds and notes issued, offshore (with slightly revised data for 2009 - 2013).",
+   "term": "Offshore borrowing"
+  }
+ ],
+ "description": "Malaysia's external debt service ratio, representing total cumulative principal repayments and interest payments on external debt expressed as a percentage of cumulative gross exports of goods and services for the reference year.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "debt_service_ratio": 1,
+    "instrument_level": 0
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference year of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each year is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Definition used in the external debt ratio: offshore_borrowing (the pre-2009 definition) or total (the redefined measure of total external debt, available from 2009 onwards). As these represent different statistical concepts, they should not be combined into a single continuous series. Refer to the methodology notes for further details.",
+   "name": "instrument",
+   "title": "Instrument",
+   "type": "String",
+   "values": {
+    "offshore_borrowing": "Offshore borrowing (old definition, to 2008)",
+    "total": "Total external debt (from 2009)"
+   }
+  },
+  {
+   "description": "Depth of `instrument` in its hierarchy (levels 0–2 in this dataset): 0 is a total, 1 the parts of that total, and so on. Summing across levels double counts; the description of `instrument` says which rows add up.",
+   "name": "instrument_level",
+   "title": "Instrument Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Annual external debt service ratio, expressed as a percentage and presented as published (e.g., 12.5 represents 12.5%). As the indicator measures debt service relative to exports for a specific period, its values should not be summed across years.",
+   "name": "debt_service_ratio",
+   "precision": 1,
+   "title": "Debt Service Ratio",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "1980",
+ "frequency": "YEARLY",
+ "methodology": "This dataset is compiled in accordance with the IMF's Balance of Payments and International Investment Position Manual, Sixth Edition (BPM6), and the External Debt Statistics: Guide for Compilers and Users.\n\nThe outstanding external debt balance reflects the net incurrence of external debt liabilities during the year, as well as valuation changes arising from exchange rate movements.\n\nThe time series includes historical data before 2009. Data for 1980 to 2008 are from BNM's Monthly Statistical Bulletin and Annual Reports, using the latest published figure for each year.",
+ "methodology_pending": false,
+ "notes": "1. From 2009 onwards, the ratio is calculated using the revised definition of external debt adopted in 2014. According to this definition, principal repayments exclude long-term domestic debt securities held by non-residents that were repaid or redeemed before their scheduled maturity dates.\n2. For data up to 2008, the ratio was compiled based on the previous definition of external debt, equivalent to offshore borrowing, with principal repayments excluding prepayments.\n3. Effective from 2008, the external debt data of Malaysia has been redefined to treat entities in Labuan International Business and Financial Centre (Labuan IBFC) as residents.\n4. Figures for the latest two years are subject to revision.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Annual Debt Service Ratio"
+}

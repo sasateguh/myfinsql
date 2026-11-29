@@ -1,0 +1,111 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Monthly Monetary Aggregates",
+  "url": "https://data.bnm.gov.my/data-catalogue/monetary_aggregates_monthly",
+  "year": "2026"
+ },
+ "coverage": "BNM, commercial banks, Islamic banks and investment banks",
+ "definitions": [
+  {
+   "definition": "Currency in circulation plus demand deposits.",
+   "term": "M1"
+  },
+  {
+   "definition": "M1 plus narrow quasi-money.",
+   "term": "M2"
+  },
+  {
+   "definition": "M2 plus deposits placed with other banking institutions.",
+   "term": "M3"
+  },
+  {
+   "definition": "Savings and fixed deposits, NIDs, repos, foreign currency deposits and other deposits placed by the non-bank private sector and investment banks with commercial banks and Islamic banks, excluding placements among those banks.",
+   "term": "Narrow quasi-money"
+  },
+  {
+   "definition": "Deposits and deposit instruments placed by the non-bank private sector with investment banks, excluding placements among banking institutions.",
+   "term": "Deposits placed with other banking institutions"
+  },
+  {
+   "definition": "Notes and coins issued by BNM and held outside the banking system.",
+   "term": "Currency in circulation"
+  },
+  {
+   "definition": "Deposits withdrawable on demand and transferable by cheque or other payment instruments.",
+   "term": "Demand deposits"
+  },
+  {
+   "definition": "Deposits placed in savings accounts, withdrawable subject to the terms and conditions of the account.",
+   "term": "Savings deposits"
+  },
+  {
+   "definition": "Deposits placed for a specified period, withdrawable on maturity or subject to applicable conditions.",
+   "term": "Fixed deposits"
+  },
+  {
+   "definition": "Transferable deposit instrument issued by a banking institution for a specified amount and maturity.",
+   "term": "Negotiable instrument of deposit (NID)"
+  },
+  {
+   "definition": "Funds obtained or placed under repurchase agreements, involving the sale and subsequent repurchase of securities.",
+   "term": "Repos"
+  },
+  {
+   "definition": "Deposits denominated in foreign currencies held by non-bank residents and foreign entities with commercial banks and Islamic banks.",
+   "term": "Foreign currency deposits"
+  },
+  {
+   "definition": "Deposits not classified as demand, savings, fixed or foreign currency deposits.",
+   "term": "Other deposits"
+  }
+ ],
+ "description": "Monthly money supply in Malaysia: narrow money (M1), M2 and broad money (M3), at the end of each month.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "value": 2
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference month of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each month is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Monetary aggregate: `m1`, `m2` or `m3`. Each one contains the narrower ones, so they do not add up to anything.",
+   "name": "aggregate",
+   "title": "Aggregate",
+   "type": "String",
+   "values": {
+    "m1": "M1",
+    "m2": "M2",
+    "m3": "M3"
+   }
+  },
+  {
+   "description": "Outstanding amount at the end of the month. In ringgit (RM), to the sen; values are not scaled to thousands or millions. It is a level at a point in time (a stock), so do not sum it across dates.",
+   "name": "value",
+   "precision": 2,
+   "title": "Value",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "Jan 1998",
+ "frequency": "MONTHLY",
+ "methodology": "This dataset contains M1, M2 and M3 at the end of each month from January 1998.\n\nFrom December 1996, data are compiled using a new statistical reporting system. This change predates this dataset, which starts in January 1998.",
+ "methodology_pending": false,
+ "notes": "1. In April 2007, M3 was revised to include \"other deposits\" from December 1999 onwards.\n2. During the period 2004-2005, there was an industry wide merger between finance companies and commercial banks affecting \"deposits placed with other banking institutions\" and \"narrow quasi-money\".\n3. From January 2013, the compilation uses data collected based on the new statistical taxonomy aligned with IFRS. Data prior to January 2013 were mapped from the previous taxonomy to the new taxonomy as an attempt to provide a longer data series to facilitate analysis of historical trends. Nevertheless, users should recognise that there is a break in the historical trend between December 2012 and January 2013, especially when studying components at a more granular level.\n4. In June 2019, the data was revised arising from the 'acquisition exercise' of Asian Finance Bank Berhad by Malaysia Building Society Berhad to form MBSB Bank Berhad. The revised data refers to data from April 2018 onwards.\n5. Deposits placed with other banking institutions does not include inter-placement of deposits between these institutions.\n6. A breakdown of narrow quasi-money into its components is available only from 1984. This historical availability limit predates this dataset, which starts in January 1998.\n7. A separate breakdown of foreign currency deposits is not available before December 1996. Before then, foreign currency deposits were included in their respective deposit categories. This classification change predates this dataset, which starts in January 1998.\n8. Figures for the latest two years are subject to revision.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Monthly Monetary Aggregates"
+}

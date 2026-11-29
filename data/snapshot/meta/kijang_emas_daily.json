@@ -1,0 +1,75 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Daily Kijang Emas Prices",
+  "url": "https://data.bnm.gov.my/data-catalogue/kijang_emas_daily",
+  "year": "2026"
+ },
+ "coverage": null,
+ "definitions": [
+  {
+   "definition": "Price a buyer pays Maybank for a coin.",
+   "term": "Selling price"
+  },
+  {
+   "definition": "Price Maybank pays to buy a coin back.",
+   "term": "Buying price"
+  }
+ ],
+ "description": "Daily selling and buying prices of the Kijang Emas gold bullion coin, in ringgit per coin, for the 1 oz, ½ oz and ¼ oz coins.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "buying": 0,
+    "selling": 0
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference date of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd).",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "The coin's weight of gold: 1 oz (`one_oz`), ½ oz (`half_oz`) or ¼ oz (`quarter_oz`).",
+   "name": "weight",
+   "title": "Weight",
+   "type": "String",
+   "values": {
+    "half_oz": "½ oz",
+    "one_oz": "1 oz",
+    "quarter_oz": "¼ oz"
+   }
+  },
+  {
+   "description": "The price a buyer pays Maybank for one coin on the day. In ringgit per coin. It is a price, so never sum it across rows.",
+   "name": "selling",
+   "precision": 0,
+   "title": "Selling Price",
+   "type": "Float"
+  },
+  {
+   "description": "The price Maybank pays to buy one coin back on the day. In ringgit per coin. It is a price, so never sum it across rows.",
+   "name": "buying",
+   "precision": 0,
+   "title": "Buying Price",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "23 Jul 2001",
+ "frequency": "DAILY",
+ "methodology": "Kijang Emas is Malaysia's gold bullion coin, with 999.9 gold purity, issued by BNM since 18 July 2001 in one ounce, half ounce and quarter ounce sizes. Maybank sells the coin and buys it back at selected branches.\n\nMaybank sets the selling and buying prices each trading day from the international gold spot price, and publishes them on its Gold & Silver Counter Rates page. The prices are indicative for the day. Prices before 16 October 2026 are from records of Maybank's daily prices.",
+ "methodology_pending": false,
+ "notes": "1. Prices are for weekdays, plus the Saturdays banks were open until they moved to a five-day week on 1 February 2006.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Daily Kijang Emas Prices"
+}

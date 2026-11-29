@@ -1,0 +1,66 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Daily KLIBOR",
+  "url": "https://data.bnm.gov.my/data-catalogue/klibor_daily",
+  "year": "2026"
+ },
+ "coverage": null,
+ "definitions": [
+  {
+   "definition": "Rates at which banking institutions are willing to lend ringgit funds for the relevant tenors to one another in the interbank market, and are mainly used as reference for other products such as the floating leg of interest rate swaps, options, futures and structured products.",
+   "term": "Kuala Lumpur Interbank Offered Rate (KLIBOR)"
+  }
+ ],
+ "description": "Daily Kuala Lumpur Interbank Offered Rate (KLIBOR), by tenure.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "rate": 2
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference date of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd).",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Tenure of the offered rate.",
+   "name": "tenure",
+   "title": "Tenure",
+   "type": "String",
+   "values": {
+    "12m": "12 Months",
+    "1m": "1 Month",
+    "2m": "2 Months",
+    "3m": "3 Months",
+    "6m": "6 Months",
+    "9m": "9 Months"
+   }
+  },
+  {
+   "description": "KLIBOR for the tenure on the day. In percent per annum, as published. It is a ratio or rate, so never sum it across rows.",
+   "name": "rate",
+   "precision": 2,
+   "title": "Rate",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "3 Jan 2005",
+ "frequency": "DAILY",
+ "methodology": "This dataset holds KLIBOR for each day from January 2005, one row per tenure quoted, from 1 month to 12 months.",
+ "methodology_pending": false,
+ "notes": "1. The tenures quoted have changed over time: the 9-month rate is published until December 2017, and the 2-month and 12-month rates until January 2023.\n2. On public holidays, the last submitted rate is carried over.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Daily KLIBOR"
+}

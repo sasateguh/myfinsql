@@ -1,0 +1,68 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Biweekly International Reserves",
+  "url": "https://data.bnm.gov.my/data-catalogue/international_reserves_biweekly",
+  "year": "2026"
+ },
+ "coverage": null,
+ "definitions": null,
+ "description": "Biweekly gross international reserves of Malaysia in US dollars, by component, at the middle and end of each month.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "item_level": 0,
+    "value": 0
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The statement date in YYYY-MM-DD format: the 15th of each month (or the business day before) and the last business day of the month",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Reserve item; `international_reserves` is the total, and its components at level 1 have no prefix. `others` is other reserve assets. Totals are stored alongside their parts, so filter on `item_level` to avoid double counting: `item_level == 1` gives the parts that add up to `international_reserves`, within rounding.",
+   "name": "item",
+   "title": "Item",
+   "type": "String",
+   "values": {
+    "foreign_currency_reserves": "Foreign Currency Reserves",
+    "gold": "Gold",
+    "imf_reserve_position": "IMF Reserve Position",
+    "international_reserves": "International Reserves",
+    "others": "Other Reserve Assets",
+    "sdrs": "Special Drawing Rights"
+   }
+  },
+  {
+   "description": "Depth of `item` in its hierarchy (levels 0–1 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `item` says which rows add up.",
+   "name": "item_level",
+   "title": "Item Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Amount on the statement date. In US dollars (USD); values are not scaled to millions or billions.",
+   "name": "value",
+   "precision": 0,
+   "title": "Value",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "15 Jan 1998",
+ "frequency": "BIWEEKLY",
+ "methodology": null,
+ "methodology_pending": true,
+ "notes": null,
+ "partial_note": null,
+ "status": "active",
+ "title": "Biweekly International Reserves"
+}

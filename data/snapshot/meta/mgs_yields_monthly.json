@@ -1,0 +1,72 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Monthly Malaysian Government Securities (MGS) Market Indicative Yields",
+  "url": "https://data.bnm.gov.my/data-catalogue/mgs_yields_monthly",
+  "year": "2026"
+ },
+ "coverage": "Malaysian Government Securities",
+ "definitions": [
+  {
+   "definition": "Long-term bonds issued by the Government of Malaysia for financing developmental expenditure.",
+   "term": "Malaysian Government Securities (MGS)"
+  },
+  {
+   "definition": "The period from the reference date until the final contractually scheduled payment.",
+   "term": "Remaining years to maturity"
+  }
+ ],
+ "description": "Monthly market indicative yields of Malaysian Government Securities (MGS), by remaining maturity from 1 to 20 years.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "value": 3
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference month of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each month is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Remaining maturity of the MGS.",
+   "name": "tenure",
+   "title": "Tenure",
+   "type": "String",
+   "values": {
+    "10y": "10 Years",
+    "15y": "15 Years",
+    "1y": "1 Year",
+    "20y": "20 Years",
+    "2y": "2 Years",
+    "3y": "3 Years",
+    "4y": "4 Years",
+    "5y": "5 Years"
+   }
+  },
+  {
+   "description": "Indicative yield for the tenure, as published. In percent per annum, as published. It is a ratio or rate, so never sum it across rows.",
+   "name": "value",
+   "precision": 3,
+   "title": "Yield",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "Jan 2007",
+ "frequency": "MONTHLY",
+ "methodology": "This dataset holds the monthly yields from January 2007, at remaining maturities of 1, 2, 3, 4, 5, 10, 15 and 20 years. BNM compiles, from its internal systems, market indicative yields of Malaysian Government Securities (MGS).",
+ "methodology_pending": false,
+ "notes": "1. Data from 1993 to 2006 are available only at an annual frequency in the Annual MGS Indicative Yields dataset.\n2. Figures for the latest two years are subject to revision.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Monthly Malaysian Government Securities (MGS) Market Indicative Yields"
+}

@@ -1,0 +1,145 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Monthly Banking Deposits by Type and Holder",
+  "url": "https://data.bnm.gov.my/data-catalogue/banking_deposits_monthly",
+  "year": "2026"
+ },
+ "coverage": "Commercial banks, Islamic banks and investment banks",
+ "definitions": [
+  {
+   "definition": "Islamic fixed-term deposit structured as a tawarruq (commodity murabahah) arrangement.",
+   "term": "Tawarruq fixed deposit"
+  },
+  {
+   "definition": "Investment deposits accepted by Islamic banking institutions before 1 July 2015. Those deemed Islamic deposits under section 288 of the IFSA are reported here until they mature.",
+   "term": "Special and general investment deposits"
+  },
+  {
+   "definition": "Transferable deposit instrument issued by a banking institution for a specified amount and maturity.",
+   "term": "Negotiable instrument of deposit (NID)"
+  },
+  {
+   "definition": "All foreign currency deposits accepted, from residents and non-residents, in ringgit equivalent.",
+   "term": "Foreign currency deposits"
+  },
+  {
+   "definition": "Statutory bodies, including local governments.",
+   "term": "Statutory agency"
+  },
+  {
+   "definition": "BNM, domestic banking institutions, domestic non-bank financial institutions and foreign banking institutions. Domestic liquidity deposits accepted from them are excluded.",
+   "term": "Financial institution (holder)"
+  },
+  {
+   "definition": "Other domestic entities and foreign non-bank entities.",
+   "term": "Others (holder)"
+  }
+ ],
+ "description": "Month-end outstanding deposits and repurchase agreements of the banking system, by type of deposit, holder sector and type of bank.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "holder_level": 0,
+    "institution_level": 0,
+    "type_level": 0,
+    "value": 2
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference month of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each month is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Type of banking institution. `banking_system` is the total of commercial banks, Islamic banks and investment banks. Codes are hierarchical. Totals and subtotals are stored alongside their parts, so filter on `institution_level` to avoid double counting: `institution_level == 1` gives the parts that add up to `banking_system`.",
+   "name": "institution",
+   "title": "Institution",
+   "type": "String",
+   "values": {
+    "banking_system": "Banking System",
+    "commercial_banks": "Commercial Banks",
+    "investment_banks": "Investment Banks",
+    "islamic_banks": "Islamic Banks"
+   }
+  },
+  {
+   "description": "Depth of `institution` in its hierarchy (levels 0–1 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `institution` says which rows add up.",
+   "name": "institution_level",
+   "title": "Institution Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Type of deposit or repurchase agreement. `total` is `deposits` plus `repos`. `repos_of_which_by_holder` is a memo item: repurchase agreements as broken down by holder, which covers less than total `repos` (by up to about RM35 billion since July 2011). No codes are stored as negatives. Codes are hierarchical: a child's code is usually its parent's code plus a suffix (e.g. `deposits` > `deposits_demand`); children of a single total have no prefix. Codes ending in `_others` (e.g. `deposits_others`) are the remainder of their parent. Totals and subtotals are stored alongside their parts, so filter on `type_level` to avoid double counting: `type_level == 1` gives the parts that add up to `total`. Codes containing `_of_which_` (e.g. `repos_of_which_by_holder`) are memo ('of which') items: a subset of their parent shown for information. They have no level (`type_level` is empty) and are not part of any sum.",
+   "name": "type",
+   "title": "Deposit Type",
+   "type": "String",
+   "values": {
+    "deposits": "Total Deposits",
+    "deposits_demand": "Demand Deposits",
+    "deposits_fixed_investment": "Fixed Deposits, Tawarruq Fixed Deposits and Investment Deposits",
+    "deposits_fixed_investment_non_tawarruq": "Fixed Deposits, Special and General Investment Deposits",
+    "deposits_fixed_investment_tawarruq": "Tawarruq Fixed Deposits",
+    "deposits_foreign_currency": "Foreign Currency Deposits",
+    "deposits_nid": "Negotiable Instruments of Deposit Issued",
+    "deposits_others": "Other Deposits Accepted",
+    "deposits_savings": "Savings Deposits",
+    "repos": "Repurchase Agreements",
+    "repos_of_which_by_holder": "of which: Repurchase Agreements by Holder",
+    "total": "Total"
+   }
+  },
+  {
+   "description": "Depth of `type` in its hierarchy (levels 0–3 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `type` says which rows add up. Memo ('of which') items have no level: the value is empty.",
+   "name": "type_level",
+   "title": "Deposit Type Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Holder (depositor) of the deposit, by sector. For savings deposits the source publishes only financial institutions, individuals and others. Codes are hierarchical. Totals and subtotals are stored alongside their parts, so filter on `holder_level` to avoid double counting: `holder_level == 1` gives the parts that add up to `total`.",
+   "name": "holder",
+   "title": "Holder",
+   "type": "String",
+   "values": {
+    "business_enterprises": "Business Enterprises",
+    "federal_government": "Federal Government",
+    "financial_institutions": "Financial Institution",
+    "individuals": "Individuals",
+    "others": "Others",
+    "state_government": "State Government",
+    "statutory_agencies": "Statutory Agency",
+    "total": "Total"
+   }
+  },
+  {
+   "description": "Depth of `holder` in its hierarchy (levels 0–1 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `holder` says which rows add up.",
+   "name": "holder_level",
+   "title": "Holder Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Outstanding amount at the end of the month. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "value",
+   "precision": 2,
+   "title": "Value",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "Jan 2007",
+ "frequency": "MONTHLY",
+ "methodology": "This dataset contains deposits and repurchase agreements of the banking system at the end of each month from January 2007, by type of deposit, holder and type of bank.",
+ "methodology_pending": false,
+ "notes": "1. From 1 July 2015, under the Islamic Financial Services Act 2013 (IFSA), licensed Islamic banks, and licensed banks and investment banks approved to carry on Islamic banking business, present Islamic deposits and investment accounts separately, and deposits exclude investment accounts. Investment deposits deemed Islamic deposits under section 288 of the IFSA continue to be reported as special and general investment deposits until they mature.\n2. In December 2013, balance sheet data from January 2007 were revised to a new statistical taxonomy aligned with International Financial Reporting Standards (IFRS). Data for January 2007 to December 2012 are mapped from the old taxonomy and data from January 2013 are reported on the new one, so the series break between December 2012 and January 2013, especially in granular components. The new taxonomy also reclassified some deposit components.\n3. Total deposits, repurchase agreements, and the split of fixed and investment deposits into tawarruq and other fixed deposits are not available for March 2013.\n4. In June 2019, data from April 2018 onwards were revised due to the acquisition of Asian Finance Bank Berhad by Malaysia Building Society Berhad to form MBSB Bank Berhad.\n5. Figures for the latest two years are subject to revision.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Monthly Banking Deposits by Type and Holder"
+}

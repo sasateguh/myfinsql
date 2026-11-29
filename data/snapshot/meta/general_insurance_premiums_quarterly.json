@@ -1,0 +1,128 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Quarterly General Insurance Gross Direct Premiums by Class of Business",
+  "url": "https://data.bnm.gov.my/data-catalogue/general_insurance_premiums_quarterly",
+  "year": "2026"
+ },
+ "coverage": "Direct general insurers and professional reinsurers",
+ "definitions": [
+  {
+   "definition": "Premiums on Original Gross Rate (OGR) basis as charged to clients in respect of direct insurance business without any deduction for commission or brokerage.",
+   "term": "Gross direct premiums"
+  },
+  {
+   "definition": "Class of business comprises Aviation, Cargo, Marine Hull and Offshore Oil-related insurance business.",
+   "term": "Marine, Aviation and Transit"
+  },
+  {
+   "definition": "All business underwritten in the Engineering Insurance Department including Contractor's All Risks, Erection All Risks, Advance Loss of Profits, Machinery Breakdown, Boiler Explosion, Related Loss of Profits, Computer All Risks and Storage Vessels but excluding contract bonds.",
+   "term": "Contractor's All Risk and Engineering"
+  },
+  {
+   "definition": "All business underwritten in the Fire Insurance Department including Industrial All Risks, Fire and Allied Perils Material Damage and Loss of Profits, Houseowners/Householders insurances.",
+   "term": "Fire"
+  },
+  {
+   "definition": "A policy that provides specified benefits against risks of person becoming totally or partially incapacitated as a result of sickness or infirmity. Medical and health insurance packaged with personal accident policies where the medical and health portion constitutes the major proportion of the insurance shall be included here.",
+   "term": "Medical and Health, and Personal Accident"
+  },
+  {
+   "definition": "A policy insuring a motor vehicle, including liabilities arising and other specified benefits against risks from the use of the motor vehicle.",
+   "term": "Motor"
+  },
+  {
+   "definition": "Motor \"Act\" refers to the following insurance cover and claims made in respect of such insurance cover: i. Liabilities to third parties corresponding to the requirements under the Road Transport Act 1987; ii. Legal liability to passengers (liabilities to passengers in the vehicle); and iii. Legal liability of passengers (liabilities of passengers for negligent acts).",
+   "term": "'Act' Cover"
+  },
+  {
+   "definition": "Motor \"Others\" refers to any Motor insurance other than Motor \"Act\" and claims made in respect of such insurance cover.",
+   "term": "Others"
+  },
+  {
+   "definition": "All insurances of liabilities such as Public Liability or General Third Party Liability, Products Liability, Professional Indemnity, Errors and Omissions Cover, Directors' and Officers' Liability and other forms of liability insurance.",
+   "term": "Liability"
+  },
+  {
+   "definition": "Workmen's Compensation and Employers' Liability refers to all insurances indemnifying employers in respect of their liabilities to workmen either under Workmen's Compensation Act or under common law.",
+   "term": "Workmen's Compensation and Employers' Liability"
+  },
+  {
+   "definition": "All other types of miscellaneous insurances not falling within any of the above classifications.",
+   "term": "Miscellaneous"
+  }
+ ],
+ "description": "Quarterly gross direct premiums of general insurers in Malaysia, by class of business, year to date.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "class_level": 0,
+    "value": 2
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference quarter of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each quarter is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Geographical scope of the figures: `malaysia` is business relating to the register of Malaysian policies as defined in the Financial Services Act 2013 (FSA), and `global` is the total business within and outside Malaysia. For licensed foreign insurers, business outside Malaysia is included only where it is administered and controlled in Malaysia. Business within Malaysia forms part of global business, so the two should not be added together.",
+   "name": "business",
+   "title": "Business",
+   "type": "String",
+   "values": {
+    "global": "Global Business",
+    "malaysia": "Business within Malaysia"
+   }
+  },
+  {
+   "description": "Class of general insurance business. `total` covers all classes; `motor` is split into `motor_act_cover` (the compulsory cover under the Road Transport Act) and `motor_others`. Codes are hierarchical: a child's code is usually its parent's code plus a suffix (e.g. `motor` > `motor_act_cover`); children of a single total have no prefix. Codes ending in `_others` (e.g. `motor_others`) are the remainder of their parent. Totals and subtotals are stored alongside their parts, so filter on `class_level` to avoid double counting: `class_level == 1` gives the parts that add up to `total`.",
+   "name": "class",
+   "title": "Class of Business",
+   "type": "String",
+   "values": {
+    "engineering": "Contractor's All Risk and Engineering",
+    "fire": "Fire",
+    "liability": "Liability",
+    "marine_aviation_transit": "Marine, Aviation and Transit",
+    "medical_personal_accident": "Medical and Health, and Personal Accident",
+    "miscellaneous": "Miscellaneous",
+    "motor": "Motor",
+    "motor_act_cover": "Motor: 'Act' Cover",
+    "motor_others": "Motor: Others",
+    "total": "Total",
+    "workmens_compensation": "Workmen's Compensation and Employers' Liability"
+   }
+  },
+  {
+   "description": "Depth of `class` in its hierarchy (levels 0–2 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `class` says which rows add up.",
+   "name": "class_level",
+   "title": "Class of Business Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Gross premiums on direct business, year to date. The Q4 value covers the whole year. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "value",
+   "precision": 2,
+   "title": "Gross Direct Premiums",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "1Q 2021",
+ "frequency": "QUARTERLY",
+ "methodology": "This dataset includes the gross direct premiums of general insurance by class of business.\n\nInsurance statistics are compiled from statistical returns submitted by licensed insurers. The data are compiled and valued in line with the approved accounting standards issued by the Malaysian Accounting Standards Board (MASB) and other standards specified by BNM.",
+ "methodology_pending": false,
+ "notes": "1. Gross direct premiums are half-yearly up to 2020 and quarterly from 2021. From 2021, figures for the first and second halves are those for the second and fourth quarters.\n2. General insurance refers to general insurance business undertaken by composite and general insurers.\n3. Figures for the last two preceding years are subject to revision.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Quarterly General Insurance Gross Direct Premiums by Class of Business"
+}

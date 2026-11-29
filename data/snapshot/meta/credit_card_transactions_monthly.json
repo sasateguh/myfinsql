@@ -1,0 +1,118 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Monthly Credit Card Transactions",
+  "url": "https://data.bnm.gov.my/data-catalogue/credit_card_transactions_monthly",
+  "year": "2026"
+ },
+ "coverage": "Reporting entities as per methodology section",
+ "definitions": [
+  {
+   "definition": "Payment card issued with a line of credit or financing, including financing based on Shariah principles, that enables the cardholder to make purchases or other transactions. Any amount utilised but not fully settled by the specified payment date may be subject to interest, profit or other charges.",
+   "term": "Credit Card"
+  },
+  {
+   "definition": "Individual using a credit card issued by a domestic financial institution.",
+   "term": "Local cardholder"
+  },
+  {
+   "definition": "Individual using a credit card issued by a foreign financial institution.",
+   "term": "Foreign cardholder"
+  },
+  {
+   "definition": "Transactions made either at (i) merchants based in Malaysia (online & offline) or (ii) ATMs in Malaysia.",
+   "term": "Transactions In Malaysia"
+  },
+  {
+   "definition": "Transactions made either at (i) merchants outside Malaysia (online & offline) or (ii) ATMs outside Malaysia.",
+   "term": "Transactions Abroad"
+  }
+ ],
+ "description": "Monthly value and volume of credit card transactions.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "cardholder_level": 0,
+    "cash_advances": 2,
+    "location_level": 0,
+    "purchases": 2,
+    "transactions": 0
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference month of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each month is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Where the card was used: in Malaysia or abroad. The `total` row carries only the number of transactions. Codes are hierarchical. Totals and subtotals are stored alongside their parts, so filter on `location_level` to avoid double counting: `location_level == 1` gives the parts that add up to `total`.",
+   "name": "location",
+   "title": "Location",
+   "type": "String",
+   "values": {
+    "abroad": "Abroad",
+    "malaysia": "In Malaysia",
+    "total": "Total"
+   }
+  },
+  {
+   "description": "Depth of `location` in its hierarchy (levels 0–1 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `location` says which rows add up.",
+   "name": "location_level",
+   "title": "Location Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Whose card was used: local cardholders or foreign cardholders. Foreign cardholders appear only for transactions in Malaysia. There is no total row for this dimension. Codes are hierarchical. No overall total is stored: `cardholder_level == 1` gives the parts, and you can sum them yourself.",
+   "name": "cardholder",
+   "title": "Cardholder",
+   "type": "String",
+   "values": {
+    "foreign": "Foreign Cardholders",
+    "local": "Local Cardholders"
+   }
+  },
+  {
+   "description": "Depth of `cardholder` in its hierarchy (only level 1 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `cardholder` says which rows add up.",
+   "name": "cardholder_level",
+   "title": "Cardholder Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Value of credit card transactions involving the acquisition of goods and services in exchange for payment during the reporting month. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "purchases",
+   "precision": 2,
+   "title": "Purchases",
+   "type": "Float"
+  },
+  {
+   "description": "Value of cash withdrawals made using credit cards during the reporting month. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "cash_advances",
+   "precision": 2,
+   "title": "Cash Advances",
+   "type": "Float"
+  },
+  {
+   "description": "Total number of credit card transactions for the purchase of goods or services by local cardholders during the reporting month. Published as a total only, so it appears only on the `location` = `total`, `cardholder` = `local` row. A count, in whole numbers.",
+   "name": "transactions",
+   "title": "Number of Transactions",
+   "type": "Integer"
+  }
+ ],
+ "first_obs": "Jan 2007",
+ "frequency": "MONTHLY",
+ "methodology": "BNM compiles statistics on credit card transactions based on data reported by credit card issuers, comprising commercial banks, Islamic banks, development financial institutions and non-bank issuers.\n\nThe dataset covers the value of purchases and cash advances by transaction location and cardholder type, as well as the total number of credit card transactions during the reporting month.",
+ "methodology_pending": false,
+ "notes": "1. The number of card transactions covers purchases and cash advances made by local cardholders, both in Malaysia and abroad.\n2. Credit card transactions include both card-present (face-to-face) and card-not-present (non-face-to-face) transactions.\n3. Transactions by foreign cardholders are reported in value terms only.\n4. Figures for the latest two years are subject to revision.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Monthly Credit Card Transactions"
+}

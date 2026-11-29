@@ -1,0 +1,142 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Quarterly External Debt",
+  "url": "https://data.bnm.gov.my/data-catalogue/external_debt_quarterly",
+  "year": "2026"
+ },
+ "coverage": "Financial institutions, identified non-bank enterprises, custodians, government agencies and Labuan offshore entities",
+ "definitions": [
+  {
+   "definition": "External debt, at any given time, is the outstanding amount of those actual current, and not contingent, liabilities that require payment(s) of principal and/or interest by the debtor at some point(s) in the future and that are owed to nonresidents by residents of an economy.",
+   "term": "External debt"
+  },
+  {
+   "definition": "Foreign currency loans obtained from a non-resident and bonds and notes issued by residents. Equivalent to external debt as defined before 2014.",
+   "term": "Offshore borrowing"
+  },
+  {
+   "definition": "Ringgit bonds and money market instruments issued by the resident and held by non-residents.",
+   "term": "Non-resident holdings of ringgit-denominated debt securities"
+  },
+  {
+   "definition": "Currency and deposits held by non-residents with resident banking institutions.",
+   "term": "Non-resident deposits"
+  },
+  {
+   "definition": "Trade credits, IMF allocations of Special Drawing Rights (SDRs) and miscellaneous debt liabilities to non-residents.",
+   "term": "Others"
+  },
+  {
+   "definition": "Non-financial public enterprises. Includes both guaranteed and non-guaranteed debt.",
+   "term": "Public enterprises"
+  },
+  {
+   "definition": "Short-term debt refers to debt with tenure of one year and below.",
+   "term": "Short-term"
+  },
+  {
+   "definition": "Medium and long-term debt refers to debt with tenure of more than one year.",
+   "term": "Medium- and long-term"
+  }
+ ],
+ "description": "Malaysia's external debt outstanding at the end of each quarter, by instrument, borrowing sector and original maturity.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "instrument_level": 0,
+    "maturity_level": 0,
+    "sector_level": 0,
+    "value": 2
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference quarter of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each quarter is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Type of external debt. `total` is Malaysia's total external debt. Totals are stored alongside their parts, so filter on `instrument_level` to avoid double counting: `instrument_level == 1` gives the parts that add up to `total`.",
+   "name": "instrument",
+   "title": "Instrument",
+   "type": "String",
+   "values": {
+    "non_resident_debt_securities": "Non-resident holdings of ringgit-denominated debt securities",
+    "non_resident_deposits": "Non-resident deposits",
+    "offshore_borrowing": "Offshore borrowing",
+    "others": "Others",
+    "total": "External debt outstanding"
+   }
+  },
+  {
+   "description": "Depth of `instrument` in its hierarchy (levels 0–1 in this dataset): 0 is a total, 1 the parts of that total. Summing across levels double counts; the description of `instrument` says which rows add up.",
+   "name": "instrument_level",
+   "title": "Instrument Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Type of maturity: short-term (`short_term`); medium- and long-term (`medium_long_term`); and total (`total`), comprising both short-term and medium-/long-term debt. Codes are hierarchical, with totals and subtotals reported alongside their detailed components. To avoid double counting, filter using `maturity_level`. For example, `maturity_level == 1` returns the detailed components that aggregate to the corresponding total.",
+   "name": "maturity",
+   "title": "Maturity",
+   "type": "String",
+   "values": {
+    "medium_long_term": "Medium- and long-term",
+    "short_term": "Short-term",
+    "total": "Total"
+   }
+  },
+  {
+   "description": "Depth of `maturity` in its hierarchy (levels 0–1 in this dataset): 0 is a total, 1 the parts of that total. Summing across levels double counts; the description of `maturity` says which rows add up.",
+   "name": "maturity_level",
+   "title": "Maturity Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Sector of the resident debtor; `total` covers all sectors. For the \"Others\" instrument, data are available only at the `total` level. Codes are hierarchical: a child's code is its parent's code plus a suffix (e.g. `private_sector` > `private_sector_banking`), and `others` is the remainder of `total`. Sectors are broken down within each instrument only, so do not add a sector up across instruments. Totals and subtotals are stored alongside their parts, so filter on `sector_level` to avoid double counting: `sector_level == 1` gives the parts that add up to `total`.",
+   "name": "sector",
+   "title": "Sector",
+   "type": "String",
+   "values": {
+    "federal_government": "Federal Government",
+    "others": "Others",
+    "private_sector": "Private sector",
+    "private_sector_banking": "Banking sector",
+    "private_sector_non_bank": "Non-bank sector",
+    "public_sector": "Public sector",
+    "public_sector_federal_government": "Federal Government",
+    "public_sector_public_enterprises": "Public enterprises",
+    "total": "Total"
+   }
+  },
+  {
+   "description": "Depth of `sector` in its hierarchy (levels 0–2 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those. Summing across levels double counts; the description of `sector` says which rows add up.",
+   "name": "sector_level",
+   "title": "Sector Level",
+   "type": "Integer"
+  },
+  {
+   "description": "External debt outstanding at the end of each quarter, in ringgit (RM). As these are point-in-time (stock) positions, they should not be summed.",
+   "name": "value",
+   "precision": 2,
+   "title": "External Debt",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "1Q 1990",
+ "frequency": "QUARTERLY",
+ "methodology": "This dataset is compiled in accordance with the IMF's Balance of Payments and International Investment Position Manual, Sixth Edition (BPM6), and the External Debt Statistics (EDS): Guide for Compilers and Users.\n\nThe outstanding external debt balance reflects the net incurrence of external debt liabilities during the quarter, as well as valuation changes arising from exchange rate movements.\n\nThe time series includes historical data before 2009. Data for Q1 1990 to Q4 2008 are from BNM's Monthly Statistical Bulletin and Annual Reports, using the latest published figure for each quarter.",
+ "methodology_pending": false,
+ "notes": "1. Prior to 1988, external debt statistics were published only by medium- and long-term debt. Short-term debt data with a banking sector breakdown became available from 1988 for the annual series and Q4 1990 for the quarterly series. Classification was subsequently expanded to include a non-banking sector breakdown from 1994 for the annual series and Q4 1994 for the quarterly series.\n2. External debt includes both guaranteed and non-guaranteed debt of Non-Financial Public Enterprises. Up to 1982, the non-guaranteed debt of the NFPEs were classified under private sector. Malaysian Airline System Berhad has been reclassified as an NFPE instead of private sector in 2001.\n3. Effective from the first quarter 2008, the external debt data of Malaysia has been redefined to treat entities in Labuan International Business and Financial Centre (Labuan IBFC) as residents.\n4. From 2009 onwards, medium- and long-term offshore borrowings by the private sector are classified into banking and non-banking sectors.\n5. External debt was redefined effective from the first quarter of 2014 in line with the IMF External Debt Statistics Guide. Data from 2009 onwards have been compiled based on the revised definition. For further details, please refer to the box article, \"The Redefinition of External Debt\", published in the [Quarterly Bulletin, 1Q 2014](https://www.bnm.gov.my/documents/20124/774056/1Q2014_fullbook_en.pdf).\n6. Effective from Q2 2017, Offshore Borrowing of Federal Government excludes the Resident portion, aligned with the EDS guideline.\n7. The rise in Others in Q3 2021 reflects the additional allocation of Special Drawing Rights (SDR) to Malaysia by the International Monetary Fund (IMF).\n8. Numbers may not necessarily add up due to rounding.\n9. Figures for the latest two years are subject to revision.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Quarterly External Debt"
+}

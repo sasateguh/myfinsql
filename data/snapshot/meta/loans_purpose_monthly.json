@@ -1,0 +1,252 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Monthly Loans/Financing by Purpose",
+  "url": "https://data.bnm.gov.my/data-catalogue/loans_purpose_monthly",
+  "year": "2026"
+ },
+ "coverage": "Commercial banks, Islamic banks and investment banks",
+ "definitions": [
+  {
+   "definition": "Loans/financing granted to customers to finance general contracting, including civil engineering work, special contracting work, construction of industrial buildings and factories, infrastructure, commercial complexes and residential dwellings, and other construction activity.",
+   "term": "Construction"
+  },
+  {
+   "definition": "Outstanding credit extended to customers through credit and charge cards issued by a reporting institution, including cash withdrawals through such cards.",
+   "term": "Credit Card and Charge Card"
+  },
+  {
+   "definition": "Loans/financing granted to finance the purchase of other fixed assets not classified elsewhere, excluding transport vehicles.",
+   "term": "Other Fixed Assets excluding Transport Vehicles"
+  },
+  {
+   "definition": "Loans/financing granted to individuals for other personal uses not classified elsewhere.",
+   "term": "Other Personal Uses"
+  },
+  {
+   "definition": "Loans/financing granted to purposes not classified elsewhere in the classes or sub-classes of purpose, including loans/financing for mergers and acquisitions and for further on-lending.",
+   "term": "Other Purposes"
+  },
+  {
+   "definition": "Loans/financing granted to finance the purchase of motor vehicles other than passenger cars.",
+   "term": "Other Transport Vehicles excluding Passenger Cars"
+  },
+  {
+   "definition": "Loans/financing granted to individuals for private use only, excluding loans/financing to individuals for the purchase of securities, land and buildings, and other fixed assets.",
+   "term": "Personal Uses"
+  },
+  {
+   "definition": "Loans/financing granted to finance the purchase of commercial complexes.",
+   "term": "Purchase of Commercial Complexes"
+  },
+  {
+   "definition": "Loans/financing granted for the purchase of consumer durable goods, such as household appliances, for individuals' private use.",
+   "term": "Purchase of Consumer Durable Goods"
+  },
+  {
+   "definition": "Loans/financing granted for the purchase of fixed assets other than land and buildings that are used or to be used in the borrower's business activity. Includes machinery and equipment for use in the production or supply of goods or services, for administrative purposes, for sale in the ordinary course of business or for rental to others.",
+   "term": "Purchase of Fixed Assets Other Than Land and Buildings"
+  },
+  {
+   "definition": "Loans/financing granted to finance the purchase of industrial buildings and factories.",
+   "term": "Purchase of Industrial Buildings and Factories"
+  },
+  {
+   "definition": "Loans/financing granted to finance the purchase of vacant land only.",
+   "term": "Purchase of Land Only"
+  },
+  {
+   "definition": "Loans/financing granted for the purchase, or the refinancing of the purchase, of non-residential property: property not used for human dwelling. Includes industrial buildings, factories, land, commercial complexes, warehouses, small office/flexible office (SoFo) and small office/versatile office (SoVo) units, and other structures not meant for human dwelling.",
+   "term": "Purchase of Non-Residential Property"
+  },
+  {
+   "definition": "Loans/financing granted to finance the purchase of other non-residential property that is not classified under other specified non-residential property categories.",
+   "term": "Purchase of Other Non-Residential Property"
+  },
+  {
+   "definition": "Loans/financing for the purchase of motor vehicles which are used primarily to carry a limited number of people, and includes multipurpose vehicles fitted to carry passengers (and not goods) but excluding buses and minibuses.",
+   "term": "Purchase of Passenger Cars"
+  },
+  {
+   "definition": "Loans/financing granted for the purchase, or the refinancing of the purchase, of residential property for human dwelling, including housing loans/financing sold to Cagamas with recourse, classified by house price band.",
+   "term": "Purchase of Residential Property"
+  },
+  {
+   "definition": "Purchase of residential property with an asset purchase value above RM1 million.",
+   "term": "Purchase of Residential Property Valued above RM1 Million"
+  },
+  {
+   "definition": "Purchase of residential property with an asset purchase value above RM300,000 and up to RM500,000.",
+   "term": "Purchase of Residential Property Valued above RM300,000 and up to RM500,000"
+  },
+  {
+   "definition": "Purchase of residential property with an asset purchase value above RM500,000 and up to RM1 million.",
+   "term": "Purchase of Residential Property Valued above RM500,000 and up to RM1 Million"
+  },
+  {
+   "definition": "Purchase of residential property with an asset purchase value of up to RM300,000.",
+   "term": "Purchase of Residential Property Valued up to RM300,000"
+  },
+  {
+   "definition": "Purchase of residential property, of which the housing loans/financing granted for such purchase have been sold with recourse to Cagamas Berhad, the national mortgage corporation of Malaysia.",
+   "term": "Purchase of Residential Property, of which: Housing Loans/Financing Sold to Cagamas"
+  },
+  {
+   "definition": "Loans/financing granted to finance purchases of securities in both the primary and secondary markets, including loans granted to replace a loan previously granted by another party for the purchase of securities.",
+   "term": "Purchase of Securities"
+  },
+  {
+   "definition": "Loans/financing granted to finance the purchase of shophouses or shoplots.",
+   "term": "Purchase of Shophouses/Shoplots"
+  },
+  {
+   "definition": "Loans/financing granted for the purposes of financing the purchases of motor vehicles for transportation of goods and/or passengers.",
+   "term": "Purchase of Transport Vehicles"
+  },
+  {
+   "definition": "Gross loans/financing outstanding, including housing loans/financing sold to Cagamas.",
+   "term": "Total Loans/Financing"
+  },
+  {
+   "definition": "Loans/financing granted to a business to facilitate its daily business undertakings or transactions (for example, operating expenses, purchases of inventory and receivables financing), generally not to finance the purchase of long-term assets or investments.",
+   "term": "Working Capital"
+  }
+ ],
+ "description": "Monthly statistics on loans/financing applied, approved, disbursed, repaid, outstanding and impaired in the banking system, by purpose.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "applied": 2,
+    "approved": 2,
+    "disbursed": 2,
+    "impaired": 2,
+    "institution_level": 0,
+    "outstanding": 2,
+    "purpose_level": 0,
+    "repaid": 2
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference month of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each month is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Type of banking institution: the banking system as a whole (`banking_system`) and its parts, commercial banks, Islamic banks and investment banks. Codes are hierarchical. Totals and subtotals are stored alongside their parts, so filter on `institution_level` to avoid double counting: `institution_level == 1` gives the parts that add up to `banking_system`.",
+   "name": "institution",
+   "title": "Institution",
+   "type": "String",
+   "values": {
+    "banking_system": "Banking System",
+    "commercial_banks": "Commercial Banks",
+    "investment_banks": "Investment Banks",
+    "islamic_banks": "Islamic Banks"
+   }
+  },
+  {
+   "description": "Depth of `institution` in its hierarchy (levels 0–1 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `institution` says which rows add up.",
+   "name": "institution_level",
+   "title": "Institution Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Purpose of the loan/financing. Residential property is split by property cost and non-residential property by type of property; these finer codes have outstanding and impaired amounts only. `residential_property_of_which_sold_to_cagamas` is housing loans sold to Cagamas, with outstanding amounts only. Codes are hierarchical: a child's code is usually its parent's code plus a suffix (e.g. `fixed_assets` > `fixed_assets_vehicles`); children of a single total have no prefix. Codes ending in `_others` (e.g. `fixed_assets_vehicles_others`) are the remainder of their parent. Totals and subtotals are stored alongside their parts, so filter on `purpose_level` to avoid double counting: `purpose_level == 1` gives the parts that add up to `total`. Codes containing `_of_which_` (e.g. `residential_property_of_which_sold_to_cagamas`) are memo ('of which') items: a subset of their parent shown for information. They have no level (`purpose_level` is empty) and are not part of any sum.",
+   "name": "purpose",
+   "title": "Purpose",
+   "type": "String",
+   "values": {
+    "construction": "Construction",
+    "credit_card": "Credit Card",
+    "fixed_assets": "Purchase of Fixed Assets other than Land and Building",
+    "fixed_assets_others": "Others (Fixed Assets)",
+    "fixed_assets_vehicles": "Purchase of Transport Vehicles",
+    "fixed_assets_vehicles_cars": "Purchase of Passenger Cars",
+    "fixed_assets_vehicles_others": "Others (Transport Vehicles)",
+    "non_residential_property": "Purchase of Non-Residential Property",
+    "non_residential_property_commercial_complexes": "Purchase of Commercial Complexes",
+    "non_residential_property_industrial": "Purchase of Industrial Building & Factories",
+    "non_residential_property_land": "Purchase of Land Only",
+    "non_residential_property_others": "Purchase of Other Non-Residential Property",
+    "non_residential_property_shophouses": "Purchase of Shophouses/Shoplots",
+    "other_purposes": "Other Purposes",
+    "personal_uses": "Personal Uses",
+    "personal_uses_consumer_durables": "Purchase of Consumer Durable Goods",
+    "personal_uses_others": "Others (Personal Uses)",
+    "residential_property": "Purchase of Residential Property",
+    "residential_property_300k_to_500k": "Cost > RM300k to RM500k",
+    "residential_property_500k_to_1m": "Cost > RM500k to RM1m",
+    "residential_property_above_1m": "Cost > RM1m",
+    "residential_property_of_which_sold_to_cagamas": "of which: Housing Loan/Financing Sold to Cagamas",
+    "residential_property_up_to_300k": "Cost <= RM300k",
+    "securities": "Purchase of Securities",
+    "total": "Total",
+    "working_capital": "Working Capital"
+   }
+  },
+  {
+   "description": "Depth of `purpose` in its hierarchy (levels 0–3 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `purpose` says which rows add up. Memo ('of which') items have no level: the value is empty.",
+   "name": "purpose_level",
+   "title": "Purpose Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Value of loan/financing applications received during the month (a flow). Empty for purposes for which this flow is not published. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "applied",
+   "precision": 2,
+   "title": "Loans Applied",
+   "type": "Float"
+  },
+  {
+   "description": "Value of loans/financing approved during the month (a flow). Empty for purposes for which this flow is not published. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "approved",
+   "precision": 2,
+   "title": "Loans Approved",
+   "type": "Float"
+  },
+  {
+   "description": "Value of loans/financing disbursed to borrowers during the month (a flow). Empty for purposes for which this flow is not published. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "disbursed",
+   "precision": 2,
+   "title": "Loans Disbursed",
+   "type": "Float"
+  },
+  {
+   "description": "Value of loans/financing repaid by borrowers during the month (a flow). Empty for purposes for which this flow is not published. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "repaid",
+   "precision": 2,
+   "title": "Loans Repaid",
+   "type": "Float"
+  },
+  {
+   "description": "Loans/financing outstanding at the end of the month (a stock, not a flow). In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "outstanding",
+   "precision": 2,
+   "title": "Loans Outstanding",
+   "type": "Float"
+  },
+  {
+   "description": "Impaired loans/financing outstanding at the end of the month (a stock, not a flow). Empty for `residential_property_of_which_sold_to_cagamas`. In ringgit (RM), to the sen; values are not scaled to thousands or millions.",
+   "name": "impaired",
+   "precision": 2,
+   "title": "Impaired Loans",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "Jul 2021",
+ "frequency": "MONTHLY",
+ "methodology": "This dataset covers the banking system, consisting of commercial banks, Islamic banks and investment banks. It provides monthly statistics on loans/financing applied, approved, disbursed and repaid during the month, as well as total loans/financing outstanding and impaired at the end of the month, by purpose. The compilation and interpretation of impaired loans/financing are aligned with the classification of exposures under Malaysian Financial Reporting Standard 9 (MFRS 9).\n\nThe statistics are compiled in accordance with the reporting requirements introduced in August 2022, which has been revised and expanded the coverage of loan/financing statistics to better reflect developments in the financial sector. The requirements set out more accurate data definitions and reporting methodologies, which enhance data quality, granularity and comparability to support data analysis and informed decision-making. The revised series has been extended back to July 2021 to provide a reasonable time series for the analysis of historical trends.",
+ "methodology_pending": false,
+ "notes": "1. Series begin in July 2021, the earliest month compiled under the reporting requirements introduced in August 2022. Most loan/financing series show a level shift against data before July 2021 owing to changes in data definitions and reporting methodology, although underlying growth trends remain largely consistent.\n2. Subtotals may not add up to the grand total due to rounding.\n3. Data in Ringgit Malaysia (RM) as reported by reporting institutions.\n4. From January 2026 issue, credit impaired loans/financing (Stage 3) includes purchased or originated credit impaired financial asset (POCI). This refers to the financial asset that was purchased or originated with evidence of credit deterioration prior to acquisition or origination, and was credit impaired upon initial recognition.\n5. Disbursements and repayments are standardised on a gross basis instead of net basis adopted by a few banks previously, contributing to a sizable level shift, so any direct comparisons of monthly or annual growth rates between data before July 2021 and data from July 2021 onwards may not provide useful inference.\n6. From July 2021, application and approval data are based on real-time applications received and approvals granted during the month, irrespective of processing time lags or applications withdrawn by customers in the same month. Data from July 2021 may therefore show higher levels than data before July 2021, although underlying growth trends remain broadly similar.\n7. In this dataset, Credit Card refers to a credit facility type instead of purpose. The data is accounted for across different purpose categories, including 'Personal Uses', 'Working Capital' and 'Other Purposes'.\n8. Latest 6-month data are refreshed monthly, and 12-month data are refreshed on an annual basis in January publication (December data) in order to take into account any historical resubmission performed by reporting institutions.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Monthly Loans/Financing by Purpose"
+}

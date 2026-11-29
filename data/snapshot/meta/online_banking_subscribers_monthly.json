@@ -1,0 +1,98 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Monthly Internet and Mobile Banking Subscribers",
+  "url": "https://data.bnm.gov.my/data-catalogue/online_banking_subscribers_monthly",
+  "year": "2026"
+ },
+ "coverage": "Reporting entities as per methodology section",
+ "definitions": [
+  {
+   "definition": "Banking services that enable customers to access their bank accounts and perform financial transactions through the internet.",
+   "term": "Internet banking"
+  },
+  {
+   "definition": "An individual registered to use internet banking or mobile banking services.",
+   "term": "Individual subscriber"
+  },
+  {
+   "definition": "A corporate customer registered to use internet banking or mobile banking services.",
+   "term": "Corporate subscriber"
+  },
+  {
+   "definition": "Financial transactions to bank accounts through mobile phones.",
+   "term": "Mobile banking"
+  }
+ ],
+ "description": "Monthly number of internet banking and mobile banking subscribers in Malaysia, with penetration rates relative to population and mobile phone subscriptions.",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "channel_level": 0,
+    "penetration_mobile_subscribers": 1,
+    "penetration_population": 1,
+    "subscribers": 0
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference month of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each month is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "Banking channel: mobile banking, or internet banking split into individual and corporate subscribers. `mobile_banking` and `internet_banking` are separate totals, not parts of one total, so do not add them together. Codes are hierarchical: a child's code is usually its parent's code plus a suffix (e.g. `internet_banking` > `internet_banking_individual`); children of a single total have no prefix. Totals and subtotals are stored alongside their parts, so filter on `channel_level` to avoid double counting: `channel_level == 1` gives the parts that add up to their level-0 totals.",
+   "name": "channel",
+   "title": "Channel",
+   "type": "String",
+   "values": {
+    "internet_banking": "Internet Banking",
+    "internet_banking_corporate": "Internet Banking (Corporate)",
+    "internet_banking_individual": "Internet Banking (Individual)",
+    "mobile_banking": "Mobile Banking"
+   }
+  },
+  {
+   "description": "Depth of `channel` in its hierarchy (levels 0–1 in this dataset): 0 is a total, 1 the parts of that total, 2 the parts of those, and so on. Summing across levels double counts; the description of `channel` says which rows add up.",
+   "name": "channel_level",
+   "title": "Channel Level",
+   "type": "Integer"
+  },
+  {
+   "description": "Number of subscribers at end of month. A count, in whole numbers.",
+   "name": "subscribers",
+   "title": "Subscribers",
+   "type": "Integer"
+  },
+  {
+   "description": "Subscribers as a percentage of the population. Published for the `mobile_banking` and `internet_banking` rows only; it counts subscriptions, not unique people, so it can exceed 100. In percent, as published (12.5 means 12.5%). It is a ratio or rate, so never sum it across rows.",
+   "name": "penetration_population",
+   "precision": 1,
+   "title": "Penetration Rate to Population",
+   "type": "Float"
+  },
+  {
+   "description": "Mobile banking subscribers as a percentage of mobile phone subscriptions. Published for the `mobile_banking` row only. In percent, as published (12.5 means 12.5%). It is a ratio or rate, so never sum it across rows.",
+   "name": "penetration_mobile_subscribers",
+   "precision": 1,
+   "title": "Penetration Rate to Mobile Phone Subscriptions",
+   "type": "Float"
+  }
+ ],
+ "first_obs": "Jan 2019",
+ "frequency": "MONTHLY",
+ "methodology": "BNM compiles statistics on internet and mobile banking subscribers based on data reported by financial institutions, comprising commercial banks, Islamic banks and development financial institutions.\n\nThe dataset includes the segmentation of internet banking subscribers into individual and corporate subscribers, as well as penetration rates for both internet and mobile banking based on population figures from the Department of Statistics, Malaysia (DOSM).",
+ "methodology_pending": false,
+ "notes": "1. Subscribers are counted by subscription, not by person: a customer subscribed with more than one bank is counted once for each. Penetration rates can therefore exceed 100%.\n2. Figures for the latest two years are subject to revision.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Monthly Internet and Mobile Banking Subscribers"
+}

@@ -1,0 +1,102 @@
+{
+ "catalogue_type": "TABLE",
+ "cite": {
+  "author": "Bank Negara Malaysia",
+  "instructions": "Please cite this dataset as follows.",
+  "title": "Monthly Employment, Hiring, and Separation",
+  "url": "https://data.bnm.gov.my/data-catalogue/financial_employment_monthly",
+  "year": "2026"
+ },
+ "coverage": "Banking institutions, development financial institutions, insurance companies and takaful operators",
+ "definitions": [
+  {
+   "definition": "Total number of persons employed as at the end of the month. It includes full-time and part-time employees, permanent, short-term and seasonal employees.",
+   "term": "Employment"
+  },
+  {
+   "definition": "Refers to all additions of employees to the payroll during the month, including newly hired and rehired employees, employees recalled after a formal layoff, employees returing from secondment and transfers from other locations.",
+   "term": "New hires and recalls"
+  },
+  {
+   "definition": "Refers to employees who left voluntarily, excluding retirements and transfers to other locations.",
+   "term": "Quits and resignations (except retirement)"
+  },
+  {
+   "definition": "Refers to involuntary separations initiated by the employer, including layoffs without intent to rehire, position eliminations, discharges from mergers, downsizing or closures, dismissals for cause, and terminations of employment.",
+   "term": "Layoffs and discharges"
+  },
+  {
+   "definition": "Other Separations refer to retirements, transfers to other locations, deaths or separations due to employee disability. This excludes transfers within the institution, employees on strike and employees of temporary help agencies, outside contractors, or consultants working at the institution.",
+   "term": "Other separations"
+  }
+ ],
+ "description": "Monthly employment in Malaysia's financial services sector, with the number of hires and of separations (quits, layoffs and other separations).",
+ "display_options": {
+  "freeze_columns": [
+   "date"
+  ],
+  "precision": {
+   "default": 4,
+   "specific": {
+    "employees": 0,
+    "hires": 0,
+    "layoffs": 0,
+    "other_separations": 0,
+    "quits": 0,
+    "separations": 0
+   }
+  }
+ },
+ "fields": [
+  {
+   "description": "The reference month of the observation, recorded as a complete calendar date in the ISO 8601-1:2019 extended format (yyyy-mm-dd). By convention, each month is represented by its first day.",
+   "name": "date",
+   "title": "Date",
+   "type": "Date"
+  },
+  {
+   "description": "A count, in whole numbers. It is a level at a point in time (a stock), so do not sum it across dates.",
+   "name": "employees",
+   "title": "Employees",
+   "type": "Integer"
+  },
+  {
+   "description": "Empty for January–March 2016. A count, in whole numbers.",
+   "name": "hires",
+   "title": "Hires",
+   "type": "Integer"
+  },
+  {
+   "description": "Sum of quits, layoffs and other separations. Empty for January–March 2016. A count, in whole numbers.",
+   "name": "separations",
+   "title": "Separations",
+   "type": "Integer"
+  },
+  {
+   "description": "Empty for January–March 2016. A count, in whole numbers.",
+   "name": "quits",
+   "title": "Quits",
+   "type": "Integer"
+  },
+  {
+   "description": "Empty for January–March 2016. A count, in whole numbers.",
+   "name": "layoffs",
+   "title": "Layoffs",
+   "type": "Integer"
+  },
+  {
+   "description": "Empty for January–March 2016. A count, in whole numbers.",
+   "name": "other_separations",
+   "title": "Other Separations",
+   "type": "Integer"
+  }
+ ],
+ "first_obs": "Jan 2016",
+ "frequency": "MONTHLY",
+ "methodology": "BNM compiles labour market indicators for the financial services sector from statistical returns submitted through STATsmart, BNM's statistical reporting platform. Employment, hires and separations refer to the number of persons.\n\nJob vacancies and new jobs created are available in the Monthly Job Vacancies and Creation dataset.",
+ "methodology_pending": false,
+ "notes": "1. Hires and separations are available from April 2016; total employees from January 2016.\n2. Figures for the latest two years are subject to revision.",
+ "partial_note": null,
+ "status": "active",
+ "title": "Monthly Employment, Hiring, and Separation"
+}
