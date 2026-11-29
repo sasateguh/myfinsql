@@ -143,7 +143,7 @@ def write_docs() -> dict:
     paths.SCHEMA.mkdir(parents=True, exist_ok=True)
     ids = [e["id"] for e in load_manifest()["datasets"]]
     out = {"tables": {t: {"en": table_doc(t, "en"), "ms": table_doc(t, "ms")} for t in ids},
-           "note_ms": "Malay text translated with AI assistance (Claude) and reviewed; notes stay in English."}
+           "note_ms": "Malay text translated by Claude (Anthropic) agent sessions; not yet reviewed by native speakers. Notes stay in English."}
     with open(paths.SCHEMA / "schema.json", "w", encoding="utf-8") as fh:
         json.dump(out, fh, ensure_ascii=False, indent=1)
         fh.write("\n")
@@ -152,7 +152,7 @@ def write_docs() -> dict:
               "(notes are shown here but not in prompts). Text from the publisher's metadata. "
               "Source: Bank Negara Malaysia (data.bnm.gov.my).\n",
         "ms": "# Skema MyFinSQL (Bahasa Melayu)\n\nSatu bahagian bagi setiap jadual. Teks Bahasa Melayu "
-              "diterjemah dengan bantuan AI (Claude) dan disemak; nota kekal dalam bahasa Inggeris asal. "
+              "diterjemah oleh sesi ejen Claude (Anthropic) dan belum disemak oleh penutur asli; nota kekal dalam bahasa Inggeris asal. "
               "Sumber: Bank Negara Malaysia (data.bnm.gov.my).\n",
     }
     for lang in ("en", "ms"):

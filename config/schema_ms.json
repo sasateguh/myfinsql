@@ -1,5 +1,5 @@
 {
- "_note": "Malay text for the schema documentation, translated with AI assistance (Claude) and reviewed. Keys: tables (title, description, methodology per table id), sentences (English sentence of a column description -> Malay), labels (English code label -> Malay). Notes and glossary stay in English.",
+ "_note": "Malay text for the schema documentation, translated by Claude (Anthropic) agent sessions; not yet reviewed by native speakers. Keys: tables (title, description, methodology per table id), sentences (English sentence of a column description -> Malay), labels (English code label -> Malay). Notes and glossary stay in English.",
  "tables": {
   "opr_decisions": {
    "title": "Keputusan Kadar Dasar Semalaman (OPR)",

@@ -1,6 +1,6 @@
 # Skema MyFinSQL (Bahasa Melayu)
 
-Satu bahagian bagi setiap jadual. Teks Bahasa Melayu diterjemah dengan bantuan AI (Claude) dan disemak; nota kekal dalam bahasa Inggeris asal. Sumber: Bank Negara Malaysia (data.bnm.gov.my).
+Satu bahagian bagi setiap jadual. Teks Bahasa Melayu diterjemah oleh sesi ejen Claude (Anthropic) dan belum disemak oleh penutur asli; nota kekal dalam bahasa Inggeris asal. Sumber: Bank Negara Malaysia (data.bnm.gov.my).
 
 ## opr_decisions
 
